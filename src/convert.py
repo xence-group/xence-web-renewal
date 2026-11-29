@@ -109,6 +109,7 @@ render(h(App, {json.dumps(props)}), document.getElementById('app'));
 <body>
 <div id="app"></div>
 <script type="module" src="{'/app.js' if lang == 'ja' else '/en/app.js'}"></script>
+<script src="/lib/mnav.js" defer></script>
 </body>
 </html>
 '''

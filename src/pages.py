@@ -181,6 +181,7 @@ def shell(L, title, body, path, script=''):
 {foot_links(L)}
 </footer>
 {script}
+<script src="/lib/mnav.js" defer></script>
 </body>
 </html>
 '''
