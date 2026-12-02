@@ -4,14 +4,36 @@
 /news/:id  /news/?id=:id  301
 /en/news/:id  /en/news/?id=:id  301
 
+# Old STUDIO project pages (/products/<slug>, earlier /works/<slug>) -> new project pages
+/products/greenhouse  /projects/circular-timber-greenhouse/  301
+/products/Rewood  /projects/wood-flour-resin-pellets/  301
+/products/WAAM_chair  /projects/waam-3d-printed-bench/  301
+/products/WoodNode  /projects/woodnode/  301
+/products  /projects/  301
+/products/*  /projects/  301
+/works/greenhouse  /projects/circular-timber-greenhouse/  301
+/works/Rewood  /projects/wood-flour-resin-pellets/  301
+/works/WAAM_chair  /projects/waam-3d-printed-bench/  301
+/works/WoodNode  /projects/woodnode/  301
+/works  /projects/  301
+/works/*  /projects/  301
+/en/products/greenhouse  /en/projects/circular-timber-greenhouse/  301
+/en/products/Rewood  /en/projects/wood-flour-resin-pellets/  301
+/en/products/WAAM_chair  /en/projects/waam-3d-printed-bench/  301
+/en/products/WoodNode  /en/projects/woodnode/  301
+/en/products  /en/projects/  301
+/en/products/*  /en/projects/  301
+/en/works/greenhouse  /en/projects/circular-timber-greenhouse/  301
+/en/works/Rewood  /en/projects/wood-flour-resin-pellets/  301
+/en/works/WAAM_chair  /en/projects/waam-3d-printed-bench/  301
+/en/works/WoodNode  /en/projects/woodnode/  301
+/en/works  /en/projects/  301
+/en/works/*  /en/projects/  301
+
 # Pages that exist only on the old STUDIO site (kept at archive.xencegroup.com)
-/products  https://archive.xencegroup.com/products  302
-/products/*  https://archive.xencegroup.com/products/:splat  302
-/en/products  https://archive.xencegroup.com/en/products  302
-/en/products/*  https://archive.xencegroup.com/en/products/:splat  302
 /privacy-policy  https://archive.xencegroup.com/privacy-policy  302
 /en/privacy-policy  https://archive.xencegroup.com/en/privacy-policy  302
-/greenhouse  https://archive.xencegroup.com/greenhouse  302
+/greenhouse  /projects/circular-timber-greenhouse/  302
 /llms  /llms.txt  301
 /thanks  /contact/thanks/  301
 /people  /#studio  301

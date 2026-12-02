@@ -126,6 +126,18 @@ h2.sec{font-size:clamp(28px,3vw,44px);font-weight:900;margin:0 0 28px}
 .rel a{display:block;padding:18px 0;border-bottom:1px solid #333;font-size:15px}
 .pn{display:flex;justify-content:space-between;gap:24px;border-top:1px solid #333;padding-top:28px;font-size:14px;color:#A9A69F}
 .pn a{color:#A9A69F}.pn a:hover{color:%(accent)s}
+.pse{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid #fff;margin:0 0 96px}
+.pse div{padding:32px 32px 8px 0}.pse div+div{padding-left:32px;border-left:1px solid #333}
+.pse .n{display:block;font-size:12px;letter-spacing:.14em;color:%(accent)s;margin-bottom:14px}
+.pse h3{margin:0 0 16px;font-size:20px;font-weight:800}
+.pse p{margin:0;font-size:15px;line-height:2;color:#D8D6D1}
+.pgal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px;margin:0 0 96px}
+.pgal figure{margin:0}.pgal figure.w{grid-column:1/-1}
+.pgal img,.pgal video{width:100%%;height:auto;display:block;background:#111}
+.pgal figcaption{margin-top:12px;font-size:13px;line-height:1.7;color:#A9A69F}
+.pvid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:0 0 96px}
+.pvid video{width:100%%;aspect-ratio:16/9;display:block;background:#111}
+.rel a .ext{color:%(accent)s;margin-left:8px}
 .cta2{display:inline-block;margin-top:48px;background:#fff;color:#000;padding:16px 28px;border-radius:999px;font-weight:700}.cta2:hover{color:#000;opacity:.85}
 @media (max-width:860px){
  header nav .sec{display:none}
@@ -140,6 +152,8 @@ h2.sec{font-size:clamp(28px,3vw,44px);font-weight:900;margin:0 0 28px}
  .dl{grid-template-columns:1fr}.dl dt{padding-bottom:0;border-bottom:0}
  .tl li{grid-template-columns:1fr;gap:4px}
  .pbody{grid-template-columns:1fr;gap:40px}
+ .pse{grid-template-columns:1fr}.pse div,.pse div+div{padding:28px 0 4px;border-left:0}.pse div+div{border-top:1px solid #333}
+ .pgal{grid-template-columns:1fr;gap:32px}
 }
 '''
 
@@ -349,19 +363,38 @@ def projects_index(L):
     body = f'<main><p class="eyebrow en">PROJECT INDEX</p><h1 class="en">Projects</h1><p class="lead">{lead}</p><div class="pgrid">{cards}</div></main>'
     return shell(L, 'XENCE | ' + ('プロジェクト' if L == 'ja' else 'Projects'), body, '/projects/')
 
+_DETAIL = None
+def _detail():
+    global _DETAIL
+    if _DETAIL is None:
+        _DETAIL = _json.load(open(os.path.join(root, 'src/projects_detail.json'), encoding='utf-8'))
+    return _DETAIL
+
 def project(L, i):
     pre = T[L]['pre']; D = _app_data(L); P = D['projects']; p = P[i]; N = _news()
-    lab = ['種類', '素材', '技術', '場所', '年', '状況'] if L == 'ja' else ['Type', 'Material', 'Technology', 'Location', 'Year', 'Status']
-    vals = [p['type'], p['input'], p['tech'], p['place'], p['year'], p['status']]
+    X = _detail().get(p['id']); x = X[L] if X else {}
+    lab = ['種類', '素材', '技術', '場所', '年', '状況', '協働'] if L == 'ja' else ['Type', 'Material', 'Technology', 'Location', 'Year', 'Status', 'Partners']
+    vals = [p['type'], p['input'], p['tech'], p['place'], p['year'], p['status'], x.get('partners', '')]
     meta = ''.join(f'<span>{a}</span><span>{_clean(v)}</span>' for a, v in zip(lab, vals) if _clean(v))
-    rel = [N[x] for x in REL.get(p['id'], []) if x in N]
-    relh = ('<h2 class="sec">' + ('関連ニュース' if L == 'ja' else 'Related news') + '</h2><div class="rel" style="margin-bottom:96px">' +
-            ''.join(f'<a href="{pre}/news/?id={n["id"]}"><span class="en" style="color:#A9A69F;margin-right:16px">{n["date"]}</span>{(n["en"] or n["ja"]) if L == "en" else n["ja"]}</a>' for n in rel) + '</div>') if rel else ''
+    lead = f'<p>{_clean(p["desc"])}</p>' + (f'<p>{x["lead2"]}</p>' if x.get('lead2') else '')
+    pse = ('<section class="pse">' + ''.join(f'<div><span class="n en">{k+1:02d}</span><h3>{h}</h3><p>{t}</p></div>' for k, (h, t) in enumerate(x['pse'])) + '</section>') if x.get('pse') else ''
+    gal = ''
+    if X and X.get('gallery'):
+        gal = ('<h2 class="sec">' + ('写真と図' if L == 'ja' else 'Images') + '</h2><div class="pgal">' +
+               ''.join(f'<figure{" class=\"w\"" if w else ""}><img src="/assets/projects/{f}" alt="{cj if L == "ja" else ce}" loading="lazy"><figcaption>{cj if L == "ja" else ce}</figcaption></figure>' for f, cj, ce, w in X['gallery']) + '</div>')
+    vid = ''
+    if X and X.get('videos'):
+        vid = ('<h2 class="sec">' + ('動画' if L == 'ja' else 'Video') + '</h2><div class="pvid">' +
+               ''.join(f'<video src="{v}" controls muted playsinline preload="metadata"></video>' for v in X['videos']) + '</div>')
+    rel = [N[x_] for x_ in REL.get(p['id'], []) if x_ in N]
+    rows = [f'<a href="{pre}/news/?id={n["id"]}"><span class="en" style="color:#A9A69F;margin-right:16px">{n["date"]}</span>{(n["en"] or n["ja"]) if L == "en" else n["ja"]}</a>' for n in rel]
+    rows += [f'<a href="{u}" target="_blank" rel="noopener">{t}<span class="ext">↗</span></a>' for t, u in x.get('links', [])]
+    relh = ('<h2 class="sec">' + ('関連ニュース・リンク' if L == 'ja' else 'News & links') + '</h2><div class="rel" style="margin-bottom:96px">' + ''.join(rows) + '</div>') if rows else ''
     prv, nxt = P[i - 1], P[(i + 1) % len(P)]
     body = (f'<main><p class="eyebrow en"><a href="{pre}/projects/">PROJECT INDEX</a> · {i+1:03d}</p><h1 style="font-size:clamp(34px,4.6vw,68px);line-height:1.25">{p["title"]}</h1>'
             f'<img class="phero" src="{p["img"]}" alt="{p["title"]}">'
-            f'<div class="pbody"><div><p>{_clean(p["desc"])}</p><a class="cta2" href="{pre}/contact/?type=build">' + ('このプロジェクトについて問い合わせる' if L == 'ja' else 'Ask us about this project') + '</a></div>'
-            f'<div class="meta">{meta}</div></div>{relh}'
+            f'<div class="pbody"><div>{lead}<a class="cta2" href="{pre}/contact/?type=build">' + ('このプロジェクトについて問い合わせる' if L == 'ja' else 'Ask us about this project') + '</a></div>'
+            f'<div class="meta">{meta}</div></div>{pse}{gal}{vid}{relh}'
             f'<nav class="pn"><a href="{pre}/projects/{SLUG[prv["id"]]}/">← {prv["title"]}</a><a href="{pre}/projects/{SLUG[nxt["id"]]}/">{nxt["title"]} →</a></nav></main>')
     return shell(L, 'XENCE | ' + p['title'], body, f'/projects/{SLUG[p["id"]]}/')
 

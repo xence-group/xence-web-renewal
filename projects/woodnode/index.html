@@ -120,6 +120,18 @@ h2.sec{font-size:clamp(28px,3vw,44px);font-weight:900;margin:0 0 28px}
 .rel a{display:block;padding:18px 0;border-bottom:1px solid #333;font-size:15px}
 .pn{display:flex;justify-content:space-between;gap:24px;border-top:1px solid #333;padding-top:28px;font-size:14px;color:#A9A69F}
 .pn a{color:#A9A69F}.pn a:hover{color:#FF5528}
+.pse{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid #fff;margin:0 0 96px}
+.pse div{padding:32px 32px 8px 0}.pse div+div{padding-left:32px;border-left:1px solid #333}
+.pse .n{display:block;font-size:12px;letter-spacing:.14em;color:#FF5528;margin-bottom:14px}
+.pse h3{margin:0 0 16px;font-size:20px;font-weight:800}
+.pse p{margin:0;font-size:15px;line-height:2;color:#D8D6D1}
+.pgal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 24px;margin:0 0 96px}
+.pgal figure{margin:0}.pgal figure.w{grid-column:1/-1}
+.pgal img,.pgal video{width:100%;height:auto;display:block;background:#111}
+.pgal figcaption{margin-top:12px;font-size:13px;line-height:1.7;color:#A9A69F}
+.pvid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:0 0 96px}
+.pvid video{width:100%;aspect-ratio:16/9;display:block;background:#111}
+.rel a .ext{color:#FF5528;margin-left:8px}
 .cta2{display:inline-block;margin-top:48px;background:#fff;color:#000;padding:16px 28px;border-radius:999px;font-weight:700}.cta2:hover{color:#000;opacity:.85}
 @media (max-width:860px){
  header nav .sec{display:none}
@@ -134,6 +146,8 @@ h2.sec{font-size:clamp(28px,3vw,44px);font-weight:900;margin:0 0 28px}
  .dl{grid-template-columns:1fr}.dl dt{padding-bottom:0;border-bottom:0}
  .tl li{grid-template-columns:1fr;gap:4px}
  .pbody{grid-template-columns:1fr;gap:40px}
+ .pse{grid-template-columns:1fr}.pse div,.pse div+div{padding:28px 0 4px;border-left:0}.pse div+div{border-top:1px solid #333}
+ .pgal{grid-template-columns:1fr;gap:32px}
 }
 </style>
 </head>
@@ -145,7 +159,7 @@ h2.sec{font-size:clamp(28px,3vw,44px);font-weight:900;margin:0 0 28px}
 <span class="lang"><a href="/projects/woodnode/" style="color:#fff">JA</a> / <a href="/en/projects/woodnode/" style="color:#8a877f">EN</a></span>
 </nav>
 </header>
-<main><p class="eyebrow en"><a href="/projects/">PROJECT INDEX</a> · 006</p><h1 style="font-size:clamp(34px,4.6vw,68px);line-height:1.25">端材を建築にするジョイント（WoodNode）</h1><img class="phero" src="/assets/woodnode.jpg" alt="端材を建築にするジョイント（WoodNode）"><div class="pbody"><div><p>製材所で出る耳材を構造に使うための建築ジョイント。材ごとに違う形に合わせて金属3Dプリントで造形し、トポロジー最適化で強度と軽さを両立した。竹中工務店・シモダフランジ・野地木材工業と協働。アーバンインフラ・テクノロジー推進会議 優秀賞。</p><a class="cta2" href="/contact/?type=build">このプロジェクトについて問い合わせる</a></div><div class="meta"><span>種類</span><span>建築</span><span>素材</span><span>耳材・端材</span><span>技術</span><span>金属3Dプリント・トポロジー最適化</span><span>年</span><span>2024</span><span>状況</span><span>完成</span></div></div><h2 class="sec">関連ニュース</h2><div class="rel" style="margin-bottom:96px"><a href="/news/?id=241120"><span class="en" style="color:#A9A69F;margin-right:16px">2024/11/20</span>第36回技術研究発表会 優秀賞 | 金属3Dプリンター製接合部の開発が受賞しました</a></div><nav class="pn"><a href="/projects/waam-3d-printed-bench/">← 3Dプリントベンチ</a><a href="/projects/large-diameter-timber-house/">大径木の家 →</a></nav></main>
+<main><p class="eyebrow en"><a href="/projects/">PROJECT INDEX</a> · 006</p><h1 style="font-size:clamp(34px,4.6vw,68px);line-height:1.25">端材を建築にするジョイント（WoodNode）</h1><img class="phero" src="/assets/woodnode.jpg" alt="端材を建築にするジョイント（WoodNode）"><div class="pbody"><div><p>製材所で出る耳材を構造に使うための建築ジョイント。材ごとに違う形に合わせて金属3Dプリントで造形し、トポロジー最適化で強度と軽さを両立した。竹中工務店・シモダフランジ・野地木材工業と協働。アーバンインフラ・テクノロジー推進会議 優秀賞。</p><a class="cta2" href="/contact/?type=build">このプロジェクトについて問い合わせる</a></div><div class="meta"><span>種類</span><span>建築</span><span>素材</span><span>耳材・端材</span><span>技術</span><span>金属3Dプリント・トポロジー最適化</span><span>年</span><span>2024</span><span>状況</span><span>完成</span><span>協働</span><span>株式会社竹中工務店、株式会社シモダフランジ、野地木材工業株式会社</span></div></div><section class="pse"><div><span class="n en">01</span><h3>課題</h3><p>建築や製材の工程で角材として切り出せない「ミミ材」や「端材」などの未利用木材は、形が不均質で使いにくく、多くが廃棄されるか安価なチップに加工されている。</p></div><div><span class="n en">02</span><h3>取り組み</h3><p>金属3Dプリントを使い、1本ずつ形の違う木材をつなげる建築ジョイントを開発。トポロジー最適化でジョイントの形を決め、構造強度を保ったまま全体を軽くした。</p></div><div><span class="n en">03</span><h3>成果</h3><p>3Dプリント技術と既存のサプライチェーンをつなぎ、未利用木材を建築資源に変える実証に成功した。</p></div></section><h2 class="sec">写真と図</h2><div class="pgal"><figure><img src="/assets/projects/wn_arch_2026.webp" alt="ミミ材とジョイントで組んだアーチ" loading="lazy"><figcaption>ミミ材とジョイントで組んだアーチ</figcaption></figure><figure><img src="/assets/projects/wn_drone_2026.webp" alt="上空から" loading="lazy"><figcaption>上空から</figcaption></figure><figure><img src="/assets/projects/wn_joint_2026.webp" alt="4本の材をつなぐジョイント" loading="lazy"><figcaption>4本の材をつなぐジョイント</figcaption></figure><figure><img src="/assets/projects/wn_node_2026.webp" alt="ボルトで材を留める" loading="lazy"><figcaption>ボルトで材を留める</figcaption></figure><figure class="w"><img src="/assets/projects/wn_topology_2026.webp" alt="トポロジー最適化：構造シミュレーションを繰り返し、荷重に対して合理的な形に収束させる" loading="lazy"><figcaption>トポロジー最適化：構造シミュレーションを繰り返し、荷重に対して合理的な形に収束させる</figcaption></figure><figure><img src="/assets/projects/wn_offcuts_2026.webp" alt="製材所で出たミミ材" loading="lazy"><figcaption>製材所で出たミミ材</figcaption></figure><figure><img src="/assets/projects/wn_node_sky_2026.webp" alt="ジョイント単体" loading="lazy"><figcaption>ジョイント単体</figcaption></figure><figure><img src="/assets/projects/wn_detail_2026.webp" alt="積層痕が残るジョイントの断面" loading="lazy"><figcaption>積層痕が残るジョイントの断面</figcaption></figure><figure><img src="/assets/projects/wa_robot_2026.webp" alt="金属3Dプリントの造形装置" loading="lazy"><figcaption>金属3Dプリントの造形装置</figcaption></figure><figure><img src="/assets/projects/wn_concept_2026.webp" alt="コンセプトイメージ：ジョイントを使った大空間" loading="lazy"><figcaption>コンセプトイメージ：ジョイントを使った大空間</figcaption></figure></div><h2 class="sec">関連ニュース・リンク</h2><div class="rel" style="margin-bottom:96px"><a href="/news/?id=241120"><span class="en" style="color:#A9A69F;margin-right:16px">2024/11/20</span>第36回技術研究発表会 優秀賞 | 金属3Dプリンター製接合部の開発が受賞しました</a><a href="https://note.com/xence/n/n73ffee428ab1" target="_blank" rel="noopener">note：プロジェクトの解説<span class="ext">↗</span></a><a href="https://prtimes.jp/main/html/rd/p/000000003.000123873.html" target="_blank" rel="noopener">プレスリリース（PR TIMES）<span class="ext">↗</span></a></div><nav class="pn"><a href="/projects/waam-3d-printed-bench/">← 3Dプリントベンチ</a><a href="/projects/large-diameter-timber-house/">大径木の家 →</a></nav></main>
 <footer>
 <div><p class="f en"><img src="/assets/logo_xence_wh_2026.svg" alt="XENCE" width="103" height="18" style="height:18px;width:auto;display:block"></p>株式会社XENCE ／ XENCE一級建築士事務所<br>愛知県知事登録（い－4）第14198号</div>
 <div>Nagoya — 愛知県名古屋市中区栄1-29-29 SIMON 10 SAKAE 401</div>

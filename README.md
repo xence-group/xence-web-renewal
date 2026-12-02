@@ -43,3 +43,10 @@ Live at xencegroup.com (Cloudflare Pages). Pages only on the old STUDIO site are
 - `/research/` (and `/en/research/`) list XENCE Research Reports. Visitors can search, filter by theme, sort (newest / oldest / number / title) and switch card / list view; the state is kept in the URL (`?theme=energy&sort=old&view=list`).
 - Data lives in `src/research.json`. To add a report: put the PDFs and stills in `assets/research/` under new file names (`r02_ja_v1.pdf`, `r02_still_ja_v1.png`…), add an entry, then run `python3 src/pages.py && python3 src/seo/build.py`. The download keeps a readable Japanese file name through the `download` attribute.
 - Each report page opens with a motion graphic drawn in a canvas (`lib/heatfield.js`, scene `heat`). The same code draws the still used for cards and OGP (`still:true, t:KEY_T`), so motion and stills always match. Add a new scene per report and register it in `SCENES`.
+
+## Project pages restored from STUDIO (2026-12-02)
+
+- The old STUDIO pages `/products/greenhouse`, `/products/Rewood`, `/products/WAAM_chair` and `/products/WoodNode` (also `/works/...`, `/en/...`) now 301 to `/projects/circular-timber-greenhouse/`, `/projects/wood-flour-resin-pellets/`, `/projects/waam-3d-printed-bench/` and `/projects/woodnode/`. `/greenhouse` goes to the greenhouse project page.
+- Their content (problem / approach / outcome, partners, links, photos) was recovered from the Wayback Machine snapshot of 2026-06-05 and lives in `src/projects_detail.json` (key = project id in `app.js`). `src/pages.py` renders it into the project page: lead, meta (+ partners), three-column problem / approach / outcome, image grid with captions (`"w"` = full width), videos, news & links.
+- Photos are in `assets/projects/*_2026.webp` at about 1040 px wide (captured from the old site, not the originals). Replace them with originals from Drive under new file names when available.
+- The three greenhouse videos still load from STUDIO's asset bucket (`storage.googleapis.com/studio-design-asset-files/...`). Re-host them before the STUDIO project is deleted.

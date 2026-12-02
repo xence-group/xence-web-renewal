@@ -1,0 +1,146 @@
+{
+  "_note": "Detail content for project pages (/projects/<slug>/). Restored from the old STUDIO pages /products/<old slug> (Wayback Machine, 2026-06-05) on 2026-12-02. Images were re-hosted in assets/projects/ (about 1040 px wide, captured from the old site). Videos still load from STUDIO's asset bucket. Keys are project ids in app.js (p1, p8, p11, p12).",
+  "p1": {
+    "old": "greenhouse",
+    "ja": {
+      "pse": [
+        ["課題", "国産木材の約45%が未利用のまま廃棄・焼却されており、貴重な森林資源が有効活用されずCO2排出の一因となっている。"],
+        ["取り組み", "製材所で発生する未利用木材を建築資産として再利用する「サーキュラー木造温室™」を開発。全パーツが分解・再構築可能なモジュラー設計を採用し、地域の未利用材を「炭素貯蔵する建築資産」へと変革する循環モデルを構築した。"],
+        ["成果", "鉄骨温室と比較して1haあたり約1,000トン以上のCO2削減・固定効果を実現。地域の未利用材活用により輸入依存を脱却し、環境性能（CO2排出量・貯蔵量）を非財務情報として可視化できる、持続可能な地域経済と森林再生の仕組みを提案した。"]
+      ],
+      "partners": "",
+      "links": [
+        ["グッドデザイン賞 2025 受賞（G-Mark）", "https://www.g-mark.org/gallery/winners/32784"],
+        ["ウッドデザイン賞 2025 受賞", "https://www.wooddesign.jp/db/production/2454/"]
+      ]
+    },
+    "en": {
+      "pse": [
+        ["Problem", "Around 45% of Japan’s domestic timber goes unused and is discarded or burned, so valuable forest resources are wasted and add to CO2 emissions."],
+        ["Approach", "We developed the Circular Timber Greenhouse™, which reuses timber left over at sawmills as a building asset. Every part can be taken apart and rebuilt, turning local unused wood into an asset that keeps its carbon stored."],
+        ["Outcome", "Compared with a steel greenhouse, it cuts and stores more than about 1,000 tonnes of CO2 per hectare. Using local wood reduces reliance on imports, and its carbon performance (emissions and storage) can be reported as non-financial information."]
+      ],
+      "partners": "",
+      "links": [
+        ["Good Design Award 2025 (G-Mark)", "https://www.g-mark.org/gallery/winners/32784"],
+        ["Japan Wood Design Award 2025", "https://www.wooddesign.jp/db/production/2454/"]
+      ]
+    },
+    "gallery": [
+      ["gh_day_2026.webp", "外観", "Exterior", ""],
+      ["gh_interior_day_2026.webp", "内部。トマトを栽培している", "Inside, growing tomatoes", ""],
+      ["gh_side_2026.webp", "側面", "Side elevation", ""],
+      ["gh_aisle_2026.webp", "通路と外周の木製フレーム", "Aisle and perimeter timber frame", ""],
+      ["gh_night_2026.webp", "夜景", "At night", ""],
+      ["gh_offcut_diagram_2026.webp", "製材で余る部分（赤）。木取りで余る台形材と、製材機ごとの端材の出方", "Where offcuts come from (red): trapezoidal pieces left by log cutting, and offcuts from double- and single-band saws", "w"],
+      ["gh_build_2026.webp", "建方", "Erection", ""],
+      ["gh_model_views_2026.webp", "3Dモデル", "3D model", "w"],
+      ["gh_model_detail_2026.webp", "3Dモデル：柱と小屋組の接合", "3D model: column and roof truss joints", ""],
+      ["gh_model_roof_2026.webp", "3Dモデル：連棟の小屋組", "3D model: roof trusses of linked units", ""],
+      ["gh_concept_farm_2026.webp", "コンセプトイメージ（AI生成）：地域の農園での活用", "Concept image (AI-generated): use on a community farm", ""],
+      ["gh_concept_aerial_2026.webp", "コンセプトイメージ（AI生成）：施設園芸団地への展開", "Concept image (AI-generated): a greenhouse district", ""]
+    ],
+    "videos": [
+      "https://storage.googleapis.com/studio-design-asset-files/projects/nBW2GmZyOv/s-1920x1080_bb1c18ef-ff17-42ca-9caf-540775235b63.mp4",
+      "https://storage.googleapis.com/studio-design-asset-files/projects/nBW2GmZyOv/s-1920x1080_400f3d82-4de2-4b7c-b496-0c79e3d64040.mp4",
+      "https://storage.googleapis.com/studio-design-asset-files/projects/nBW2GmZyOv/s-1920x1080_ca4c6ad1-e7ce-4987-ab17-5bb2d78cd5e8.mp4"
+    ]
+  },
+  "p8": {
+    "old": "Rewood",
+    "ja": {
+      "pse": [
+        ["課題", "都市の木造化で普及したCLTや集成材などの「エンジニアリングウッド」は接着剤を含むため再利用が難しく、解体後は廃棄や燃料化されるのが一般的である。"],
+        ["取り組み", "廃棄されるエンジニアリングウッドを独自のフローで木粉化し、生分解性樹脂と配合した新素材を開発。3Dプリンティングや押出成形などのデジタル技術を組み合わせ、解体・分解・再成形が都市の中で完結する資源循環モデルを構築した。"],
+        ["成果", "リサイクルが難しいとされてきたエンジニアリングウッドを、3Dプリンターや押出成形で使える生分解性樹脂素材にする実証実験に成功。単なるリサイクル建材にとどまらず、都市そのものを資源の起点（未来の森）と捉え直すエコシステムを示した。"]
+      ],
+      "partners": "株式会社竹中工務店、倉敷紡績株式会社",
+      "links": []
+    },
+    "en": {
+      "pse": [
+        ["Problem", "Engineered wood such as CLT and glulam, now common as cities build in timber, contains adhesive. It is hard to reuse and is usually discarded or burned as fuel after demolition."],
+        ["Approach", "We mill discarded engineered wood into flour through our own process and compound it with biodegradable resin. Combined with 3D printing and extrusion, the material can be taken apart and reshaped within the city."],
+        ["Outcome", "Trials showed that engineered wood, long considered hard to recycle, can become a biodegradable resin material for 3D printing and extrusion — treating the city itself as a source of material, a forest of the future."]
+      ],
+      "partners": "Takenaka Corporation, Kurabo Industries",
+      "links": []
+    },
+    "gallery": [
+      ["rw_pellets_2026.webp", "木粉樹脂ペレット", "Wood-flour resin pellets", ""],
+      ["rw_chips_2026.webp", "エンジニアリングウッドの端材を粉砕したチップ", "Chipped engineered-wood offcuts", ""],
+      ["rw_samples_2026.webp", "樹種（カラマツ集成・合板・スギ集成）と樹脂（Bio-PBS・PP）の組み合わせ試料", "Samples: larch glulam, plywood and cedar glulam compounded with Bio-PBS or PP", ""],
+      ["rw_display_2026.webp", "原料から成形品まで", "From raw chips to a moulded piece", ""],
+      ["rw_print_2026.webp", "木粉樹脂の3Dプリント", "3D printing with wood-flour resin", ""]
+    ],
+    "videos": []
+  },
+  "p11": {
+    "old": "WAAM_chair",
+    "ja": {
+      "lead2": "トポロジー最適化で形状を決め、高いデザイン性と全体の軽量化を両立した。設計と3Dモデリングを担当。",
+      "pse": [],
+      "partners": "大同特殊鋼株式会社、株式会社竹中工務店、株式会社シモダフランジ",
+      "links": [
+        ["大同特殊鋼による評価試験のプレスリリース（2026年1月）", "https://www.daido.co.jp/about/release/2026/260127_waam.html"]
+      ]
+    },
+    "en": {
+      "lead2": "The form was found by topology optimisation, giving a strong design and a lighter piece overall. XENCE did the design and 3D modelling.",
+      "pse": [],
+      "partners": "Daido Steel, Takenaka Corporation, Shimoda Flange",
+      "links": [
+        ["Daido Steel press release on the evaluation tests (Jan 2026, in Japanese)", "https://www.daido.co.jp/about/release/2026/260127_waam.html"]
+      ]
+    },
+    "gallery": [
+      ["wa_stool_2026.webp", "全景", "Overall view", ""],
+      ["wa_sit_2026.webp", "座った様子", "In use", ""],
+      ["wa_seat_2026.webp", "座面の格子", "Lattice seat", ""],
+      ["wa_carry_2026.webp", "二人で持ち上げる", "Lifted by two people", ""],
+      ["wa_under_2026.webp", "下から見上げる", "From below", ""],
+      ["wa_robot_2026.webp", "WAAM（ワイヤアーク積層造形）の造形装置", "WAAM (wire arc additive manufacturing) cell", ""]
+    ],
+    "videos": []
+  },
+  "p12": {
+    "old": "WoodNode",
+    "ja": {
+      "pse": [
+        ["課題", "建築や製材の工程で角材として切り出せない「ミミ材」や「端材」などの未利用木材は、形が不均質で使いにくく、多くが廃棄されるか安価なチップに加工されている。"],
+        ["取り組み", "金属3Dプリントを使い、1本ずつ形の違う木材をつなげる建築ジョイントを開発。トポロジー最適化でジョイントの形を決め、構造強度を保ったまま全体を軽くした。"],
+        ["成果", "3Dプリント技術と既存のサプライチェーンをつなぎ、未利用木材を建築資源に変える実証に成功した。"]
+      ],
+      "partners": "株式会社竹中工務店、株式会社シモダフランジ、野地木材工業株式会社",
+      "links": [
+        ["note：プロジェクトの解説", "https://note.com/xence/n/n73ffee428ab1"],
+        ["プレスリリース（PR TIMES）", "https://prtimes.jp/main/html/rd/p/000000003.000123873.html"]
+      ]
+    },
+    "en": {
+      "pse": [
+        ["Problem", "Slabs and offcuts that cannot be cut into square timber are irregular and hard to use, so most are thrown away or chipped for little value."],
+        ["Approach", "We developed a structural joint, metal 3D-printed, that connects pieces of wood that are each a different shape. Topology optimisation set the joint’s form, keeping it strong while making the whole structure lighter."],
+        ["Outcome", "The trial connected 3D printing with the existing supply chain and showed that unused timber can become a building resource."]
+      ],
+      "partners": "Takenaka Corporation, Shimoda Flange, Noji Lumber",
+      "links": [
+        ["note: about the project (in Japanese)", "https://note.com/xence/n/n73ffee428ab1"],
+        ["Press release (PR TIMES, in Japanese)", "https://prtimes.jp/main/html/rd/p/000000003.000123873.html"]
+      ]
+    },
+    "gallery": [
+      ["wn_arch_2026.webp", "ミミ材とジョイントで組んだアーチ", "Arch built from slabs and joints", ""],
+      ["wn_drone_2026.webp", "上空から", "From above", ""],
+      ["wn_joint_2026.webp", "4本の材をつなぐジョイント", "A joint connecting four members", ""],
+      ["wn_node_2026.webp", "ボルトで材を留める", "Members bolted to the node", ""],
+      ["wn_topology_2026.webp", "トポロジー最適化：構造シミュレーションを繰り返し、荷重に対して合理的な形に収束させる", "Topology optimisation: repeated structural simulation converges on a form suited to the loads", "w"],
+      ["wn_offcuts_2026.webp", "製材所で出たミミ材", "Slabs from the sawmill", ""],
+      ["wn_node_sky_2026.webp", "ジョイント単体", "A single joint", ""],
+      ["wn_detail_2026.webp", "積層痕が残るジョイントの断面", "Joint section with visible print layers", ""],
+      ["wa_robot_2026.webp", "金属3Dプリントの造形装置", "Metal 3D printing cell", ""],
+      ["wn_concept_2026.webp", "コンセプトイメージ：ジョイントを使った大空間", "Concept image: a large space built with the joints", ""]
+    ],
+    "videos": []
+  }
+}
