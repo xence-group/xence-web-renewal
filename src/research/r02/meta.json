@@ -1,0 +1,62 @@
+{
+  "ja": {
+    "title": "私たちの暮らしの境界はどこにひくべきか——流域を認識論的アプローチで見つめ直す",
+    "title_cover": "私たちの暮らしの境界は<br>どこにひくべきか",
+    "subtitle": "流域を認識論的アプローチで見つめ直す——風土の単位としての流域",
+    "short": "暮らしの境界と流域",
+    "tagline": "流域は、測る線だけではない。水が集まる地形と、その水とかかわって組み立てられた暮らしが、互いを形づくりながら重なる範囲である。",
+    "caption": "流域の場。マスの大きさが標高を表す。雨が谷に集まり、谷の底に集落と田が並び、測る境界（分水界）と生きる境界（生活圏）が重なっていく。",
+    "purpose": "日本で広がる「流域」と、欧州で再び語られる bioregion（生命地域）は、同じものとして扱われることが多い。本報告は、和辻哲郎の風土論とベルクの通態の考え方から、流域を「地形と暮らしが互いを形づくりながら重なる範囲」として定義し直し、暮らしの境界をどこにどう引くかを示す。",
+    "method": "流域と bioregion をめぐる水文学・流域統治論・bioregion 思想・風土学・境界論の文献を整理し、地形・制度・風土の三つの流域を区別した。あわせて15の国際的な境界概念を8軸で符号化して比較し、結論の頑健性を4通りの揺らし方で確かめた。長良川流域について公開資料を整理し、上流と下流で検証する実証計画を立てた。",
+    "findings": [
+      ["流域には三つの顔がある", "分水界で測る「地形としての流域」、法律が定める「制度としての流域」、地形と暮らしの往復が積み重なった「風土としての流域」。日本の流域論から抜け落ちているのは三つ目である。"],
+      ["風土としての流域は、地形と暮らしの往復から生まれる", "和辻は風土を人の外にある自然環境と区別し、ベルクは人と環境が互いを成り立たせる関係を通態と呼んだ。谷が暮らしの範囲を決め、暮らしが棚田・用水・堤・植林で谷をつくり変える。"],
+      ["bioregion は選び直す境界、日本の谷の流域はすでにある境界", "bioregion は失った土地とのつながりを住み直す運動の語として生まれた。日本の山間では、そのつながりは地形と暮らしの往復としてすでにあり、法律にも定められている。"],
+      ["制度の上では、日本の流域は欧州の水の統治に近い", "15概念の比較で、日本の法定流域に最も近いのは EU の river basin district（距離2／16）、次いで IWRM と ridge to reef だった。bioregion 系はいずれも6以上離れていた。"],
+      ["「自然な境界」の政治には、住民が描く範囲を重ねて答える", "地図だけで引いた流域は「自然だから正しい」境界として政治に使われやすい。住民の認知地図と重ねることで、誰が線を引いたかが見える境界になる。"],
+      ["長良川では、風土としての流域はまだ誰も描いていない", "水の境界は流域単位で引かれているが、食は認定地域、資金は県単位で、木材と生活圏は未調査である。上流の「谷の流域」と下流の「輪中の流域」で、測る流域と生きる流域の重なりを比べる。"]
+    ],
+    "figures": [
+      ["3", "つの流域", "地形・制度・風土。日本の流域論から抜けているのは風土としての流域", "本報告"],
+      ["2", "／16", "日本の法定流域と EU の river basin district の距離。15概念の中で最も近い", "本報告 付録A"],
+      ["約360", "倍", "One Earth の bioregion の平均面積と長良川流域の比", "One Earth・国土交通省"],
+      ["84", "計画", "国が「流域水循環計画」として公表した地域の計画（2025年3月時点）", "内閣官房"],
+      ["2.0", "%", "2か所の符号を同時に変えたとき比較の結論が崩れた割合（13,641通り中271通り）", "本報告 付録A"],
+      ["2015", "年", "「清流長良川の鮎」が FAO の世界農業遺産に認定された年", "FAO"]
+    ],
+    "toc": ["序論", "三つの流域", "風土学から見た流域", "bioregion との違い", "「自然な境界」の政治", "風土としての流域をどう知るか", "長良川で見えること", "結論：暮らしの境界はどこにひくべきか", "付録A　15の境界概念の比較", "付録B　実証編の計画", "付録C　草稿段階での検討の記録", "参考文献"],
+    "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
+    "cite": "出典：株式会社XENCE『XENCE Research Report No.02』（2026年12月）",
+    "colophon": "XENCE Research Report No.02　私たちの暮らしの境界はどこにひくべきか——流域を認識論的アプローチで見つめ直す<br>第1版　2026年12月<br>著者：小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）<br>発行：株式会社XENCE　〒460-0008 愛知県名古屋市中区栄一丁目29番地29号 SIMON 10 SAKAE 401　xencegroup.com<br>引用するときは「株式会社XENCE『XENCE Research Report No.02』（2026年12月）」と出典を明記してください。本報告の内容は2026年12月2日時点で確認した公開情報にもとづきます。図はすべて本報告のために作成しました。"
+  },
+  "en": {
+    "title": "Where Should We Draw the Boundaries of Our Lives? Rethinking the Catchment through Epistemology",
+    "title_cover": "Where should we draw<br>the boundaries of our lives?",
+    "subtitle": "Rethinking the catchment through epistemology: the catchment as fūdo",
+    "short": "The boundaries of our lives",
+    "tagline": "A catchment is more than a line we measure. It is where the terrain that gathers water, and the ways of life built around that water, have shaped each other until they coincide.",
+    "caption": "Catchment field. Each square is drawn at a size proportional to elevation. Rain gathers in the valley, hamlets and paddies settle along its floor, and the measured boundary (the divide) and the lived boundary (the living area) come to overlap.",
+    "purpose": "Japan's spreading talk of ryūiki (catchments) and Europe's renewed interest in the bioregion are often treated as the same thing. Drawing on Watsuji Tetsurō's idea of fūdo and Augustin Berque's notion of trajection, this report redefines the catchment as the area where terrain and livelihood have shaped each other until they coincide, and sets out where, and how, the boundaries of everyday life might be drawn.",
+    "method": "We reviewed the literature on catchments and bioregions across hydrology, water governance, bioregional thought, the philosophy of fūdo and boundary studies, and distinguished three catchments: as terrain, as institution and as fūdo. We coded fifteen international boundary concepts on eight axes, compared them, and tested the robustness of the result in four ways. For the Nagara River we compiled public sources and planned an empirical comparison of its upper and lower reaches.",
+    "findings": [
+      ["A catchment has three faces", "The catchment as terrain, measured by the divide; the catchment as institution, designated by law; and the catchment as fūdo, built up by the exchange between terrain and livelihood. Japanese thinking about catchments tends to leave out the third."],
+      ["The fūdo-catchment grows from an exchange between terrain and life", "Watsuji distinguished fūdo from a natural environment outside us; Berque called the relationship through which people and surroundings bring each other into being trajection. The valley sets the bounds of life; life remakes the valley with terraces, channels, levees and forests."],
+      ["The bioregion is chosen again; Japan's valley catchment already exists", "The bioregion was born as the language of a movement to reinhabit lost ties to the land. In Japan's mountain valleys those ties already exist in the exchange between terrain and livelihood, and are written into law."],
+      ["Institutionally, Japan's catchment is close to European water governance", "Among fifteen concepts, the closest to Japan's statutory catchment is the EU river basin district (distance 2/16), followed by IWRM and ridge to reef. Every bioregional concept is 6 or more away."],
+      ["Answer the politics of 'natural' boundaries with the areas residents draw", "A catchment drawn from maps alone is easily used as a boundary that is right because it is natural. Overlaid with residents' mental maps, it becomes a boundary whose authors are visible."],
+      ["On the Nagara, nobody has yet drawn the fūdo-catchment", "Water is managed by catchment, but food follows a designated area and money a prefecture; timber and living areas have not been studied. We will compare measured and lived catchments in the upstream valleys and the downstream ring-levee country."]
+    ],
+    "figures": [
+      ["3", "catchments", "Terrain, institution and fūdo. The fūdo-catchment is what Japanese thinking leaves out", "This report"],
+      ["2", "/ 16", "Distance between Japan's statutory catchment and the EU river basin district, the closest of fifteen concepts", "This report, Appendix A"],
+      ["≈360", "×", "Mean area of One Earth's bioregions relative to the Nagara River catchment", "One Earth; MLIT"],
+      ["84", "plans", "Local plans published by the national government as catchment water-cycle plans (March 2025)", "Cabinet Secretariat"],
+      ["2.0", "%", "Share of two-cell recodings that overturned the comparison (271 of 13,641)", "This report, Appendix A"],
+      ["2015", "", "Year 'Ayu of the Nagara River System' was designated a Globally Important Agricultural Heritage System", "FAO"]
+    ],
+    "toc": ["Introduction", "Three catchments", "The catchment seen through fūdo", "How it differs from the bioregion", "The politics of 'natural' boundaries", "How to know the fūdo-catchment", "What the Nagara River shows", "Conclusion: where should we draw the boundaries of our lives?", "Appendix A　Comparing fifteen boundary concepts", "Appendix B　Plan for the empirical study", "Appendix C　Record of review at draft stage", "References"],
+    "author": "Kotaro Ozawa (Founder & CEO, XENCE Inc.; first-class registered architect)",
+    "cite": "Source: XENCE Inc., XENCE Research Report No.02 (December 2026)",
+    "colophon": "XENCE Research Report No.02　Where Should We Draw the Boundaries of Our Lives? Rethinking the Catchment through Epistemology<br>1st edition, December 2026<br>Author: Kotaro Ozawa (Founder & CEO, XENCE Inc.; first-class registered architect)<br>Published by XENCE Inc., SIMON 10 SAKAE 401, 1-29-29 Sakae, Naka-ku, Nagoya, Aichi 460-0008, Japan. xencegroup.com<br>Please cite as: XENCE Inc., XENCE Research Report No.02 (December 2026). This report is based on public information checked on 2 December 2026. All figures were drawn for this report."
+  }
+}

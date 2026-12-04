@@ -1,25 +1,65 @@
 {
   "_note": "XENCE Research の掲載データ。1件追加するたびに、PDF・静止画を assets/research/ に置き、python3 src/pages.py を実行する。番号(no)は発行順の通し番号で、一覧の並び順は閲覧者が変えられる。",
   "themes": {
-    "energy": {"ja": "エネルギー・熱", "en": "Energy & heat"},
-    "datacenter": {"ja": "データセンター", "en": "Data centres"},
-    "greenhouse": {"ja": "温室・農業", "en": "Greenhouses & farming"},
-    "aquaculture": {"ja": "陸上養殖", "en": "Aquaculture"},
-    "region": {"ja": "地域", "en": "Communities"},
-    "policy": {"ja": "政策・制度", "en": "Policy"}
+    "energy": {
+      "ja": "エネルギー・熱",
+      "en": "Energy & heat"
+    },
+    "datacenter": {
+      "ja": "データセンター",
+      "en": "Data centres"
+    },
+    "greenhouse": {
+      "ja": "温室・農業",
+      "en": "Greenhouses & farming"
+    },
+    "aquaculture": {
+      "ja": "陸上養殖",
+      "en": "Aquaculture"
+    },
+    "region": {
+      "ja": "地域",
+      "en": "Communities"
+    },
+    "policy": {
+      "ja": "政策・制度",
+      "en": "Policy"
+    },
+    "catchment": {
+      "ja": "流域・風土",
+      "en": "Catchments & fūdo"
+    }
   },
   "reports": [
     {
       "no": "01",
       "slug": "data-centre-waste-heat",
       "date": "2026-11-30",
-      "edition": {"ja": "第1版", "en": "1st edition"},
-      "themes": ["energy", "datacenter", "greenhouse", "region"],
+      "edition": {
+        "ja": "第1版",
+        "en": "1st edition"
+      },
+      "themes": [
+        "energy",
+        "datacenter",
+        "greenhouse",
+        "region"
+      ],
       "scene": "heat",
       "still": "/assets/research/r01_still_{lang}_v1.png",
       "pdf": {
-        "ja": {"href": "/assets/research/r01_ja_v1.pdf", "name": "XENCE_Research_No01_データセンター排熱と地域価値_第1版.pdf", "pages": 44, "size": "0.5 MB"},
-        "en": {"href": "/assets/research/r01_en_v1.pdf", "name": "XENCE_Research_No01_Data_Centre_Waste_Heat_1st_edition.pdf", "pages": 48, "size": "0.4 MB"}
+        "ja": {
+          "href": "/assets/research/r01_ja_v1.pdf",
+          "name": "XENCE_Research_No01_データセンター排熱と地域価値_第1版.pdf",
+          "pages": 44,
+          "size": "0.5 MB"
+        },
+        "en": {
+          "href": "/assets/research/r01_en_v1.pdf",
+          "name": "XENCE_Research_No01_Data_Centre_Waste_Heat_1st_edition.pdf",
+          "pages": 48,
+          "size": "0.4 MB"
+        }
       },
       "ja": {
         "title": "データセンター排熱の利用可能性と、低温域の再利用による地域価値の創出",
@@ -29,23 +69,84 @@
         "purpose": "データセンターの排熱をどこまで使えるかを整理し、温室・陸上養殖・プールなどの低温域（おおむね15〜35℃）での再利用によって、データセンターが地域にとっての価値を生むための建築的な方法を示す。",
         "method": "2026年11月までに公表された政策、業界調査、事業者の発表、学術論文を調べ、排熱を温室・陸上養殖に使う世界の事例17件と、ヒートポンプで地域熱供給に送る事例10件を、温度・距離・規模・事業の組み立て・成果で比較した。",
         "findings": [
-          ["熱は必ず出る", "データセンターに入った電気はほぼすべて熱になる。世界の消費電力は2024年の約415TWhから2030年に約950TWhへ倍増する見通しで、同じ量の熱が毎年生まれる。"],
-          ["熱は義務と地域の両方から問われ始めた", "ドイツは新設に排熱の再利用率（ERF）10%以上を課し、EUは1MW以上に費用便益分析を求める。日本では立地を巡る摩擦が強まり、国と業界が地域共生の指針づくりを始めた。"],
-          ["高温域は北欧で事業として成立している", "ヒートポンプで70〜85℃に上げて地域熱供給に送る方式はOdense（年215GWh）などで稼働しているが、既存の熱導管網が前提で、日本の大半には当てはまらない。"],
-          ["低温域の直接利用はまだ少ないが、条件ははっきりしている", "17事例のうち稼働中は3件、パイロットは2件。その5件はいずれも熱の受け手が1km以内にあり、3件はヒートポンプを使っていない。"],
-          ["成否を分けるのは温度・距離・需要", "供給温度が受け手の必要温度以上で、受け手を1km以内に一緒に計画でき、需要が通年で平らか生産物の単価が高い。三つがそろうと、低温の熱は価値に変わる。"],
-          ["1〜10MWの中規模が空白である", "事例は小さな都市型温室と巨大施設に二分される。IT負荷1MWの回収熱で、外皮の性能に応じて約3,200〜7,600㎡の温室を暖められる（本報告の試算）。"],
-          ["地域価値は5つの形で生まれる", "エネルギーとCO2、食と一次産業、雇用・産業・ブランド、防災・公共性、合意形成と景観。データセンターは迷惑施設から地域の施設に変わりうる。"]
+          [
+            "熱は必ず出る",
+            "データセンターに入った電気はほぼすべて熱になる。世界の消費電力は2024年の約415TWhから2030年に約950TWhへ倍増する見通しで、同じ量の熱が毎年生まれる。"
+          ],
+          [
+            "熱は義務と地域の両方から問われ始めた",
+            "ドイツは新設に排熱の再利用率（ERF）10%以上を課し、EUは1MW以上に費用便益分析を求める。日本では立地を巡る摩擦が強まり、国と業界が地域共生の指針づくりを始めた。"
+          ],
+          [
+            "高温域は北欧で事業として成立している",
+            "ヒートポンプで70〜85℃に上げて地域熱供給に送る方式はOdense（年215GWh）などで稼働しているが、既存の熱導管網が前提で、日本の大半には当てはまらない。"
+          ],
+          [
+            "低温域の直接利用はまだ少ないが、条件ははっきりしている",
+            "17事例のうち稼働中は3件、パイロットは2件。その5件はいずれも熱の受け手が1km以内にあり、3件はヒートポンプを使っていない。"
+          ],
+          [
+            "成否を分けるのは温度・距離・需要",
+            "供給温度が受け手の必要温度以上で、受け手を1km以内に一緒に計画でき、需要が通年で平らか生産物の単価が高い。三つがそろうと、低温の熱は価値に変わる。"
+          ],
+          [
+            "1〜10MWの中規模が空白である",
+            "事例は小さな都市型温室と巨大施設に二分される。IT負荷1MWの回収熱で、外皮の性能に応じて約3,200〜7,600㎡の温室を暖められる（本報告の試算）。"
+          ],
+          [
+            "地域価値は5つの形で生まれる",
+            "エネルギーとCO2、食と一次産業、雇用・産業・ブランド、防災・公共性、合意形成と景観。データセンターは迷惑施設から地域の施設に変わりうる。"
+          ]
         ],
         "figures": [
-          ["415→945", "TWh", "世界のデータセンターの電力消費（2024年→2030年見通し）。同じ量の熱が毎年生まれる", "IEA"],
-          ["10", "%以上", "ドイツが2026年7月以降の新設データセンターに求める排熱の再利用率（ERF）", "EnEfG §11"],
-          ["17", "件", "データセンターの排熱を温室・陸上養殖に使う世界の事例。稼働中は3件", "XENCE調べ"],
-          ["1", "km以内", "稼働中・パイロットの低温事例で、データセンターから熱の受け手までの距離", "XENCE調べ"],
-          ["215", "GWh/年", "Odense（デンマーク）でMetaの排熱から地域熱供給に送られる熱量。12,000戸超に相当", "Ramboll"],
-          ["×2", "以上", "同じ排熱で暖められる温室の面積の差。外皮の断熱性能だけで変わる", "XENCE試算"]
+          [
+            "415→945",
+            "TWh",
+            "世界のデータセンターの電力消費（2024年→2030年見通し）。同じ量の熱が毎年生まれる",
+            "IEA"
+          ],
+          [
+            "10",
+            "%以上",
+            "ドイツが2026年7月以降の新設データセンターに求める排熱の再利用率（ERF）",
+            "EnEfG §11"
+          ],
+          [
+            "17",
+            "件",
+            "データセンターの排熱を温室・陸上養殖に使う世界の事例。稼働中は3件",
+            "XENCE調べ"
+          ],
+          [
+            "1",
+            "km以内",
+            "稼働中・パイロットの低温事例で、データセンターから熱の受け手までの距離",
+            "XENCE調べ"
+          ],
+          [
+            "215",
+            "GWh/年",
+            "Odense（デンマーク）でMetaの排熱から地域熱供給に送られる熱量。12,000戸超に相当",
+            "Ramboll"
+          ],
+          [
+            "×2",
+            "以上",
+            "同じ排熱で暖められる温室の面積の差。外皮の断熱性能だけで変わる",
+            "XENCE試算"
+          ]
         ],
-        "toc": ["データセンターの熱が問われている", "どれだけの熱が、何度で出て、どこで使えるか", "高温域：ヒートポンプで地域熱供給へ送る", "低温域：温室と陸上養殖", "温度・距離・需要の枠組み", "地域価値の5つのかたち", "建築としての設計手法", "事業の組み立てと規模別の適用", "結論と提言"],
+        "toc": [
+          "データセンターの熱が問われている",
+          "どれだけの熱が、何度で出て、どこで使えるか",
+          "高温域：ヒートポンプで地域熱供給へ送る",
+          "低温域：温室と陸上養殖",
+          "温度・距離・需要の枠組み",
+          "地域価値の5つのかたち",
+          "建築としての設計手法",
+          "事業の組み立てと規模別の適用",
+          "結論と提言"
+        ],
         "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
         "cite": "出典：株式会社XENCE『XENCE Research Report No.01』（2026年11月）"
       },
@@ -57,25 +158,299 @@
         "purpose": "This report sets out how much of a data centre's waste heat can realistically be put to use, and how architecture can turn its low-temperature reuse — in greenhouses, land-based aquaculture, pools and similar uses at roughly 15–35 °C — into lasting value for the surrounding community.",
         "method": "We reviewed policy documents, industry surveys, company announcements and academic papers published up to November 2026, and compared 17 projects that use data centre heat for greenhouses or aquaculture and 10 that upgrade it for district heating by temperature, distance, scale, business model and outcome.",
         "findings": [
-          ["The heat is unavoidable", "Almost all the electricity a data centre draws ends up as heat. Global consumption is projected to roughly double from about 415 TWh in 2024 to around 950 TWh in 2030, and the same amount of heat is produced every year."],
-          ["Regulators and communities are asking what happens to it", "Germany requires new data centres to reuse at least 10% of their energy (ERF), and the EU requires a cost–benefit analysis for sites of 1 MW and above. In Japan, friction over siting is growing."],
-          ["High-temperature reuse is a proven business in the Nordics", "Heat pumps raise data centre heat to 70–85 °C for district heating in Odense (215 GWh a year) and elsewhere — but the model depends on heat networks most of Japan does not have."],
-          ["Direct low-temperature reuse is rare, but its conditions are clear", "Of 17 projects, three are operating and two are pilots. All five have their heat recipient within 1 km, and three need no heat pump."],
-          ["Temperature, distance and demand decide success", "Low-grade heat becomes valuable when supply temperature meets the recipient's need, the recipient sits within 1 km, and demand is steady or tied to high-value produce."],
-          ["Mid-sized sites of 1–10 MW are a gap", "Projects cluster at two extremes. The heat recovered from 1 MW of IT load can warm roughly 3,200–7,600 m² of greenhouse, depending on the envelope (our estimate)."],
-          ["Local value takes five forms", "Energy and carbon; food and primary industry; jobs and local brands; resilience and public use; public consent and landscape. A nuisance can become a community asset."]
+          [
+            "The heat is unavoidable",
+            "Almost all the electricity a data centre draws ends up as heat. Global consumption is projected to roughly double from about 415 TWh in 2024 to around 950 TWh in 2030, and the same amount of heat is produced every year."
+          ],
+          [
+            "Regulators and communities are asking what happens to it",
+            "Germany requires new data centres to reuse at least 10% of their energy (ERF), and the EU requires a cost–benefit analysis for sites of 1 MW and above. In Japan, friction over siting is growing."
+          ],
+          [
+            "High-temperature reuse is a proven business in the Nordics",
+            "Heat pumps raise data centre heat to 70–85 °C for district heating in Odense (215 GWh a year) and elsewhere — but the model depends on heat networks most of Japan does not have."
+          ],
+          [
+            "Direct low-temperature reuse is rare, but its conditions are clear",
+            "Of 17 projects, three are operating and two are pilots. All five have their heat recipient within 1 km, and three need no heat pump."
+          ],
+          [
+            "Temperature, distance and demand decide success",
+            "Low-grade heat becomes valuable when supply temperature meets the recipient's need, the recipient sits within 1 km, and demand is steady or tied to high-value produce."
+          ],
+          [
+            "Mid-sized sites of 1–10 MW are a gap",
+            "Projects cluster at two extremes. The heat recovered from 1 MW of IT load can warm roughly 3,200–7,600 m² of greenhouse, depending on the envelope (our estimate)."
+          ],
+          [
+            "Local value takes five forms",
+            "Energy and carbon; food and primary industry; jobs and local brands; resilience and public use; public consent and landscape. A nuisance can become a community asset."
+          ]
         ],
         "figures": [
-          ["415→945", "TWh", "Global data centre electricity use, 2024 → 2030 projection. The same amount of heat is produced every year", "IEA"],
-          ["10", "% min.", "Energy reuse factor (ERF) Germany requires of new data centres from July 2026", "EnEfG §11"],
-          ["17", "projects", "Data centre heat used for greenhouses or land-based aquaculture worldwide; three are operating", "XENCE"],
-          ["1", "km", "Maximum distance from data centre to heat recipient among operating and pilot low-temperature projects", "XENCE"],
-          ["215", "GWh/yr", "Heat from Meta's data centre fed into Odense's district heating — enough for 12,000+ homes", "Ramboll"],
-          ["×2", "or more", "Difference in greenhouse area the same heat can warm, from envelope performance alone", "XENCE estimate"]
+          [
+            "415→945",
+            "TWh",
+            "Global data centre electricity use, 2024 → 2030 projection. The same amount of heat is produced every year",
+            "IEA"
+          ],
+          [
+            "10",
+            "% min.",
+            "Energy reuse factor (ERF) Germany requires of new data centres from July 2026",
+            "EnEfG §11"
+          ],
+          [
+            "17",
+            "projects",
+            "Data centre heat used for greenhouses or land-based aquaculture worldwide; three are operating",
+            "XENCE"
+          ],
+          [
+            "1",
+            "km",
+            "Maximum distance from data centre to heat recipient among operating and pilot low-temperature projects",
+            "XENCE"
+          ],
+          [
+            "215",
+            "GWh/yr",
+            "Heat from Meta's data centre fed into Odense's district heating — enough for 12,000+ homes",
+            "Ramboll"
+          ],
+          [
+            "×2",
+            "or more",
+            "Difference in greenhouse area the same heat can warm, from envelope performance alone",
+            "XENCE estimate"
+          ]
         ],
-        "toc": ["Data centre heat is now in question", "How much heat, at what temperature, used where?", "High-temperature reuse: heat pumps and district heating", "Low-temperature reuse: greenhouses and land-based aquaculture", "A framework: temperature, distance and demand", "Five forms of local value", "Architectural design methods", "Business models and application by scale", "Conclusions and recommendations"],
+        "toc": [
+          "Data centre heat is now in question",
+          "How much heat, at what temperature, used where?",
+          "High-temperature reuse: heat pumps and district heating",
+          "Low-temperature reuse: greenhouses and land-based aquaculture",
+          "A framework: temperature, distance and demand",
+          "Five forms of local value",
+          "Architectural design methods",
+          "Business models and application by scale",
+          "Conclusions and recommendations"
+        ],
         "author": "Kotaro Ozawa (Founder & CEO, XENCE Inc.; first-class registered architect)",
         "cite": "Source: XENCE Inc., XENCE Research Report No.01 (November 2026)"
+      }
+    },
+    {
+      "no": "02",
+      "slug": "catchment-and-fudo",
+      "date": "2026-12-02",
+      "edition": {
+        "ja": "第1版",
+        "en": "1st edition"
+      },
+      "themes": [
+        "catchment",
+        "region",
+        "policy"
+      ],
+      "scene": "basin",
+      "still": "/assets/research/r02_still_{lang}_v1.png",
+      "pdf": {
+        "ja": {
+          "href": "/assets/research/r02_ja_v1.pdf",
+          "name": "XENCE_Research_No02_暮らしの境界と流域_第1版.pdf",
+          "pages": 23,
+          "size": "0.6 MB"
+        },
+        "en": {
+          "href": "/assets/research/r02_en_v1.pdf",
+          "name": "XENCE_Research_No02_Boundaries_of_Our_Lives_1st_edition.pdf",
+          "pages": 24,
+          "size": "0.5 MB"
+        }
+      },
+      "data": {
+        "href": "/assets/research/r02_code_v1.py",
+        "name": "XENCE_Research_No02_付録A_符号化データと計算.py",
+        "ja": "符号化データと計算",
+        "en": "Coded data & script",
+        "kind": "Python"
+      },
+      "ja": {
+        "title": "私たちの暮らしの境界はどこにひくべきか——流域を認識論的アプローチで見つめ直す",
+        "short": "暮らしの境界と流域",
+        "tagline": "流域は、測る線だけではない。水が集まる地形と、その水とかかわって組み立てられた暮らしが、互いを形づくりながら重なる範囲である。",
+        "caption": "流域の場。マスの大きさが標高を表す。雨が谷に集まり、谷の底に集落と田が並び、測る境界（分水界）と生きる境界（生活圏）が重なっていく。",
+        "purpose": "日本で広がる「流域」と、欧州で再び語られる bioregion（生命地域）は、同じものとして扱われることが多い。本報告は、和辻哲郎の風土論とベルクの通態の考え方から、流域を「地形と暮らしが互いを形づくりながら重なる範囲」として定義し直し、暮らしの境界をどこにどう引くかを示す。",
+        "method": "流域と bioregion をめぐる水文学・流域統治論・bioregion 思想・風土学・境界論の文献を整理し、地形・制度・風土の三つの流域を区別した。あわせて15の国際的な境界概念を8軸で符号化して比較し、結論の頑健性を4通りの揺らし方で確かめた。長良川流域について公開資料を整理し、上流と下流で検証する実証計画を立てた。",
+        "findings": [
+          [
+            "流域には三つの顔がある",
+            "分水界で測る「地形としての流域」、法律が定める「制度としての流域」、地形と暮らしの往復が積み重なった「風土としての流域」。日本の流域論から抜け落ちているのは三つ目である。"
+          ],
+          [
+            "風土としての流域は、地形と暮らしの往復から生まれる",
+            "和辻は風土を人の外にある自然環境と区別し、ベルクは人と環境が互いを成り立たせる関係を通態と呼んだ。谷が暮らしの範囲を決め、暮らしが棚田・用水・堤・植林で谷をつくり変える。"
+          ],
+          [
+            "bioregion は選び直す境界、日本の谷の流域はすでにある境界",
+            "bioregion は失った土地とのつながりを住み直す運動の語として生まれた。日本の山間では、そのつながりは地形と暮らしの往復としてすでにあり、法律にも定められている。"
+          ],
+          [
+            "制度の上では、日本の流域は欧州の水の統治に近い",
+            "15概念の比較で、日本の法定流域に最も近いのは EU の river basin district（距離2／16）、次いで IWRM と ridge to reef だった。bioregion 系はいずれも6以上離れていた。"
+          ],
+          [
+            "「自然な境界」の政治には、住民が描く範囲を重ねて答える",
+            "地図だけで引いた流域は「自然だから正しい」境界として政治に使われやすい。住民の認知地図と重ねることで、誰が線を引いたかが見える境界になる。"
+          ],
+          [
+            "長良川では、風土としての流域はまだ誰も描いていない",
+            "水の境界は流域単位で引かれているが、食は認定地域、資金は県単位で、木材と生活圏は未調査である。上流の「谷の流域」と下流の「輪中の流域」で、測る流域と生きる流域の重なりを比べる。"
+          ]
+        ],
+        "figures": [
+          [
+            "3",
+            "つの流域",
+            "地形・制度・風土。日本の流域論から抜けているのは風土としての流域",
+            "本報告"
+          ],
+          [
+            "2",
+            "／16",
+            "日本の法定流域と EU の river basin district の距離。15概念の中で最も近い",
+            "本報告 付録A"
+          ],
+          [
+            "約360",
+            "倍",
+            "One Earth の bioregion の平均面積と長良川流域の比",
+            "One Earth・国土交通省"
+          ],
+          [
+            "84",
+            "計画",
+            "国が「流域水循環計画」として公表した地域の計画（2025年3月時点）",
+            "内閣官房"
+          ],
+          [
+            "2.0",
+            "%",
+            "2か所の符号を同時に変えたとき比較の結論が崩れた割合（13,641通り中271通り）",
+            "本報告 付録A"
+          ],
+          [
+            "2015",
+            "年",
+            "「清流長良川の鮎」が FAO の世界農業遺産に認定された年",
+            "FAO"
+          ]
+        ],
+        "toc": [
+          "序論",
+          "三つの流域",
+          "風土学から見た流域",
+          "bioregion との違い",
+          "「自然な境界」の政治",
+          "風土としての流域をどう知るか",
+          "長良川で見えること",
+          "結論：暮らしの境界はどこにひくべきか",
+          "付録A　15の境界概念の比較",
+          "付録B　実証編の計画",
+          "付録C　草稿段階での検討の記録",
+          "参考文献"
+        ],
+        "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
+        "cite": "出典：株式会社XENCE『XENCE Research Report No.02』（2026年12月）"
+      },
+      "en": {
+        "title": "Where Should We Draw the Boundaries of Our Lives? Rethinking the Catchment through Epistemology",
+        "short": "The boundaries of our lives",
+        "tagline": "A catchment is more than a line we measure. It is where the terrain that gathers water, and the ways of life built around that water, have shaped each other until they coincide.",
+        "caption": "Catchment field. Each square is drawn at a size proportional to elevation. Rain gathers in the valley, hamlets and paddies settle along its floor, and the measured boundary (the divide) and the lived boundary (the living area) come to overlap.",
+        "purpose": "Japan's spreading talk of ryūiki (catchments) and Europe's renewed interest in the bioregion are often treated as the same thing. Drawing on Watsuji Tetsurō's idea of fūdo and Augustin Berque's notion of trajection, this report redefines the catchment as the area where terrain and livelihood have shaped each other until they coincide, and sets out where, and how, the boundaries of everyday life might be drawn.",
+        "method": "We reviewed the literature on catchments and bioregions across hydrology, water governance, bioregional thought, the philosophy of fūdo and boundary studies, and distinguished three catchments: as terrain, as institution and as fūdo. We coded fifteen international boundary concepts on eight axes, compared them, and tested the robustness of the result in four ways. For the Nagara River we compiled public sources and planned an empirical comparison of its upper and lower reaches.",
+        "findings": [
+          [
+            "A catchment has three faces",
+            "The catchment as terrain, measured by the divide; the catchment as institution, designated by law; and the catchment as fūdo, built up by the exchange between terrain and livelihood. Japanese thinking about catchments tends to leave out the third."
+          ],
+          [
+            "The fūdo-catchment grows from an exchange between terrain and life",
+            "Watsuji distinguished fūdo from a natural environment outside us; Berque called the relationship through which people and surroundings bring each other into being trajection. The valley sets the bounds of life; life remakes the valley with terraces, channels, levees and forests."
+          ],
+          [
+            "The bioregion is chosen again; Japan's valley catchment already exists",
+            "The bioregion was born as the language of a movement to reinhabit lost ties to the land. In Japan's mountain valleys those ties already exist in the exchange between terrain and livelihood, and are written into law."
+          ],
+          [
+            "Institutionally, Japan's catchment is close to European water governance",
+            "Among fifteen concepts, the closest to Japan's statutory catchment is the EU river basin district (distance 2/16), followed by IWRM and ridge to reef. Every bioregional concept is 6 or more away."
+          ],
+          [
+            "Answer the politics of 'natural' boundaries with the areas residents draw",
+            "A catchment drawn from maps alone is easily used as a boundary that is right because it is natural. Overlaid with residents' mental maps, it becomes a boundary whose authors are visible."
+          ],
+          [
+            "On the Nagara, nobody has yet drawn the fūdo-catchment",
+            "Water is managed by catchment, but food follows a designated area and money a prefecture; timber and living areas have not been studied. We will compare measured and lived catchments in the upstream valleys and the downstream ring-levee country."
+          ]
+        ],
+        "figures": [
+          [
+            "3",
+            "catchments",
+            "Terrain, institution and fūdo. The fūdo-catchment is what Japanese thinking leaves out",
+            "This report"
+          ],
+          [
+            "2",
+            "/ 16",
+            "Distance between Japan's statutory catchment and the EU river basin district, the closest of fifteen concepts",
+            "This report, Appendix A"
+          ],
+          [
+            "≈360",
+            "×",
+            "Mean area of One Earth's bioregions relative to the Nagara River catchment",
+            "One Earth; MLIT"
+          ],
+          [
+            "84",
+            "plans",
+            "Local plans published by the national government as catchment water-cycle plans (March 2025)",
+            "Cabinet Secretariat"
+          ],
+          [
+            "2.0",
+            "%",
+            "Share of two-cell recodings that overturned the comparison (271 of 13,641)",
+            "This report, Appendix A"
+          ],
+          [
+            "2015",
+            "",
+            "Year 'Ayu of the Nagara River System' was designated a Globally Important Agricultural Heritage System",
+            "FAO"
+          ]
+        ],
+        "toc": [
+          "Introduction",
+          "Three catchments",
+          "The catchment seen through fūdo",
+          "How it differs from the bioregion",
+          "The politics of 'natural' boundaries",
+          "How to know the fūdo-catchment",
+          "What the Nagara River shows",
+          "Conclusion: where should we draw the boundaries of our lives?",
+          "Appendix A　Comparing fifteen boundary concepts",
+          "Appendix B　Plan for the empirical study",
+          "Appendix C　Record of review at draft stage",
+          "References"
+        ],
+        "author": "Kotaro Ozawa (Founder & CEO, XENCE Inc.; first-class registered architect)",
+        "cite": "Source: XENCE Inc., XENCE Research Report No.02 (December 2026)"
       }
     }
   ]
