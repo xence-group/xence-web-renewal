@@ -15,6 +15,10 @@ Who XENCE works with: owners who want to build greenhouses, stays, houses or fix
 - [Contact](https://xencegroup.com/contact/): build / resources / technology partners / investment
 - [Full text for language models](https://xencegroup.com/llms-full.txt)
 
+## Research reports
+- [XENCE Research Report No.01: The Potential of Data Centre Waste Heat: Creating Local Value through Low-Temperature Reuse / データセンター排熱の利用可能性と、低温域の再利用による地域価値の創出](https://xencegroup.com/research/data-centre-waste-heat/) (2026-11-30): From heat that is thrown away to heat that is shared. Greenhouses and fish farms can turn a computing facility into a community asset.
+- [XENCE Research Report No.03: Agriturismo in Italy: The Tax Incentives and Opportunities behind Farm Diversification / イタリアのアグリツーリズモ：農業の六次産業化と多角化を支える税制優遇と機会提供](https://xencegroup.com/research/agriturismo-italy/) (2026-12-09): Staying a farmer while opening rooms and a table. Italy’s tax incentives and opportunities, read through their history, the farmer’s take-home income, and what Japan could build.
+
 ## Facts
 - Legal name: 株式会社XENCE (XENCE Inc.) — founded 28 January 2022 — Japan Corporate Number 1180003023459
 - Head office: SIMON 10 SAKAE 401, 1-29-29 Sakae, Naka-ku, Nagoya, Aichi 460-0008, Japan

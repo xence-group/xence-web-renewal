@@ -360,7 +360,21 @@
           "仕組み・技術・デザイン"
         ],
         "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
-        "cite": "出典：株式会社XENCE『XENCE Research Report No.03　イタリアのアグリツーリズモ』（2026年12月）"
+        "cite": "出典：株式会社XENCE『XENCE Research Report No.03　イタリアのアグリツーリズモ』（2026年12月）",
+        "seo_title": "イタリアのアグリツーリズモ：制度・税制優遇と農家の手取りを分析｜XENCE Research",
+        "seo_desc": "イタリアのアグリツーリズモ（アグリツーリズム）を、農業者に限る制度と税制優遇・機会提供から分析。宿を営む農家の手取りを試算し、日本の農家民宿・農泊との違いと、日本で形になりうる事業・建築を示す。日英PDFを無料公開。",
+        "keywords": [
+          "アグリツーリズモ",
+          "アグリツーリズム",
+          "イタリア",
+          "農家民宿",
+          "農泊",
+          "農業の六次産業化",
+          "農業の多角化",
+          "税制優遇",
+          "グリーンツーリズム",
+          "観光農園"
+        ]
       },
       "en": {
         "title": "Agriturismo in Italy: The Tax Incentives and Opportunities behind Farm Diversification",
@@ -452,7 +466,19 @@
           "Systems, technology and design"
         ],
         "author": "Kotaro Ozawa (CEO, XENCE Inc.; registered first-class architect)",
-        "cite": "Source: XENCE Inc., XENCE Research Report No.03: Agriturismo in Italy (December 2026)"
+        "cite": "Source: XENCE Inc., XENCE Research Report No.03: Agriturismo in Italy (December 2026)",
+        "seo_title": "Agriturismo in Italy: Rules, Tax Incentives and Farm Income | XENCE Research",
+        "seo_desc": "An analysis of Italian agriturismo: the farmer-only rules, tax incentives and opportunities behind it, simulated farm take-home income, and a comparison with farm stays in Japan. Free PDF in English and Japanese.",
+        "keywords": [
+          "agriturismo",
+          "agritourism",
+          "Italy",
+          "farm stay",
+          "farm diversification",
+          "tax incentives",
+          "rural tourism",
+          "Japan"
+        ]
       }
     }
   ]

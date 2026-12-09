@@ -1,3 +1,4 @@
+import json
 # Generates the static sub pages: /contact/, /contact/thanks/, /news/ (and /en/ versions).
 # Run from the repo root:  python3 src/pages.py
 import os, html
@@ -486,11 +487,12 @@ def _rdate(d, L):
     y, m, dd = d.split('-')
     return f'{y}年{int(m)}月{int(dd)}日' if L == 'ja' else f'{int(dd)} {["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int(m)-1]} {y}'
 
-def _rmeta(L, title, desc, path, img):
+def _rmeta(L, title, desc, path, img, ld=None):
     E = html.escape
     url = 'https://xencegroup.com' + ('/en' if L == 'en' else '') + path
-    return (f'<meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">'
-            f'<link rel="alternate" hreflang="ja" href="https://xencegroup.com{path}"><link rel="alternate" hreflang="en" href="https://xencegroup.com/en{path}">'
+    ldh = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>') if ld else ''
+    return (ldh + f'<meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">'
+            f'<link rel="alternate" hreflang="ja" href="https://xencegroup.com{path}"><link rel="alternate" hreflang="en" href="https://xencegroup.com/en{path}"><link rel="alternate" hreflang="x-default" href="https://xencegroup.com{path}">'
             f'<meta property="og:type" content="article"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">'
             f'<meta property="og:url" content="{url}"><meta property="og:image" content="https://xencegroup.com{img}"><meta name="twitter:card" content="summary_large_image">\n' + RCSS)
 
@@ -551,6 +553,26 @@ def research_index(L):
     title = 'XENCE | Research'
     return shell(L, title, body, '/research/', script, _rmeta(L, title, J['lead'], '/research/', reps[0]['still'].format(lang=L) if reps else '/assets/poster_d_v3.jpg'))
 
+def _report_ld(L, r, c, title, desc, path):
+    S = 'https://xencegroup.com'; pre = '/en' if L == 'en' else ''; url = S + pre + path
+    org = {'@type': 'Organization', '@id': S + '/#org', 'name': 'XENCE' if L == 'en' else '株式会社XENCE', 'url': S + '/', 'logo': S + '/assets/apple-touch-icon_x2026.png'}
+    author = {'@type': 'Person', 'name': 'Kotaro Ozawa' if L == 'en' else '小澤巧太郎',
+              'jobTitle': 'CEO, XENCE Inc.; registered first-class architect' if L == 'en' else '株式会社XENCE 代表取締役CEO、一級建築士', 'worksFor': {'@id': S + '/#org'}}
+    pdfs = [{'@type': 'MediaObject', 'contentUrl': S + r['pdf'][k]['href'], 'encodingFormat': 'application/pdf', 'inLanguage': k, 'name': r['pdf'][k]['name']} for k in ('ja', 'en')]
+    rep = {'@type': 'Report', '@id': url + '#report', 'url': url, 'mainEntityOfPage': url, 'name': c['title'], 'headline': c['title'][:110],
+           'alternativeHeadline': c['tagline'], 'description': desc, 'abstract': c['purpose'], 'inLanguage': L,
+           'reportNumber': 'XENCE Research Report No.' + r['no'], 'datePublished': r['date'], 'dateModified': r['date'],
+           'author': author, 'publisher': {'@id': S + '/#org'}, 'copyrightHolder': {'@id': S + '/#org'}, 'copyrightYear': int(r['date'][:4]),
+           'isAccessibleForFree': True, 'image': S + r['still'].format(lang=L), 'encoding': pdfs,
+           'workTranslation' if L == 'ja' else 'translationOfWork': {'@id': S + ('/en' if L == 'ja' else '') + path + '#report'}}
+    if c.get('keywords'): rep['keywords'] = ', '.join(c['keywords'])
+    crumbs = {'@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'XENCE', 'item': S + pre + '/'},
+        {'@type': 'ListItem', 'position': 2, 'name': 'Research', 'item': S + pre + '/research/'},
+        {'@type': 'ListItem', 'position': 3, 'name': c['short'], 'item': url}]}
+    return {'@context': 'https://schema.org', '@graph': [rep, crumbs, org]}
+
+
 def research_page(L, i):
     pre = T[L]['pre']; R = _research(); TH = R['themes']; E = html.escape
     r = R['reports'][i]; c = r[L]; o = 'en' if L == 'ja' else 'ja'
@@ -592,8 +614,10 @@ const cv = document.getElementById('rfield');
 const b = document.getElementById('citebtn');
 b.addEventListener('click', async () => {{ try {{ await navigator.clipboard.writeText(document.getElementById('citetx').textContent); b.textContent = '{J["copied"]}'; }} catch (e) {{}} }});
 </script>'''
-    title = f'XENCE Research No.{r["no"]} | {c["short"]}'
-    return shell(L, title, body, f'/research/{r["slug"]}/', script, _rmeta(L, title, c['tagline'] + ' ' + c['purpose'], f'/research/{r["slug"]}/', r['still'].format(lang=L)))
+    title = c.get('seo_title') or f'XENCE Research No.{r["no"]} | {c["short"]}'
+    desc = c.get('seo_desc') or (c['tagline'] + ' ' + c['purpose'])[:160]
+    path = f'/research/{r["slug"]}/'
+    return shell(L, E(title), body, path, script, _rmeta(L, title, desc, path, r['still'].format(lang=L), _report_ld(L, r, c, title, desc, path)))
 
 
 def _notice(L, c, r, pre):
