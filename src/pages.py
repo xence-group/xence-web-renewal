@@ -458,6 +458,7 @@ RCSS = '''<style>
 .cite{border:1px solid #333;padding:18px 20px;font-size:13px;line-height:1.8;color:#D8D6D1}
 .cite button{margin-top:12px;font-size:12.5px;padding:8px 16px;background:transparent;color:#fff;border:1px solid #555}
 .cite button:hover{border-color:#fff;background:#fff;color:#000;opacity:1}
+.notice{border-top:1px solid #333;margin:0 0 64px;padding-top:20px;max-width:920px;font-size:12px;line-height:1.9;color:#8a877f}.notice b{display:block;color:#D8D6D1;font-size:12.5px;margin-bottom:6px}.notice ul{margin:0;padding-left:1.1em}.notice a{color:#D8D6D1}
 .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #fff;margin:0 0 104px}
 .figs div{padding:32px 28px 36px 0;border-bottom:1px solid #333}
 .figs b{display:block;font-family:Montserrat,sans-serif;font-size:clamp(40px,4.4vw,64px);font-weight:800;line-height:1.05;letter-spacing:-.01em}
@@ -573,7 +574,7 @@ def research_page(L, i):
             f'<h2 style="margin-top:48px">{J["find"]}</h2><ol class="fnd">{fnd}</ol></div>'
             f'<aside class="rside"><div class="dlb">'
             f'<a class="btn p" href="{a["href"]}" download="{E(a["name"])}">{J["dl"]}<small class="en">PDF · {a["pages"]} {J["p"]} · {a["size"]}</small></a>'
-            f'<a class="btn s" href="{b["href"]}" download="{E(b["name"])}">{J["other"]}<small class="en">PDF · {b["pages"]}p</small></a></div>'
+            f'<a class="btn s" href="{b["href"]}" download="{E(b["name"])}">{J["other"]}<small class="en">PDF · {b["pages"]}p · {b["size"]}</small></a></div>'
             f'<div class="rmeta"><span>{J["date"]}</span><span>{_rdate(r["date"], L)}</span><span>{J["ed"]}</span><span>{E(r["edition"][L])}</span>'
             f'<span>{J["author"]}</span><span>{E(c["author"])}</span><span>{J["th"]}</span><span>{E(th)}</span></div>'
             f'<div class="cite"><b style="display:block;color:#fff;margin-bottom:6px">{J["cite"]}</b><span id="citetx">{E(c["cite"])}</span><br><button type="button" id="citebtn">{J["copy"]}</button></div>'
@@ -582,6 +583,7 @@ def research_page(L, i):
             f'<h2 class="sec">{J["toc"]}</h2><ol class="toc">{toc}</ol>'
             f'<div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:96px"><a class="btn p" style="display:inline-flex" href="{a["href"]}" download="{E(a["name"])}">{J["dl"]}</a>'
             f'<a class="btn s" style="display:inline-flex" href="{pre}/contact/?type=partner">{J["ask"]}</a></div>'
+            + _notice(L, c, r, pre) +
             f'<a class="back" href="{pre}/research/">{J["back"]}</a></main>')
     script = f'''<script type="module">
 import {{ SCENES }} from '/lib/heatfield.js';
@@ -592,6 +594,28 @@ b.addEventListener('click', async () => {{ try {{ await navigator.clipboard.writ
 </script>'''
     title = f'XENCE Research No.{r["no"]} | {c["short"]}'
     return shell(L, title, body, f'/research/{r["slug"]}/', script, _rmeta(L, title, c['tagline'] + ' ' + c['purpose'], f'/research/{r["slug"]}/', r['still'].format(lang=L)))
+
+
+def _notice(L, c, r, pre):
+    E = html.escape
+    d = _rdate(r["date"], L)
+    if L == 'ja':
+        items = ['本レポートは株式会社XENCEが独自に行った調査をまとめたものです。無償で公開しており、レポートの販売等による収益は得ていません。なお、XENCEは本レポートのテーマに関連する建築等の事業を行っています。',
+                 '調査・執筆の過程でAIを活用しています。主要な数値は一次資料で確認していますが、誤りや古い情報が含まれる可能性があります。お気づきの点は<a href="' + pre + '/contact/">お問い合わせフォーム</a>からお知らせください。',
+                 '数値は前提を置いた試算を含み、税務・法律・投資の助言ではありません。実際の判断にあたっては専門家にご確認ください。',
+                 '本レポートの利用により生じたいかなる損害についても、株式会社XENCEは責任を負いません。',
+                 '本文の引用は、出典（' + E(c["cite"]).replace('出典：', '') + '）を明記すれば自由に行えます。図表の転載・改変、商用の資料への掲載は、事前に<a href="' + pre + '/contact/">お問い合わせフォーム</a>からご連絡ください。',
+                 f'© {r["date"][:4]} XENCE Inc.']
+        head = '本レポートについて'
+    else:
+        items = ['This report summarises research carried out independently by XENCE Inc. It is published free of charge, and XENCE earns no revenue from selling it. XENCE does, however, run architecture and related businesses connected to its subject.',
+                 'AI was used in the research and writing. Key figures were checked against primary sources, but the report may contain errors or outdated information. Please tell us of any through our <a href="' + pre + '/contact/">contact form</a>.',
+                 'Figures include estimates based on stated assumptions and are not tax, legal or investment advice. Consult qualified advisers before acting.',
+                 'XENCE Inc. accepts no liability for any loss or damage arising from the use of this report.',
+                 'You are free to quote from the text provided you credit the source (' + E(c["cite"]).replace('Source: ', '') + '). Please contact us through our <a href="' + pre + '/contact/">contact form</a> before reproducing or adapting figures and tables, or using them in commercial materials.',
+                 f'© {r["date"][:4]} XENCE Inc.']
+        head = 'About this report'
+    return '<div class="notice"><b>' + head + '</b><ul>' + ''.join('<li>' + x + '</li>' for x in items) + '</ul></div>'
 
 
 def write_extra():
