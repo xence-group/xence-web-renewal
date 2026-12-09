@@ -284,6 +284,7 @@ def write_txt():
     urls += [(f'/news/?id={n["id"]}', f'/en/news/?id={n["id"]}', '0.6', 'yearly') for n in fb]
     _R = json.loads((ROOT / 'src/research.json').read_text())
     urls += [('/research/', '/en/research/', '0.8', 'monthly')] + [(f'/research/{x["slug"]}/', f'/en/research/{x["slug"]}/', '0.8', 'monthly') for x in _R['reports']]
+    urls += [(f'/research/{x["slug"]}/report/', f'/en/research/{x["slug"]}/report/', '0.7', 'monthly') for x in _R['reports'] if (ROOT / f'research/{x["slug"]}/report/index.html').exists()]
     x = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for ja, en, pr, cf in urls:
         for loc in (ja, en):
