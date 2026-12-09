@@ -1,25 +1,65 @@
 {
   "_note": "XENCE Research の掲載データ。1件追加するたびに、PDF・静止画を assets/research/ に置き、python3 src/pages.py を実行する。番号(no)は発行順の通し番号で、一覧の並び順は閲覧者が変えられる。",
   "themes": {
-    "energy": {"ja": "エネルギー・熱", "en": "Energy & heat"},
-    "datacenter": {"ja": "データセンター", "en": "Data centres"},
-    "greenhouse": {"ja": "温室・農業", "en": "Greenhouses & farming"},
-    "aquaculture": {"ja": "陸上養殖", "en": "Aquaculture"},
-    "region": {"ja": "地域", "en": "Communities"},
-    "policy": {"ja": "政策・制度", "en": "Policy"}
+    "energy": {
+      "ja": "エネルギー・熱",
+      "en": "Energy & heat"
+    },
+    "datacenter": {
+      "ja": "データセンター",
+      "en": "Data centres"
+    },
+    "greenhouse": {
+      "ja": "温室・農業",
+      "en": "Greenhouses & farming"
+    },
+    "aquaculture": {
+      "ja": "陸上養殖",
+      "en": "Aquaculture"
+    },
+    "region": {
+      "ja": "地域",
+      "en": "Communities"
+    },
+    "policy": {
+      "ja": "政策・制度",
+      "en": "Policy"
+    },
+    "tourism": {
+      "ja": "観光・宿",
+      "en": "Tourism & hospitality"
+    }
   },
   "reports": [
     {
       "no": "01",
       "slug": "data-centre-waste-heat",
       "date": "2026-11-30",
-      "edition": {"ja": "第1版", "en": "1st edition"},
-      "themes": ["energy", "datacenter", "greenhouse", "region"],
+      "edition": {
+        "ja": "第1版",
+        "en": "1st edition"
+      },
+      "themes": [
+        "energy",
+        "datacenter",
+        "greenhouse",
+        "region"
+      ],
       "scene": "heat",
       "still": "/assets/research/r01_still_{lang}_v1.png",
       "pdf": {
-        "ja": {"href": "/assets/research/r01_ja_v1.pdf", "name": "XENCE_Research_No01_データセンター排熱と地域価値_第1版.pdf", "pages": 44, "size": "0.5 MB"},
-        "en": {"href": "/assets/research/r01_en_v1.pdf", "name": "XENCE_Research_No01_Data_Centre_Waste_Heat_1st_edition.pdf", "pages": 48, "size": "0.4 MB"}
+        "ja": {
+          "href": "/assets/research/r01_ja_v1.pdf",
+          "name": "XENCE_Research_No01_データセンター排熱と地域価値_第1版.pdf",
+          "pages": 44,
+          "size": "0.5 MB"
+        },
+        "en": {
+          "href": "/assets/research/r01_en_v1.pdf",
+          "name": "XENCE_Research_No01_Data_Centre_Waste_Heat_1st_edition.pdf",
+          "pages": 48,
+          "size": "0.4 MB"
+        }
       },
       "ja": {
         "title": "データセンター排熱の利用可能性と、低温域の再利用による地域価値の創出",
@@ -29,23 +69,84 @@
         "purpose": "データセンターの排熱をどこまで使えるかを整理し、温室・陸上養殖・プールなどの低温域（おおむね15〜35℃）での再利用によって、データセンターが地域にとっての価値を生むための建築的な方法を示す。",
         "method": "2026年11月までに公表された政策、業界調査、事業者の発表、学術論文を調べ、排熱を温室・陸上養殖に使う世界の事例17件と、ヒートポンプで地域熱供給に送る事例10件を、温度・距離・規模・事業の組み立て・成果で比較した。",
         "findings": [
-          ["熱は必ず出る", "データセンターに入った電気はほぼすべて熱になる。世界の消費電力は2024年の約415TWhから2030年に約950TWhへ倍増する見通しで、同じ量の熱が毎年生まれる。"],
-          ["熱は義務と地域の両方から問われ始めた", "ドイツは新設に排熱の再利用率（ERF）10%以上を課し、EUは1MW以上に費用便益分析を求める。日本では立地を巡る摩擦が強まり、国と業界が地域共生の指針づくりを始めた。"],
-          ["高温域は北欧で事業として成立している", "ヒートポンプで70〜85℃に上げて地域熱供給に送る方式はOdense（年215GWh）などで稼働しているが、既存の熱導管網が前提で、日本の大半には当てはまらない。"],
-          ["低温域の直接利用はまだ少ないが、条件ははっきりしている", "17事例のうち稼働中は3件、パイロットは2件。その5件はいずれも熱の受け手が1km以内にあり、3件はヒートポンプを使っていない。"],
-          ["成否を分けるのは温度・距離・需要", "供給温度が受け手の必要温度以上で、受け手を1km以内に一緒に計画でき、需要が通年で平らか生産物の単価が高い。三つがそろうと、低温の熱は価値に変わる。"],
-          ["1〜10MWの中規模が空白である", "事例は小さな都市型温室と巨大施設に二分される。IT負荷1MWの回収熱で、外皮の性能に応じて約3,200〜7,600㎡の温室を暖められる（本報告の試算）。"],
-          ["地域価値は5つの形で生まれる", "エネルギーとCO2、食と一次産業、雇用・産業・ブランド、防災・公共性、合意形成と景観。データセンターは迷惑施設から地域の施設に変わりうる。"]
+          [
+            "熱は必ず出る",
+            "データセンターに入った電気はほぼすべて熱になる。世界の消費電力は2024年の約415TWhから2030年に約950TWhへ倍増する見通しで、同じ量の熱が毎年生まれる。"
+          ],
+          [
+            "熱は義務と地域の両方から問われ始めた",
+            "ドイツは新設に排熱の再利用率（ERF）10%以上を課し、EUは1MW以上に費用便益分析を求める。日本では立地を巡る摩擦が強まり、国と業界が地域共生の指針づくりを始めた。"
+          ],
+          [
+            "高温域は北欧で事業として成立している",
+            "ヒートポンプで70〜85℃に上げて地域熱供給に送る方式はOdense（年215GWh）などで稼働しているが、既存の熱導管網が前提で、日本の大半には当てはまらない。"
+          ],
+          [
+            "低温域の直接利用はまだ少ないが、条件ははっきりしている",
+            "17事例のうち稼働中は3件、パイロットは2件。その5件はいずれも熱の受け手が1km以内にあり、3件はヒートポンプを使っていない。"
+          ],
+          [
+            "成否を分けるのは温度・距離・需要",
+            "供給温度が受け手の必要温度以上で、受け手を1km以内に一緒に計画でき、需要が通年で平らか生産物の単価が高い。三つがそろうと、低温の熱は価値に変わる。"
+          ],
+          [
+            "1〜10MWの中規模が空白である",
+            "事例は小さな都市型温室と巨大施設に二分される。IT負荷1MWの回収熱で、外皮の性能に応じて約3,200〜7,600㎡の温室を暖められる（本報告の試算）。"
+          ],
+          [
+            "地域価値は5つの形で生まれる",
+            "エネルギーとCO2、食と一次産業、雇用・産業・ブランド、防災・公共性、合意形成と景観。データセンターは迷惑施設から地域の施設に変わりうる。"
+          ]
         ],
         "figures": [
-          ["415→945", "TWh", "世界のデータセンターの電力消費（2024年→2030年見通し）。同じ量の熱が毎年生まれる", "IEA"],
-          ["10", "%以上", "ドイツが2026年7月以降の新設データセンターに求める排熱の再利用率（ERF）", "EnEfG §11"],
-          ["17", "件", "データセンターの排熱を温室・陸上養殖に使う世界の事例。稼働中は3件", "XENCE調べ"],
-          ["1", "km以内", "稼働中・パイロットの低温事例で、データセンターから熱の受け手までの距離", "XENCE調べ"],
-          ["215", "GWh/年", "Odense（デンマーク）でMetaの排熱から地域熱供給に送られる熱量。12,000戸超に相当", "Ramboll"],
-          ["×2", "以上", "同じ排熱で暖められる温室の面積の差。外皮の断熱性能だけで変わる", "XENCE試算"]
+          [
+            "415→945",
+            "TWh",
+            "世界のデータセンターの電力消費（2024年→2030年見通し）。同じ量の熱が毎年生まれる",
+            "IEA"
+          ],
+          [
+            "10",
+            "%以上",
+            "ドイツが2026年7月以降の新設データセンターに求める排熱の再利用率（ERF）",
+            "EnEfG §11"
+          ],
+          [
+            "17",
+            "件",
+            "データセンターの排熱を温室・陸上養殖に使う世界の事例。稼働中は3件",
+            "XENCE調べ"
+          ],
+          [
+            "1",
+            "km以内",
+            "稼働中・パイロットの低温事例で、データセンターから熱の受け手までの距離",
+            "XENCE調べ"
+          ],
+          [
+            "215",
+            "GWh/年",
+            "Odense（デンマーク）でMetaの排熱から地域熱供給に送られる熱量。12,000戸超に相当",
+            "Ramboll"
+          ],
+          [
+            "×2",
+            "以上",
+            "同じ排熱で暖められる温室の面積の差。外皮の断熱性能だけで変わる",
+            "XENCE試算"
+          ]
         ],
-        "toc": ["データセンターの熱が問われている", "どれだけの熱が、何度で出て、どこで使えるか", "高温域：ヒートポンプで地域熱供給へ送る", "低温域：温室と陸上養殖", "温度・距離・需要の枠組み", "地域価値の5つのかたち", "建築としての設計手法", "事業の組み立てと規模別の適用", "結論と提言"],
+        "toc": [
+          "データセンターの熱が問われている",
+          "どれだけの熱が、何度で出て、どこで使えるか",
+          "高温域：ヒートポンプで地域熱供給へ送る",
+          "低温域：温室と陸上養殖",
+          "温度・距離・需要の枠組み",
+          "地域価値の5つのかたち",
+          "建築としての設計手法",
+          "事業の組み立てと規模別の適用",
+          "結論と提言"
+        ],
         "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
         "cite": "出典：株式会社XENCE『XENCE Research Report No.01』（2026年11月）"
       },
@@ -57,25 +158,301 @@
         "purpose": "This report sets out how much of a data centre's waste heat can realistically be put to use, and how architecture can turn its low-temperature reuse — in greenhouses, land-based aquaculture, pools and similar uses at roughly 15–35 °C — into lasting value for the surrounding community.",
         "method": "We reviewed policy documents, industry surveys, company announcements and academic papers published up to November 2026, and compared 17 projects that use data centre heat for greenhouses or aquaculture and 10 that upgrade it for district heating by temperature, distance, scale, business model and outcome.",
         "findings": [
-          ["The heat is unavoidable", "Almost all the electricity a data centre draws ends up as heat. Global consumption is projected to roughly double from about 415 TWh in 2024 to around 950 TWh in 2030, and the same amount of heat is produced every year."],
-          ["Regulators and communities are asking what happens to it", "Germany requires new data centres to reuse at least 10% of their energy (ERF), and the EU requires a cost–benefit analysis for sites of 1 MW and above. In Japan, friction over siting is growing."],
-          ["High-temperature reuse is a proven business in the Nordics", "Heat pumps raise data centre heat to 70–85 °C for district heating in Odense (215 GWh a year) and elsewhere — but the model depends on heat networks most of Japan does not have."],
-          ["Direct low-temperature reuse is rare, but its conditions are clear", "Of 17 projects, three are operating and two are pilots. All five have their heat recipient within 1 km, and three need no heat pump."],
-          ["Temperature, distance and demand decide success", "Low-grade heat becomes valuable when supply temperature meets the recipient's need, the recipient sits within 1 km, and demand is steady or tied to high-value produce."],
-          ["Mid-sized sites of 1–10 MW are a gap", "Projects cluster at two extremes. The heat recovered from 1 MW of IT load can warm roughly 3,200–7,600 m² of greenhouse, depending on the envelope (our estimate)."],
-          ["Local value takes five forms", "Energy and carbon; food and primary industry; jobs and local brands; resilience and public use; public consent and landscape. A nuisance can become a community asset."]
+          [
+            "The heat is unavoidable",
+            "Almost all the electricity a data centre draws ends up as heat. Global consumption is projected to roughly double from about 415 TWh in 2024 to around 950 TWh in 2030, and the same amount of heat is produced every year."
+          ],
+          [
+            "Regulators and communities are asking what happens to it",
+            "Germany requires new data centres to reuse at least 10% of their energy (ERF), and the EU requires a cost–benefit analysis for sites of 1 MW and above. In Japan, friction over siting is growing."
+          ],
+          [
+            "High-temperature reuse is a proven business in the Nordics",
+            "Heat pumps raise data centre heat to 70–85 °C for district heating in Odense (215 GWh a year) and elsewhere — but the model depends on heat networks most of Japan does not have."
+          ],
+          [
+            "Direct low-temperature reuse is rare, but its conditions are clear",
+            "Of 17 projects, three are operating and two are pilots. All five have their heat recipient within 1 km, and three need no heat pump."
+          ],
+          [
+            "Temperature, distance and demand decide success",
+            "Low-grade heat becomes valuable when supply temperature meets the recipient's need, the recipient sits within 1 km, and demand is steady or tied to high-value produce."
+          ],
+          [
+            "Mid-sized sites of 1–10 MW are a gap",
+            "Projects cluster at two extremes. The heat recovered from 1 MW of IT load can warm roughly 3,200–7,600 m² of greenhouse, depending on the envelope (our estimate)."
+          ],
+          [
+            "Local value takes five forms",
+            "Energy and carbon; food and primary industry; jobs and local brands; resilience and public use; public consent and landscape. A nuisance can become a community asset."
+          ]
         ],
         "figures": [
-          ["415→945", "TWh", "Global data centre electricity use, 2024 → 2030 projection. The same amount of heat is produced every year", "IEA"],
-          ["10", "% min.", "Energy reuse factor (ERF) Germany requires of new data centres from July 2026", "EnEfG §11"],
-          ["17", "projects", "Data centre heat used for greenhouses or land-based aquaculture worldwide; three are operating", "XENCE"],
-          ["1", "km", "Maximum distance from data centre to heat recipient among operating and pilot low-temperature projects", "XENCE"],
-          ["215", "GWh/yr", "Heat from Meta's data centre fed into Odense's district heating — enough for 12,000+ homes", "Ramboll"],
-          ["×2", "or more", "Difference in greenhouse area the same heat can warm, from envelope performance alone", "XENCE estimate"]
+          [
+            "415→945",
+            "TWh",
+            "Global data centre electricity use, 2024 → 2030 projection. The same amount of heat is produced every year",
+            "IEA"
+          ],
+          [
+            "10",
+            "% min.",
+            "Energy reuse factor (ERF) Germany requires of new data centres from July 2026",
+            "EnEfG §11"
+          ],
+          [
+            "17",
+            "projects",
+            "Data centre heat used for greenhouses or land-based aquaculture worldwide; three are operating",
+            "XENCE"
+          ],
+          [
+            "1",
+            "km",
+            "Maximum distance from data centre to heat recipient among operating and pilot low-temperature projects",
+            "XENCE"
+          ],
+          [
+            "215",
+            "GWh/yr",
+            "Heat from Meta's data centre fed into Odense's district heating — enough for 12,000+ homes",
+            "Ramboll"
+          ],
+          [
+            "×2",
+            "or more",
+            "Difference in greenhouse area the same heat can warm, from envelope performance alone",
+            "XENCE estimate"
+          ]
         ],
-        "toc": ["Data centre heat is now in question", "How much heat, at what temperature, used where?", "High-temperature reuse: heat pumps and district heating", "Low-temperature reuse: greenhouses and land-based aquaculture", "A framework: temperature, distance and demand", "Five forms of local value", "Architectural design methods", "Business models and application by scale", "Conclusions and recommendations"],
+        "toc": [
+          "Data centre heat is now in question",
+          "How much heat, at what temperature, used where?",
+          "High-temperature reuse: heat pumps and district heating",
+          "Low-temperature reuse: greenhouses and land-based aquaculture",
+          "A framework: temperature, distance and demand",
+          "Five forms of local value",
+          "Architectural design methods",
+          "Business models and application by scale",
+          "Conclusions and recommendations"
+        ],
         "author": "Kotaro Ozawa (Founder & CEO, XENCE Inc.; first-class registered architect)",
         "cite": "Source: XENCE Inc., XENCE Research Report No.01 (November 2026)"
+      }
+    },
+    {
+      "no": "03",
+      "slug": "agriturismo-italy",
+      "date": "2026-12-09",
+      "edition": {
+        "ja": "第1版",
+        "en": "1st edition"
+      },
+      "themes": [
+        "greenhouse",
+        "tourism",
+        "policy",
+        "region"
+      ],
+      "scene": "italy",
+      "still": "/assets/research/r03_still_{lang}_v1.png",
+      "pdf": {
+        "ja": {
+          "href": "/assets/research/r03_ja_v1.pdf",
+          "name": "XENCE_Research_No03_イタリアのアグリツーリズモ_第1版.pdf",
+          "pages": 31,
+          "size": "2.5 MB"
+        },
+        "en": {
+          "href": "/assets/research/r03_en_v1.pdf",
+          "name": "XENCE_Research_No03_Agriturismo_in_Italy_1st_edition.pdf",
+          "pages": 35,
+          "size": "1.3 MB"
+        }
+      },
+      "ja": {
+        "title": "イタリアのアグリツーリズモ：農業の六次産業化と多角化を支える税制優遇と機会提供",
+        "short": "イタリアのアグリツーリズモ",
+        "tagline": "農業者のまま、宿と食で開く。イタリアの税制優遇と機会提供を、歴史と制度、経営者の手取り、日本でできることと求められる建築の3つから読み解く。",
+        "caption": "イタリアの場。マスの大きさが土地の使われ方を表す。人が都市へ集まり空いた田園の農家を、農業者が宿と食に変え、都市から人が訪れ、産品と売上が都市へ戻る。アグリツーリズモの密度はISTATの地域別の値（他は全国平均）、作物の配置は概念。",
+        "purpose": "イタリアのアグリツーリズモを分析し、農業の多角化の方向性と、それを支える制度との関係を明らかにし、有効な多角化の方向性を示す。",
+        "method": "3つの段階で調べた。（1）歴史と制度：1942年から2026年までのイタリアの法令・統計・政策資料を一次資料で読み、多角化の対象が宿から食・体験・ワイン・オリーブ油へどの順で広がり、どの制度がそれを支えたかを整理した。（2）事業性の計算：同じ農場（同じ売上と利益）に、税・社会保険・付加価値税の扱いだけを変えた6つの制度を当てはめ、経営者の手元に残る金額を比べた。制度の違いだけで生まれる手取りの差を「制度の得」と呼び、イタリアの3つの典型的な農場で求めた。郡上を想定した日本のモデル農家では、宿の需要2通り×建築2通り×制度4通りの16の組み合わせについて、売上と利益率をばらつかせて各2万回計算し、平均と悪い年の手取り、生活に要る手取りを下回る確率、10年後に残る建物の簿価を含む10年間の正味を求めた。（3）日本への読み替え：日伊の制度を項目ごとに並べて違いを特定し、その違いと計算の結果から、日本で形になりうる事業の型と、それに求められる宿泊の場・温室・仕組みを導いた。計算と論理は第三者による独立の検証で点検し、指摘は一次資料と再計算で確かめてから反映した。",
+        "findings": [
+          [
+            "担い手は一貫して農業者に限られてきた",
+            "1964年に新しい分益小作契約を禁じ、空いた農家と農地を舞台に1965年に運動、1985年に法律、1991年に課税特例ができた。宿・食・ワイン・オリーブへと範囲は広がったが、営めるのは農業者だけである。日本は2005年に、逆に担い手を広げた。"
+          ],
+          [
+            "税制優遇は4層で、得の大きさは比べる相手で3倍変わる",
+            "所得税（宿の所得を売上の25%とみなす）、付加価値税、農業者の社会保険、農地課税の4層がある。基本ケースの得は、農業者が営む普通の宿と比べて年2,400ユーロ、普通のホテルと比べて7,190ユーロ。差は社会保険料の扱いによる。"
+          ],
+          [
+            "機会提供は、土地・資金・規制・名前の4つで若手に門を開く",
+            "国の土地銀行、土地購入を最大100%融資するGenerazione Terra（2026年1.2億ユーロ）、若手就農の一時金、既存建物の利用と届出制、「アグリツーリズモ」の名称を農業者だけに使わせる規則がある。"
+          ],
+          [
+            "手取りを増やすのは宿の営業そのもので、制度による上乗せはその3分の1以下にとどまる",
+            "イタリアの3つの典型的な農場で、宿を営むと手取りは農業だけの場合より年1.9万〜5.6万ユーロ増える。アグリツーリズモとして営むことで制度から得られる分はその3分の1以下（農業の利益の0.2〜0.4倍）。制度は、農業者のまま宿を営む方を選ばせる後押しとして働く。"
+          ],
+          [
+            "みなし課税は軽い建築でこそ効く",
+            "8室の宿では、改修投資が1室1.2万〜1.7万ユーロを超えると、25%みなし課税より実額課税の方が得になる。重い改修ほど制度の得は消える。"
+          ],
+          [
+            "日本では需要が最初の条件で、次に改修費の大きさが効く",
+            "郡上を想定したモデル農家では、宿の需要が伸びないと、どの制度でも93〜96%の確率で手取りが生活の目安を下回る。需要が伸びる場合、多くの条件で改修費を抑える効果が課税特例を上回ったが、逆転する条件もある。"
+          ],
+          [
+            "日伊の違いは、担い手の定義、毎年の税、名前の3か所にある",
+            "土地・資金・建物の手続きといった始める入口は日伊で近い。違うのは、担い手を農業者に限る区分、農業者であることに毎年報いる税、名前である。日本では、農家ホテル、食と農が一体の体験学習、企業と組む観光農園が形になりうる。それに応える軽く移せる宿泊の場と、生産・学び・食事を一つにする温室、仕組み・技術・デザインが求められる。"
+          ]
+        ],
+        "figures": [
+          [
+            "26,360",
+            "件",
+            "イタリアのアグリツーリズモの数（2024年）。生産額は19.3億ユーロ",
+            "ISTAT"
+          ],
+          [
+            "2,400–7,190",
+            "€/年",
+            "基本ケースで、農業者であることによって増える手取り。比べる相手で3倍変わる",
+            "XENCE試算"
+          ],
+          [
+            "0.2–0.4",
+            "倍",
+            "3つの経営類型で、制度の得を農業そのものの利益で割った値",
+            "XENCE試算"
+          ],
+          [
+            "1.2–1.7",
+            "万€/室",
+            "25%みなし課税と実額課税の有利・不利が入れ替わる改修投資（8室の宿）",
+            "XENCE試算"
+          ],
+          [
+            "93–96",
+            "%",
+            "日本のモデル農家で、需要が伸びない場合に手取りが生活の目安を下回る確率",
+            "XENCE試算"
+          ],
+          [
+            "50",
+            "%",
+            "体験・乗馬・トレッキングなどのサービスを1つ以上提供するアグリツーリズモの割合（2024年、13,265軒）",
+            "ISTAT"
+          ]
+        ],
+        "toc": [
+          "イタリアは小作制の解体で空いた農家を農業者の宿に変えてきた",
+          "税制優遇の4層",
+          "機会提供の4つ",
+          "宿の利益率は何を差し引くかで変わる",
+          "制度だけを入れ替えて手取りを比べる手法",
+          "イタリアの結果",
+          "3つの経営類型",
+          "日伊の比較",
+          "日本のシナリオとシミュレーション",
+          "日本で形になりうる事業の型",
+          "宿泊の場と温室",
+          "仕組み・技術・デザイン"
+        ],
+        "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
+        "cite": "出典：株式会社XENCE『XENCE Research Report No.03　イタリアのアグリツーリズモ』（2026年12月）"
+      },
+      "en": {
+        "title": "Agriturismo in Italy: The Tax Incentives and Opportunities behind Farm Diversification",
+        "short": "Agriturismo in Italy",
+        "tagline": "Staying a farmer while opening rooms and a table. Italy’s tax incentives and opportunities, read through their history, the farmer’s take-home income, and what Japan could build.",
+        "caption": "Italy field. Square size shows how the land is used. Farmers turn farmhouses emptied by the move to the cities into rooms and meals; visitors come from the cities, and produce and income flow back. Agriturismo density follows ISTAT regional figures (national average elsewhere); crop zones are conceptual.",
+        "purpose": "This report analyses Italian agriturismo to clarify the directions farm diversification has taken and how they relate to the institutions that support them, and to show which directions of diversification work.",
+        "method": "We worked in three stages. (1) History and institutions: we read Italian laws, statistics and policy documents from 1942 to 2026 at source and traced how diversification widened from rooms to meals, activities, wine and olive oil, and which rules supported each step. (2) Viability: we applied six regimes, differing only in tax, social security and VAT, to the same farm with the same sales and profit, and compared what the farmer keeps. The difference created by the rules alone we call the tax benefit, calculated for three typical Italian farms. For a model farm in Gujo, Japan, we ran 16 combinations — two demand levels, two building options and four regimes — 20,000 times each with varying sales and margins, to obtain average and bad-year income, the chance of falling below household needs, and the ten-year net value including the building's book value after ten years. (3) Reading across to Japan: we compared the Italian and Japanese rules item by item and, from the differences and the results, derived the businesses that could take shape in Japan and the lodging, greenhouses and systems they would need. An independent third party checked the calculations and logic, and each point was verified against primary sources and recalculation before being applied.",
+        "findings": [
+          [
+            "Only farmers have ever been allowed to run it",
+            "Italy banned new share-cropping contracts in 1964; farmers' associations launched the movement in 1965, the law followed in 1985 and the tax regime in 1991. The scope has widened to meals, wine and olive oil, but the operator must still be a farmer. Japan widened eligibility in 2005."
+          ],
+          [
+            "Four layers of tax incentive, worth three times more or less depending on the comparison",
+            "Income tax on 25% of turnover, VAT, farmers' social security and land-register taxation. In the base case the benefit is €2,400 a year against an ordinary guesthouse run by a farmer and €7,190 against an ordinary hotel; the difference is social security."
+          ],
+          [
+            "Four kinds of opportunity open the door to young farmers",
+            "A national land bank, Generazione Terra loans of up to 100% for land purchase (€120 million in 2026), start-up grants for young farmers, the use of existing buildings with simple notification, and a name that only farmers may use."
+          ],
+          [
+            "The rooms themselves raise income; the rules add a third of that or less",
+            "On three typical Italian farms, running rooms raises take-home income by €19,000–56,000 a year over farming alone. What the rules add for running them as agriturismo is a third of that or less (0.2–0.4 times the farm's profit). The rules tip the choice towards running rooms while remaining a farmer."
+          ],
+          [
+            "The flat-rate regime rewards light renovation",
+            "For an eight-room guesthouse, the standard regime becomes better once renovation exceeds €12,000–17,000 per room."
+          ],
+          [
+            "In Japan, demand comes first and renovation cost next",
+            "For a model farm in Gujo, without growing demand take-home income falls below a household's needs in 93–96% of cases under every regime. With demand, a lower renovation cost usually matters more than a tax incentive, though not in every case."
+          ],
+          [
+            "Italy and Japan differ in three places: who may operate, an annual tax link, and the name",
+            "The ways in — land, start-up money and building procedures — are similar. What differs is a category reserved for farmers, a tax rule that rewards being a farmer every year, and a protected name. In Japan, farm hotels, learning programmes that join food and farming, and farm programmes run with companies could take shape; they need light, movable lodging, greenhouses that combine production, learning and meals, and matching systems, technology and design."
+          ]
+        ],
+        "figures": [
+          [
+            "26,360",
+            "farms",
+            "Agriturismo businesses in Italy in 2024, with an output of €1.93 billion",
+            "ISTAT"
+          ],
+          [
+            "2,400–7,190",
+            "€ a year",
+            "Extra take-home income from staying a farmer in the base case",
+            "XENCE estimate"
+          ],
+          [
+            "0.2–0.4",
+            "×",
+            "The tax benefit divided by the farm's own profit across three farm types",
+            "XENCE estimate"
+          ],
+          [
+            "12–17",
+            "k€ per room",
+            "Renovation cost at which the flat-rate and standard regimes switch places",
+            "XENCE estimate"
+          ],
+          [
+            "93–96",
+            "%",
+            "Chance that a Japanese model farm without growing demand falls below household needs",
+            "XENCE estimate"
+          ],
+          [
+            "50",
+            "%",
+            "Share of agriturismo businesses offering at least one activity such as learning, riding or trekking (2024, 13,265 farms)",
+            "ISTAT"
+          ]
+        ],
+        "toc": [
+          "How Italy turned emptied farmhouses into farmers' guesthouses",
+          "Four layers of tax incentive",
+          "Four kinds of opportunity",
+          "What a guesthouse margin means",
+          "Swapping only the regime: the method",
+          "Results for Italy",
+          "Three farm types",
+          "Comparing Italy and Japan",
+          "Scenarios and simulation for Japan",
+          "Businesses that could take shape in Japan",
+          "Lodging and greenhouses",
+          "Systems, technology and design"
+        ],
+        "author": "Kotaro Ozawa (CEO, XENCE Inc.; registered first-class architect)",
+        "cite": "Source: XENCE Inc., XENCE Research Report No.03: Agriturismo in Italy (December 2026)"
       }
     }
   ]
