@@ -596,6 +596,7 @@ def research_page(L, i):
             f'<h2 style="margin-top:48px">{J["find"]}</h2><ol class="fnd">{fnd}</ol></div>'
             f'<aside class="rside"><div class="dlb">'
             f'<a class="btn p" href="{a["href"]}" download="{E(a["name"])}">{J["dl"]}<small class="en">PDF · {a["pages"]} {J["p"]} · {a["size"]}</small></a>'
+            + (f'<a class="btn s" href="{pre}/research/{r["slug"]}/report/">' + ('ウェブで全文を読む' if L == 'ja' else 'Read the full report online') + '</a>' if os.path.exists(os.path.join(root, ('en/' if L == 'en' else '') + f'research/{r["slug"]}/report/index.html')) else '') +
             f'<a class="btn s" href="{b["href"]}" download="{E(b["name"])}">{J["other"]}<small class="en">PDF · {b["pages"]}p · {b["size"]}</small></a></div>'
             f'<div class="rmeta"><span>{J["date"]}</span><span>{_rdate(r["date"], L)}</span><span>{J["ed"]}</span><span>{E(r["edition"][L])}</span>'
             f'<span>{J["author"]}</span><span>{E(c["author"])}</span><span>{J["th"]}</span><span>{E(th)}</span></div>'
