@@ -282,6 +282,8 @@ def write_txt():
     urls += [('/company/', '/en/company/', '0.9', 'monthly'), ('/projects/', '/en/projects/', '0.8', 'monthly')]
     urls += [(f'/projects/{v}/', f'/en/projects/{v}/', '0.7', 'monthly') for v in SLUG.values()]
     urls += [(f'/news/?id={n["id"]}', f'/en/news/?id={n["id"]}', '0.6', 'yearly') for n in fb]
+    _R = json.loads((ROOT / 'src/research.json').read_text())
+    urls += [('/research/', '/en/research/', '0.8', 'monthly')] + [(f'/research/{x["slug"]}/', f'/en/research/{x["slug"]}/', '0.8', 'monthly') for x in _R['reports']]
     x = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for ja, en, pr, cf in urls:
         for loc in (ja, en):
@@ -314,6 +316,8 @@ Who XENCE works with: owners who want to build greenhouses, stays, houses or fix
 - [Contact](https://xencegroup.com/contact/): build / resources / technology partners / investment
 - [Full text for language models](https://xencegroup.com/llms-full.txt)
 
+## Research reports
+""" + ''.join(f'- [XENCE Research Report No.{x["no"]}: {x["en"]["title"]} / {x["ja"]["title"]}](https://xencegroup.com/research/{x["slug"]}/) ({x["date"]}): {x["en"]["tagline"]}\n' for x in json.loads((ROOT / 'src/research.json').read_text())['reports']) + f"""
 ## Facts
 - Legal name: 株式会社XENCE (XENCE Inc.) — founded 28 January 2022 — Japan Corporate Number 1180003023459
 - Head office: SIMON 10 SAKAE 401, 1-29-29 Sakae, Naka-ku, Nagoya, Aichi 460-0008, Japan
