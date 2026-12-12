@@ -492,7 +492,7 @@ def _rmeta(L, title, desc, path, img, ld=None):
     url = 'https://xencegroup.com' + ('/en' if L == 'en' else '') + path
     ldh = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>') if ld else ''
     return (ldh + f'<meta name="description" content="{E(desc)}"><link rel="canonical" href="{url}">'
-            f'<link rel="alternate" hreflang="ja" href="https://xencegroup.com{path}"><link rel="alternate" hreflang="en" href="https://xencegroup.com/en{path}"><link rel="alternate" hreflang="x-default" href="https://xencegroup.com{path}">'
+            f'<link rel="alternate" hreflang="ja" href="https://xencegroup.com{path}"><link rel="alternate" hreflang="en" href="https://xencegroup.com/en{path}"><link rel="alternate" hreflang="x-default" href="https://xencegroup.com/en{path}">'
             f'<meta property="og:type" content="article"><meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">'
             f'<meta property="og:url" content="{url}"><meta property="og:image" content="https://xencegroup.com{img}"><meta name="twitter:card" content="summary_large_image">\n' + RCSS)
 

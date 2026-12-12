@@ -38,7 +38,7 @@ DESC = {
     'ja': 'XENCE（ゼンス／株式会社XENCE）は名古屋大学発のサーキュラー建築スタートアップ。端材・大径木・解体材など規格外の木材を、自動設計・3D構造解析・デジタル加工・金属3Dプリントのジョイントで建築に変え、設計・施工・指定管理（運営）とMaterial Passport・LCAまでひとつのデータでつなぐ一級建築士事務所。サーキュラー木造温室™はRed Dot Award 2026受賞。名古屋を拠点とする。',
     'en': 'XENCE is a Nagoya University venture and licensed architecture practice that turns non-standard timber — sawmill offcuts, large-diameter logs, demolition wood — into architecture using computational design, 3D structural analysis, digital fabrication and metal 3D-printed joints, and links design, construction, operation, Material Passports and LCA in one stream of data. Its Circular Timber Greenhouse™ won a Red Dot Award 2026. Based in Nagoya, Japan.',
 }
-TITLE = {'ja': 'XENCE — あらゆる素材を建築に。', 'en': 'XENCE — Waste in. Assets out.'}
+TITLE = {'ja': 'XENCE — あらゆる素材を建築に。', 'en': 'XENCE | Circular Timber Architecture, Japan'}
 KNOWS = ['circular construction', 'timber architecture', 'non-standard timber', 'sawmill offcuts', 'large-diameter logs',
          'computational design', 'parametric design', 'structural analysis', 'digital fabrication', 'WAAM metal 3D printing',
          'timber joints', 'greenhouse design and construction', 'modular architecture', 'material passport', 'digital product passport',
@@ -90,7 +90,7 @@ def head(lang, path, title, desc, extra_ld=None):
         f'<link rel="canonical" href="{url}">',
         f'<link rel="alternate" hreflang="ja" href="{alt_ja}">',
         f'<link rel="alternate" hreflang="en" href="{alt_en}">',
-        f'<link rel="alternate" hreflang="x-default" href="{alt_ja}">',
+        f'<link rel="alternate" hreflang="x-default" href="{alt_en}">',
         '<link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">',
         '<meta property="og:type" content="website">', '<meta property="og:site_name" content="XENCE">',
         f'<meta property="og:title" content="{E(title)}">', f'<meta property="og:description" content="{E(desc)}">',
@@ -290,7 +290,7 @@ def write_txt():
         for loc in (ja, en):
             x.append(f'<url><loc>{E(SITE + loc)}</loc><lastmod>{TODAY}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority>'
                      f'<xhtml:link rel="alternate" hreflang="ja" href="{E(SITE + ja)}"/><xhtml:link rel="alternate" hreflang="en" href="{E(SITE + en)}"/>'
-                     f'<xhtml:link rel="alternate" hreflang="x-default" href="{E(SITE + ja)}"/></url>')
+                     f'<xhtml:link rel="alternate" hreflang="x-default" href="{E(SITE + en)}"/></url>')
     x.append('</urlset>')
     (ROOT / 'sitemap.xml').write_text('\n'.join(x) + '\n')
 
