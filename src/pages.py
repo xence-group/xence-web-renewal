@@ -608,6 +608,8 @@ def research_page(L, i):
             f'<a class="btn s" style="display:inline-flex" href="{pre}/contact/?type=partner">{J["ask"]}</a></div>'
             + _notice(L, c, r, pre) +
             f'<a class="back" href="{pre}/research/">{J["back"]}</a></main>')
+    if r.get('nocap'):  # the motion speaks for itself; caption stays as the canvas's aria-label
+        import re as _re; body = _re.sub(r'<p class="rcap">.*?</p>', '', body, count=1)
     script = f'''<script type="module">
 import {{ SCENES }} from '/lib/heatfield.js';
 const cv = document.getElementById('rfield');
