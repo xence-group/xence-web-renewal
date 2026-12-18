@@ -28,6 +28,14 @@
     "tourism": {
       "ja": "観光・宿",
       "en": "Tourism & hospitality"
+    },
+    "ai": {
+      "ja": "AI・データ",
+      "en": "AI & data"
+    },
+    "contract": {
+      "ja": "契約・責任",
+      "en": "Contracts & liability"
     }
   },
   "reports": [
@@ -239,6 +247,227 @@
         "author": "Kotaro Ozawa (Founder & CEO, XENCE Inc.; first-class registered architect)",
         "cite": "Source: XENCE Inc., XENCE Research Report No.01 (November 2026)"
       }
+    },
+    {
+      "no": "02",
+      "slug": "rag-federated-learning",
+      "date": "2026-12-18",
+      "edition": {
+        "ja": "速報版",
+        "en": "Preliminary edition"
+      },
+      "themes": [
+        "ai",
+        "contract",
+        "policy"
+      ],
+      "scene": "fed",
+      "still": "/assets/research/r02_still_{lang}_v1.png",
+      "pdf": {
+        "ja": {
+          "href": "/assets/research/r02_ja_v1.pdf",
+          "name": "XENCE_Research_No02_建設業のRAGと連合学習_速報版.pdf",
+          "pages": 15,
+          "size": "1.2 MB"
+        },
+        "en": {
+          "href": "/assets/research/r02_en_v1.pdf",
+          "name": "XENCE_Research_No02_RAG_and_Federated_Learning_in_Construction_preliminary.pdf",
+          "pages": 16,
+          "size": "0.3 MB"
+        }
+      },
+      "ja": {
+        "title": "建設業のRAGと連合学習：情報責任の組み替えが、効率化の先にある市場を生む",
+        "short": "建設業のRAGと連合学習",
+        "tagline": "建設業のRAGは社内検索として成果を上げた。欠けているのは技術ではなく、参照した情報の責任をどこで切るかの取り決めである。他産業の連合学習と制度の動きから、その先に生まれる市場を仮説として示す。",
+        "caption": "連合学習の場。マスの大きさは、各社が参照できる知識の量を表す（概念図）。図面・施工・運営の記録（白）は各社の外に出ない。参照した情報の責任の切れ目が定まらないうちは、学習結果も境界で止まる。契約で定まると学習結果（オレンジ）だけが行き来し、各社が参照できる範囲が広がる。各社が持つ記録の量（白い棒）は違うが、記録の少ない会社の学習結果も他社にない知識として帯に加わる。",
+        "purpose": "AIで建築の情報を企業をまたいで使うとき、何が欠けているのかを明らかにする。建設業のRAGの到達点、生データを出さずに競合どうしが学ぶ他産業の連合学習、情報に責任を結びつける制度の動きの3つから、検証済みの建築知識が企業間で流通するための条件と、そこに生まれる市場を仮説として示す。",
+        "method": "2026年12月13日までに公表された論文、企業の発表、業界団体の調査、日本・英国・EU・米国の制度資料を調べた。建設業のRAGの取り組み6件、他産業の連合学習・データ空間の取り組み4件（製薬・金融・航空・自動車）、情報責任に関わる制度の動き5件を整理し、そこから生まれうる市場5つを、棄却条件つきの仮説として示した。数値は各出典の数え方のまま記載した。",
+        "findings": [
+          [
+            "最先端RAGは単一の手法ではなくなった",
+            "エージェントが問いごとに検索の手段を選び、自分で検証し直す構成が主な方向になった。長文脈モデルは正答率で上回る比較もあるが、費用と出典の追いにくさから、用途で使い分ける段階にある。"
+          ],
+          [
+            "建設業のRAGは成果を上げつつあるが、すべて1社の中で閉じている",
+            "清水建設は社内テスト約50問の正答率を35%から93%へ、大林組は設計初期の法令・条例確認の時間を約67%短縮した。協力会社・発注者・運営者をまたいで学ぶ仕組みは、今回の調査範囲では見つからなかった。"
+          ],
+          [
+            "製薬・金融・航空では、生データを出さずに競合どうしが学び始めている",
+            "製薬10社のMELLODDY、Swiftと銀行13行、航空会社間のエンジン寿命予測がその例である。共通するのは中立の運営主体と、目的を限ったデータ利用の契約である。"
+          ],
+          [
+            "建設業が越えてこなかった壁は、参照した情報の責任の切れ目",
+            "他産業ではデータと判断の責任が同じ会社にとどまるが、建設業では設計者の図面を施工者が、施工者の記録を運営者が参照する。AIを使っても専門家の注意義務は変わらず、どこまで検証すれば依拠してよいかは決まっていない。"
+          ],
+          [
+            "制度は、情報そのものに責任を結びつける方向へ動いている",
+            "日本のBIM図面審査（2026年4月開始、PDFが正本・IFCは参考）、英国建築安全法のゴールデンスレッド、EUのデジタル製品パスポートとデジタルビルディングログブックがその例である。"
+          ],
+          [
+            "参照してよい範囲と責任の切れ目が契約で定まると、5つの市場が生まれうる",
+            "検証済み知識の流通、瑕疵リスクの価格づけ、使い手から作り手への還流、審査・認証の事前判定、材料の循環市場。いずれも未検証の仮説で、棄却条件を併記した。"
+          ]
+        ],
+        "figures": [
+          [
+            "35→93",
+            "%",
+            "清水建設の社内RAGの正答率。社内の技術理解度テスト約50問で、2023年春の試行時と改良後",
+            "清水建設"
+          ],
+          [
+            "約67",
+            "%",
+            "大林組の設計初期の法令・条例確認時間の短縮。実務者1人あたり週平均4.3時間→1.4時間",
+            "大林組（2026年8月）"
+          ],
+          [
+            "12",
+            "社",
+            "日建連の部会参加16社のうち、RAGによる社内文書検索を「効果が出ている」と答えた会社（前年度は2社）",
+            "日建連"
+          ],
+          [
+            "10",
+            "社",
+            "MELLODDYで、化合物データを出さずに学習結果だけを共有した製薬会社の数。実験データは26億点超",
+            "MELLODDY"
+          ],
+          [
+            "2",
+            "倍",
+            "Swiftと銀行13行の共同モデルが、1行だけのモデルに比べて検知した既知の不正（合成取引1000万件での実験）",
+            "Swift（2025年9月）"
+          ],
+          [
+            "0",
+            "件",
+            "今回の調査範囲で見つかった、協力会社・発注者・運営者をまたいで学ぶ建設業のRAGの事例",
+            "XENCE調査"
+          ]
+        ],
+        "toc": [
+          "1社の中で正確に探す技術は成熟し、残る課題は社外の知識を参照するときの秘匿と責任",
+          "社内検索としては成果が出た。協力会社・発注者・運営者をまたぐ例は見つからない",
+          "守秘の重い産業ほど、生データではなく学習結果を共有して競合と学んでいる",
+          "建設業が越えてこなかった壁は、参照した情報の責任の切れ目",
+          "参照してよい範囲と責任の切れ目が契約で定まった建築知識は、取引できる資産になる"
+        ],
+        "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
+        "cite": "出典：株式会社XENCE『XENCE Research Report No.02　建設業のRAGと連合学習（速報版）』（2026年12月）",
+        "seo_title": "建設業のRAGと連合学習：生成AIの社内活用から企業間の知識流通へ｜XENCE Research",
+        "seo_desc": "清水建設・大林組など建設業の社内RAGの到達点、製薬・金融・航空の企業間連合学習、BIM審査やEUのデジタルビルディングログブックなど情報責任の制度動向を整理。参照してよい範囲と責任の切れ目を契約で定めたときに生まれる市場を示す。日英PDFを無料公開。",
+        "keywords": [
+          "建設業 RAG",
+          "生成AI 建設",
+          "連合学習",
+          "Federated Learning",
+          "情報責任",
+          "BIM審査",
+          "デジタルビルディングログブック",
+          "ゴールデンスレッド",
+          "デジタル製品パスポート",
+          "ナレッジマネジメント"
+        ]
+      },
+      "en": {
+        "title": "RAG and Federated Learning in Construction: redrawing liability for information opens a market beyond efficiency",
+        "short": "RAG and Federated Learning in Construction",
+        "tagline": "Construction firms now use RAG to search their own documents with real results. What is missing is not technology but an agreement on where liability stops when one firm relies on another's information. Drawing on federated learning in other industries and on new regulation, we set out the markets that could follow.",
+        "caption": "A field of federated learning. Square size shows how much knowledge each firm can draw on (a concept diagram, not data). Drawings, site records and operating records (white) never leave the firm. While nobody has defined who answers for information another firm relies on, even what is learned stops at the line. Once a contract defines it, only learning (orange) crosses, and each firm can draw on more. Firms hold very different amounts of records (white bars), yet a firm with few records still adds knowledge the others lack.",
+        "purpose": "To identify what is missing when AI is used to share building information between firms. Looking at how far RAG has come in construction, at industries where competitors learn together without sharing raw data, and at regulation that ties responsibility to information, we set out as hypotheses the conditions for verified building knowledge to be traded between firms and the markets that could result.",
+        "method": "We reviewed papers, company announcements, industry surveys and policy documents from Japan, the UK, the EU and the US published up to 13 December 2026. We examined six RAG initiatives in Japanese construction, four cross-company federated learning or data-space initiatives (pharma, banking, aviation, automotive) and five regulatory developments on liability for information, then set out five possible markets as hypotheses, each with the condition that would reject it. Figures are given as each source counts them.",
+        "findings": [
+          [
+            "State-of-the-art RAG is no longer a single technique",
+            "Leading designs now have an agent choose a retrieval method for each question and check its own answer. Long-context models beat RAG on accuracy in some comparisons but cost more and make sources harder to trace, so teams choose by use case."
+          ],
+          [
+            "RAG in construction is delivering results, but every system stays inside one firm",
+            "Shimizu raised its score on about 50 internal test questions from 35% to 93%; Obayashi cut time spent checking regulations in early design by about 67%. Within our scope we found no system that learns across subcontractors, clients and operators."
+          ],
+          [
+            "In pharma, banking and aviation, competitors have begun to learn together without sharing raw data",
+            "Examples are MELLODDY (ten drug makers), Swift with 13 banks, and engine-life prediction shared between airlines. Each relies on a neutral operator and a contract that limits what the data may be used for."
+          ],
+          [
+            "The wall construction has not crossed is liability for information it relies on",
+            "In other industries the data and the responsibility for decisions stay with one firm. In construction the contractor relies on the architect's drawings and the operator on the contractor's records. Using AI does not change a professional's duty of care, and how much checking is enough before relying on AI output is unresolved."
+          ],
+          [
+            "Regulation is moving towards attaching responsibility to the information itself",
+            "Examples are Japan's BIM drawing review (from April 2026, with the PDF authoritative and the IFC for reference), the golden thread under the UK Building Safety Act, and the EU's digital product passport and digital building logbook."
+          ],
+          [
+            "Five markets could open once contracts set how far others may rely on information and where liability stops",
+            "Trade in verified knowledge, pricing defect risk, feedback from users to makers, pre-checks for approvals, and markets for reused materials. All are untested hypotheses, each stated with the condition that would reject it."
+          ]
+        ],
+        "figures": [
+          [
+            "35→93",
+            "%",
+            "Shimizu's in-house RAG score on about 50 internal technical-knowledge test questions, spring 2023 trial vs after improvement",
+            "Shimizu"
+          ],
+          [
+            "~67",
+            "%",
+            "Cut in time Obayashi practitioners spend checking laws and ordinances in early design: 4.3 to 1.4 hours a week per person",
+            "Obayashi (Aug 2026)"
+          ],
+          [
+            "12",
+            "firms",
+            "Of 16 firms in a Japanese contractors' federation working group, those saying RAG search of internal documents is paying off (two a year earlier)",
+            "Japan Federation of Construction Contractors"
+          ],
+          [
+            "10",
+            "firms",
+            "Drug makers in MELLODDY that shared only model updates, never compound data. Over 2.6 billion data points",
+            "MELLODDY"
+          ],
+          [
+            "2",
+            "×",
+            "Known fraud caught by the joint model of Swift and 13 banks compared with a single-bank model (experiment on 10 million synthetic transactions)",
+            "Swift (Sept 2025)"
+          ],
+          [
+            "0",
+            "cases",
+            "Construction RAG systems we found that learn across subcontractors, clients and operators",
+            "XENCE research"
+          ]
+        ],
+        "toc": [
+          "Accurate search inside one firm is mature; confidentiality and liability remain when knowledge comes from outside",
+          "RAG works for internal search; no example spans subcontractors, clients and operators",
+          "The more confidential the industry, the more it learns with competitors by sharing models, not raw data",
+          "The wall construction has not crossed is liability for information it relies on",
+          "Building knowledge becomes a tradeable asset once a contract sets how far others may rely on it"
+        ],
+        "author": "Kotaro Ozawa (CEO, XENCE Inc.; registered first-class architect, Japan)",
+        "cite": "Source: XENCE Inc., XENCE Research Report No.02: RAG and Federated Learning in Construction (preliminary edition), December 2026",
+        "seo_title": "RAG and Federated Learning in Construction: from in-house AI search to shared building knowledge | XENCE Research",
+        "seo_desc": "How far in-house RAG has come at Japanese contractors, cross-company federated learning in pharma, banking and aviation, and regulation tying liability to information (BIM review, the UK golden thread, EU digital building logbooks). Free PDF in English and Japanese.",
+        "keywords": [
+          "RAG in construction",
+          "generative AI construction",
+          "federated learning",
+          "construction AI liability",
+          "BIM",
+          "digital building logbook",
+          "golden thread",
+          "digital product passport",
+          "Japan construction",
+          "knowledge management"
+        ]
+      },
+      "nocap": true
     },
     {
       "no": "03",

@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HWD96CMB00"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}if(/^(www[.])?xencegroup[.]com$/.test(location.hostname)){gtag("js",new Date());gtag("config","G-HWD96CMB00");}</script>
+<link rel="canonical" href="https://xencegroup.com/en/research/rag-federated-learning/report/"><link rel="alternate" hreflang="ja" href="https://xencegroup.com/research/rag-federated-learning/report/"><link rel="alternate" hreflang="en" href="https://xencegroup.com/en/research/rag-federated-learning/report/"><link rel="alternate" hreflang="x-default" href="https://xencegroup.com/research/rag-federated-learning/report/">
+<meta property="og:type" content="article"><meta property="og:title" content="RAG and Federated Learning in Construction (full text, preliminary edition) | XENCE Research"><meta property="og:description" content="Full text (preliminary edition) of a report on how far in-house RAG has come in construction, cross-company federated learning in pharma, banking, aviation and automotive, and regulation that ties liability to information (BIM review in Japan, the UK golden thread, EU digital building logbooks), proposing the markets that open once contracts set how far others may rely on building knowledge."><meta property="og:url" content="https://xencegroup.com/en/research/rag-federated-learning/report/"><meta property="og:image" content="https://xencegroup.com/assets/research/r02_still_en_v1.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon_x2026.svg"><link rel="apple-touch-icon" href="/assets/apple-touch-icon_x2026.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG and Federated Learning in Construction (full text, preliminary edition) | XENCE Research</title>
+<meta name="description" content="Full text (preliminary edition) of a report on how far in-house RAG has come in construction, cross-company federated learning in pharma, banking, aviation and automotive, and regulation that ties liability to information (BIM review in Japan, the UK golden thread, EU digital building logbooks), proposing the markets that open once contracts set how far others may rely on building knowledge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--ink:#fff;--sub:#D8D6D1;--mute:#A9A69F;--line:#333;--or:#FF5528;--bl:#8f8bff;--kh:#696660}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Montserrat,'Zen Kaku Gothic New',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:var(--ink)}a:hover{color:var(--or)}
+.en,.num{font-family:Montserrat,'Zen Kaku Gothic New',sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>header.sh{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:18px 4vw;height:auto}header.sh .logo{display:flex;align-items:center}header.sh .logo img{height:22px;width:auto;display:block}header.sh nav{display:flex;gap:26px;flex-wrap:wrap;align-items:center;font-size:14px;font-weight:600;font-family:Montserrat,sans-serif}header.sh nav a{color:#fff;text-decoration:none}header.sh .cta{background:#fff;color:#000!important;padding:12px 22px;border-radius:999px;font-weight:700}header.sh .cta:hover{opacity:.85}header.sh .lang{font-size:13px}.wrap{max-width:1440px;padding:0 4vw}@media (max-width:860px){header.sh nav .sec{display:none}header.sh .cta{padding:10px 16px;font-size:12px}header.sh .logo img{height:18px}}
+.rhero{position:relative;margin:28px 0 12px;background:#000}.rhero canvas{display:block;width:100%;aspect-ratio:16/9;height:auto}.rcap{font-size:13px;color:#A9A69F;line-height:1.8;margin:0 0 8px;max-width:860px}.rlinks{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:26px 0 0;font-size:14px}.rlinks a{color:var(--sub);text-decoration:none;border-bottom:1px solid #444;padding-bottom:2px}.rlinks a:hover{color:#fff;border-color:#fff}.rlinks a.dl{background:#fff;color:#000;border:0;border-radius:999px;padding:12px 22px;font-weight:700;font-family:Montserrat,sans-serif}.rlinks a.dl:hover{opacity:.85;color:#000}footer{margin-top:96px;border-top:1px solid #1d1d1d;padding:40px 0 56px;font-size:13px;color:var(--mute)}footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}footer img{width:110px;height:auto;display:block}.toc{top:62px}</style>
+<header class="sh"><a class="logo en" href="/en"><img src="/assets/logo_xence_wh_2026.svg" alt="XENCE" width="126" height="22"></a><nav class="en"><a class="sec" href="/en/#model">Model</a><a class="sec" href="/en/#technology">Technology</a><a class="sec" href="/en/#projects">Projects</a><a class="sec" href="/en/#news">News</a><a class="sec" href="/en/#growth">Investors</a><a class="sec" href="/en/research/">Research</a><a class="cta" href="/en/contact/">CONTACT <span style="color:#FF5528">●</span></a><span class="lang"><a href="/research/rag-federated-learning/report/" style="color:#8a877f">JA</a> / <a href="/en/research/rag-federated-learning/report/" style="color:#fff">EN</a></span></nav></header>
+
+<style>
+.hero{padding:clamp(24px,3vw,40px) 0 20px}
+.kick{font-size:12.5px;color:var(--or);font-weight:700}
+h1{font-size:clamp(32px,4.4vw,54px);line-height:1.25;font-weight:900;margin:12px 0 12px;text-wrap:balance}
+.sub{font-size:clamp(17px,1.8vw,22px);font-weight:700;margin:0 0 18px;line-height:1.6;text-wrap:balance}
+.lead{font-size:clamp(16px,1.35vw,18px);color:var(--sub);max-width:980px;margin:0 0 14px;font-weight:500}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--mute)}
+.draft{margin-top:10px;font-size:13px;color:var(--mute);border-left:2px solid var(--or);padding:2px 0 2px 12px;max-width:900px}
+.pic{margin:20px 0 6px;border-top:1px solid #fff;padding-top:16px}
+.pic h2{font-size:16px;margin:0 0 4px;font-weight:700}
+.cap{font-size:13.5px;color:var(--mute);margin:0 0 14px;max-width:900px;line-height:1.8}
+.pic svg{display:block;width:100%;height:auto}
+.pic .fw{overflow-x:auto}
+@media (max-width:700px){.pic .fw svg{min-width:720px}}
+</style>
+<section class="hero"><div class="wrap">
+<div class="kick en">XENCE RESEARCH REPORT No.02 (PRELIMINARY EDITION)</div>
+<h1>RAG and Federated Learning in Construction</h1>
+<p class="sub">Redrawing who answers for shared information opens a market beyond efficiency</p><div class="rhero"><canvas id="rfield" role="img" aria-label="A field of federated learning. Square size shows how much knowledge each firm can draw on (a concept diagram, not data). Drawings, site records and operating records (white) never leave the firm. While nobody has defined who answers for information another firm relies on, even what is learned stops at the line. Once a contract defines it, only learning (orange) crosses, and each firm can draw on more. Firms hold very different amounts of records (white bars), yet a firm with few records still adds knowledge the others lack."></canvas></div>
+<p class="lead">Retrieval-augmented generation (RAG) now lets construction firms search their own documents quickly and accurately. What it has not changed is who creates information, who relies on it, and who is liable when it is wrong. Put federated learning together with contracts that set how far others may rely on information and where liability stops, and verified building knowledge can be traded between firms. This report sets out that hypothesis.</p>
+<div class="meta"><span>Preliminary edition (published 18 December 2026)</span><span>Author: Kotaro Ozawa (CEO, XENCE Inc.; registered first-class architect, Japan)</span><span>Scope: public sources from Japan, the UK, the EU and the US</span></div>
+<p class="rlinks"><a href="/en/research/rag-federated-learning/">← Report overview</a><a class="dl" href="/assets/research/r02_en_v1.pdf" download="XENCE_Research_No02_RAG_and_Federated_Learning_in_Construction_preliminary.pdf">Download PDF (16 pages, 0.3 MB)</a><a href="/research/rag-federated-learning/report/">日本語</a></p>
+<p class="draft">This is a preliminary edition. Every hypothesis here is suggested by the evidence, not proven. Market sizing will follow in the next edition.</p>
+
+<div class="pic">
+<h2>Learning across firms (federated learning) links records kept down the life of each building (logbooks)</h2>
+<p class="cap">Each building keeps its own records, along with who verified them and when. Federated learning pools only what it learns, without moving the records, and returns predictions with their evidence. How far a user can rely on them depends on whether the underlying records were verified and on the contract agreed before use. Dot positions are illustrative.</p>
+<div class="fw"><svg viewBox="0 70 1200 520" role="img" aria-label="Records of five buildings shown by stage (design, construction, handover, operation, refurbishment) as verified or reference-only; a federated learning band below pools only what is learned from each building and passes predictions and evidence to the right">
+<g font-family="Montserrat,sans-serif">
+<g fill="#A9A69F" font-size="17"><text x="20" y="146">Design</text><text x="20" y="216">Construction</text><text x="20" y="286">Handover</text><text x="20" y="356">Operation</text><text x="20" y="426">Refurbishment</text></g>
+<g id="cols"></g>
+<rect x="150" y="478" width="640" height="64" fill="#FF5528"/>
+<text x="470" y="518" text-anchor="middle" fill="#000" font-size="22" font-weight="900">Across: federated learning between firms</text>
+<text x="150" y="574" fill="#A9A69F" font-size="16">Records stay put; only what is learned is pooled</text>
+<path d="M790 510H846" stroke="#FF5528" stroke-width="3"/><path d="M846 500L862 510L846 520Z" fill="#FF5528"/>
+<rect x="866" y="474" width="314" height="72" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text x="886" y="504" fill="#fff" font-size="20" font-weight="700">Predictions and evidence</text>
+<text x="886" y="530" fill="#A9A69F" font-size="15">returned to the user</text>
+<text x="866" y="132" fill="#fff" font-size="21" font-weight="700">Down: logbook</text>
+<text x="866" y="160" fill="#A9A69F" font-size="15">One building's records, kept over time</text>
+<circle cx="876" cy="200" r="10" fill="#fff"/><text x="896" y="206" fill="#fff" font-size="16">Verified (by whom, when)</text>
+<circle cx="876" cy="236" r="9" fill="none" stroke="#A9A69F" stroke-width="2"/><text x="896" y="242" fill="#fff" font-size="16">For reference only</text>
+<line x1="866" y1="280" x2="1180" y2="280" stroke="#333"/>
+<text x="866" y="316" fill="#FF5528" font-size="19" font-weight="700">Where liability stops</text>
+<text x="866" y="344" fill="#D8D6D1" font-size="15">A user may rely on</text>
+<text x="866" y="368" fill="#D8D6D1" font-size="15">information within its verified scope.</text>
+<text x="866" y="392" fill="#D8D6D1" font-size="15">Reference-only data must be checked.</text>
+</g>
+</svg></div>
+</div>
+</div></section>
+
+<style>
+.toc{position:relative;border-top:1px solid #1d1d1d;border-bottom:1px solid #1d1d1d;background:#000;z-index:40}
+@media (min-width:900px){.toc{position:sticky;top:64px}}
+.toc .wrap{display:flex;gap:20px;overflow-x:auto;white-space:nowrap;padding-top:12px;padding-bottom:12px;font-size:13px}
+.toc a{text-decoration:none;color:var(--mute);flex:none}.toc a:hover{color:#fff}
+section.band{padding:clamp(44px,6vw,84px) 0 0}
+h2.h{font-size:clamp(22px,2.4vw,30px);line-height:1.5;margin:0 0 6px;font-weight:900;text-wrap:balance}
+.no{font-family:Montserrat;font-size:12.5px;color:var(--or);font-weight:700;display:block;margin-bottom:10px}
+h3{font-size:18px;line-height:1.6;margin:36px 0 10px;font-weight:700}
+.body{max-width:860px}
+.body p{margin:0 0 1.2em;color:#E8E6E1}
+.fnd{list-style:none;margin:22px 0 0;padding:0;counter-reset:f;max-width:940px;border-top:1px solid #fff}
+.fnd li{counter-increment:f;display:grid;grid-template-columns:42px minmax(0,1fr);padding:18px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--sub)}
+.fnd li::before{content:counter(f);font-family:Montserrat;font-size:13px;color:var(--or);padding-top:3px;font-weight:700}
+.fnd b{display:block;color:#fff;font-size:16.5px;margin-bottom:2px}
+.note{font-size:13px;color:var(--mute);line-height:1.8;max-width:940px}
+</style>
+<nav class="toc" aria-label="Chapters"><div class="wrap">
+<a href="#summary">Summary</a><a href="#rag">State of RAG</a><a href="#japan">RAG in construction</a><a href="#fl">Federated learning elsewhere</a><a href="#resp">Liability for information</a><a href="#vision">Market hypotheses</a><a href="#src">Sources</a>
+</div></nav>
+
+<section class="band" id="summary"><div class="wrap">
+<span class="no">Summary</span>
+<h2 class="h">What is missing is not technology but an agreement on where liability stops when one firm relies on another's information</h2>
+<ol class="fnd">
+<li><div><b>State-of-the-art RAG is no longer a single technique</b>The leading designs now have an agent choose a retrieval method for each question and check its own answer. Long-context models beat RAG on accuracy in some comparisons, but they cost more and make sources harder to trace, so teams pick one or the other by use case.</div></li>
+<li><div><b>Japanese contractors' RAG systems are delivering results, but every one stays inside a single firm</b>Shimizu raised its RAG system's score on an internal test from 35% to 93%. Obayashi cut the time spent checking regulations in early design by about 67%. Within the scope of this study we found no system that learns across subcontractors, clients and operators. We could not find any published case from an architecture practice.</div></li>
+<li><div><b>In pharmaceuticals, banking and aviation, competitors have begun to learn together without sharing raw data</b>Examples are MELLODDY (ten drug makers), Swift with 13 banks, and engine-life prediction shared between airlines. Each has a neutral operator and a contract that limits what the data may be used for.</div></li>
+</ol>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid #fff}
+.steps li{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1fr);gap:8px 28px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.8}
+.steps b{font-size:16px}.steps li.k b{color:var(--or)}
+.steps span{color:var(--sub)}.steps em{font-style:normal;color:var(--mute)}
+.steps .hd{font-size:12.5px;color:var(--mute);padding:10px 0}
+@media (max-width:760px){.steps li{grid-template-columns:1fr}.steps .hd{display:none}}
+</style>
+<section class="band" id="rag"><div class="wrap">
+<span class="no">1  State of RAG</span>
+<h2 class="h">Accurate search inside one firm is a mature technology; confidentiality and liability are what remain when knowledge comes from outside</h2>
+<div class="body"><p>A 2025 systematic review of leading RAG systems names two main directions: combining knowledge graphs with text search (GraphRAG), and agentic RAG that adds reflection, planning and tool use. Federated RAG, which retrieves and generates while each organisation keeps its own knowledge base, is being studied mainly in healthcare and finance.</p></div>
+<ul class="steps">
+<li class="hd"><b>Approach</b><span>Good at</span><em>Weakness in construction</em></li>
+<li><b>Basic RAG</b><span>Single questions on rules and manuals</span><em>Misreads drawings, tables and numeric ranges</em></li>
+<li><b>Hybrid search + reranking</b><span>Exact terms such as model numbers and clause numbers</span><em>Weak at reasoning across documents</em></li>
+<li><b>GraphRAG</b><span>Questions that trace links between components, methods, defects and regulations</span><em>Building and maintaining the graph takes effort</em></li>
+<li><b>Agentic RAG</b><span>Judgements that read several documents together; regulatory research</span><em>Slow and costly; hard to trace why it decided</em></li>
+<li class="k"><b>Federated / private RAG</b><span>Drawing evidence across firms without exposing confidential data</span><em>Research and use cases are mostly in healthcare and finance; none in construction</em></li>
+</ul>
+<p class="note" style="margin-top:14px">Long context compared: a June 2026 study reportedly found that feeding in full documents scored 73.1% (semantic-search RAG: 65.4%) at 26 times the token cost per question. This comes from a secondary source; we have not seen the original paper.</p>
+</div></section>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #fff;margin:24px 0 0}
+.figs div{padding:22px 24px 24px 0;border-bottom:1px solid var(--line)}
+.figs b{display:block;font-family:Montserrat;font-size:clamp(30px,3.3vw,48px);font-weight:800;line-height:1.05}
+.figs b small{font-size:.38em;font-weight:700;margin-left:6px;color:var(--or)}
+.figs p{margin:10px 0 0;font-size:14px;line-height:1.8;color:var(--sub)}
+@media (max-width:860px){.figs{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:14px 0 6px}
+th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{color:var(--mute);font-weight:600;font-size:13px;border-bottom-color:#555}
+td b{color:#fff}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<section class="band" id="japan"><div class="wrap">
+<span class="no">2  RAG in construction</span>
+<h2 class="h">RAG works for internal search; we found no example spanning subcontractors, clients and operators</h2>
+<div class="figs">
+<div><b>35→93<small>%</small></b><p>Shimizu. Share of about 50 internal technical-knowledge test questions its RAG system answered correctly: 35% in a spring 2023 trial (55% of errors came from retrieving the wrong document), 93% after improvement. About 3,000 employees use it.</p></div>
+<div><b>4.3→1.4<small> h</small></b><p>Obayashi. Weekly hours per practitioner spent checking laws and local ordinances in early design, before and after adopting the construction-specific AI service Tektome: down about 67% (announced August 2026; the number of staff and length of the trial were not disclosed).</p></div>
+<div><b>12<small> firms</small></b><p>Number of firms, out of 16 in the Japan Federation of Construction Contractors' advanced-ICT working group surveyed December 2025 to January 2026, that named searching internal documents with RAG as a use that is paying off. Two firms said so a year earlier.</p></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Organisation</th><th>Initiative</th><th>Knowledge used</th></tr></thead>
+<tbody>
+<tr><td><b>Takenaka</b></td><td>Developing a 'digital master builder' versed in internal information, technical standards and past projects (2023)</td><td>In-house</td></tr>
+<tr><td><b>Hazama Ando</b></td><td>Launched construction-specific generative AI trained on method statements and technical documents (January 2024)</td><td>In-house</td></tr>
+<tr><td><b>Dainichi Consultant</b></td><td>Pairs a knowledge-management system with the AI chat D-AI-Chat, feeding RAG with curated, structured knowledge. Over 3,500 articles; more than half of staff use it ten or more times a month (MLIT i-Construction Award 2025)</td><td>In-house</td></tr>
+<tr><td><b>Osaka Prefecture, Urban Development Dept.</b></td><td>Trialling 'Tosei Ai' on its standards, guidelines and manuals</td><td>In-house</td></tr>
+</tbody></table></div>
+<div class="body" style="margin-top:20px"><p>Shimizu's early failures came from reading drawings and photos and from interpreting values such as 'a range of 1/50 to 1/100'. Accuracy depends less on the model than on input that has been organised as knowledge worth sharing. A survey by the Japan Society of Civil Engineers lists differing formats between clients as an obstacle to better accuracy. As long as each firm keeps its own store of knowledge, the same defects recur at other firms, and what users learn never reaches the people who design and build.</p></div>
+</div></section>
+
+<section class="band" id="fl"><div class="wrap">
+<span class="no">3  Federated learning in other industries</span>
+<h2 class="h">The more confidential the industry, the more it learns with competitors by sharing models, not raw data</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Industry</th><th>Initiative</th><th>Scale and result (as counted by the source)</th><th>Shared</th><th>Protected</th></tr></thead>
+<tbody>
+<tr><td><b>Pharma</b></td><td>MELLODDY (EU IMI)</td><td>Trained on over 2.6 billion data points from ten drug makers, covering more than 21 million compounds and 40,000 assays; each firm's own model improved</td><td>Updates to the shared part of the model</td><td>Compound structures, assay values</td></tr>
+<tr><td><b>Banking</b></td><td>Swift and 13 international banks (Sept 2025)</td><td>On 10 million synthetic transactions, the joint model caught twice as much known fraud as a model trained on one bank's data. Real transactions come next</td><td>Fraud signals and model updates</td><td>Customer data</td></tr>
+<tr><td><b>Aviation</b></td><td>Engine-life prediction between airlines (TU Delft et al., 2026)</td><td>Airlines hesitate to share even anonymised data, so the authors propose a framework that predicts and validates without pooling it (research stage)</td><td>Model updates and distributed validation results</td><td>Flight and maintenance records</td></tr>
+<tr><td><b>Automotive</b></td><td>Catena-X (a data space, not federated learning)</td><td>Over 1,000 carmakers and suppliers exchange data. Since April 2025 BMW has made registration part of procurement</td><td>Data limited by purpose and period</td><td>Data sovereignty</td></tr>
+</tbody></table></div>
+<div class="body" style="margin-top:20px"><p>Four design features recur: a neutral operator (an EU public-private partnership, a bank-owned cooperative, an industry association), contracts limited to a stated purpose, a provenance record of how the model was trained, and an economic reason to take part. There is also one decisive difference. In these industries the data and the responsibility for decisions stay with the same firm. In construction the contractor relies on the architect's drawings and the operator relies on the contractor's records, so every act of reliance crosses a line of liability.</p></div>
+</div></section>
+
+<style>
+.layers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #fff;margin-top:22px}
+.layers div{padding:20px 22px 22px 0;border-bottom:1px solid var(--line)}
+.layers b{display:block;font-size:17px;margin-bottom:6px}
+.layers p{margin:0;font-size:14.5px;line-height:1.85;color:var(--sub)}
+.layers .tag{display:inline-block;margin-top:10px;font-size:12.5px;border:1px solid #555;border-radius:999px;padding:2px 10px;color:var(--mute)}
+.layers .tag.o{border-color:var(--or);color:var(--or)}
+@media (max-width:860px){.layers{grid-template-columns:1fr}}
+.tl{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid #fff}
+.tl li{display:grid;grid-template-columns:130px 150px minmax(0,1fr);gap:8px 20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.8;color:var(--sub)}
+.tl .y{font-family:Montserrat;font-weight:700;color:#fff}.tl li.k .y{color:var(--or)}
+.tl .r{color:var(--mute)}
+@media (max-width:700px){.tl li{grid-template-columns:96px minmax(0,1fr)}.tl .r{grid-column:2}}
+</style>
+<section class="band" id="resp"><div class="wrap">
+<span class="no">4  Liability for information</span>
+<h2 class="h">The wall construction has not crossed is liability for information it relies on</h2>
+<div class="body"><p>Across jurisdictions the view is the same: using AI does not change a professional's duty of care. A professional who uses AI output is treated as having approved it. How much checking is enough before relying on it is unresolved, and lawyers are calling for contracts to state how AI is used, how outputs are checked and who is liable for them.</p></div>
+<div class="layers">
+<div><b>Statutory liability</b><p>Duties set by law, such as an architect's design responsibility and the ten-year defect warranty on new homes under Japan's Housing Quality Assurance Act.</p><span class="tag">Cannot be contracted out</span></div>
+<div><b>Contractual liability</b><p>Who produces which information, what they warrant, and how far others may rely on it.</p><span class="tag o">Can be designed by contract</span></div>
+<div><b>Information status</b><p>Whether information is the authoritative version or for reference, and who verified it when.</p><span class="tag o">Can be newly defined</span></div>
+</div>
+<h3>Regulation is moving towards attaching responsibility to the information itself</h3>
+<ul class="tl">
+<li class="k"><span class="y">2026.04</span><span>Japan</span><span>BIM drawing review begins. The PDF is authoritative and the IFC is for reference; part of the consistency check can be skipped on the applicant's declaration.<span class="r"> A Japanese example of the producer taking on responsibility for verification, which reduces work for those who rely on it.</span></span></li>
+<li><span class="y">2026.01</span><span>EU</span><span>Main parts of the Construction Products Regulation (CPR 2024/3110) apply. It introduces a digital product passport that makes declarations of performance and conformity machine-readable (in operation once delegated acts and standards are in place).</span></li>
+<li><span class="y">In force</span><span>UK</span><span>The golden thread under the Building Safety Act 2022. Information on higher-risk buildings is held from before construction starts, and duty holders are responsible for keeping it up to date.</span></li>
+<li><span class="y">2028 target</span><span>EU</span><span>Draft standardisation request to harmonise digital building logbooks. The recast EPBD defines the logbook as a common repository for all relevant building data.</span></li>
+<li class="k"><span class="y">Spring 2029</span><span>Japan</span><span>BIM data review planned, with the IFC data itself under review.</span></li>
+</ul>
+<div class="body" style="margin-top:22px"><p>Vienna's mandatory electronic building register, an early logbook, raised data quality through phased obligations, expert verification and responsibility assigned over the building's life. In the UK, an association of logbook providers is standardising with government support. Liability on the side that relies on the data is still unresolved, and a legal study for the EPBD also lists data protection, liability and access as open issues. A logbook runs down the life of one building. This report proposes linking logbooks with learning that runs across many buildings and firms.</p></div>
+</div></section>
+
+<style>
+.stackfig{margin-top:24px;border-top:1px solid #fff}
+.row5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:18px 0}
+.row4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:18px 0}
+.row5 div,.row4 div{border:1px solid #555;padding:12px 14px;font-size:14px;line-height:1.6}
+.row5 div b,.row4 div b{display:block;font-size:15px}
+.row5 small,.row4 small{color:var(--mute);font-size:12.5px}
+.lab{font-size:12.5px;color:var(--mute);padding-top:14px}
+.fed{border:2px solid var(--or);padding:18px;margin:4px 0}
+.fed>b{display:block;margin-bottom:12px;font-size:16px}
+.fed .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fed .in div{background:#111;padding:14px 16px;font-size:14px;line-height:1.75;color:var(--sub)}
+.fed .in b{display:block;color:#fff;font-size:15.5px;margin-bottom:4px}
+.arr{text-align:center;color:var(--or);font-family:Montserrat;font-size:13px;padding:6px 0}
+@media (max-width:860px){.row5,.row4,.fed .in{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.row5,.row4,.fed .in{grid-template-columns:1fr}}
+.mk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid #fff;margin-top:26px}
+.mk div{padding:18px 16px 20px 0;border-bottom:1px solid var(--line)}
+.mk span{font-family:Montserrat;color:var(--or);font-weight:700;font-size:13px}
+.mk b{display:block;font-size:16.5px;margin:4px 0 8px;line-height:1.5}
+.mk p{margin:0 0 8px;font-size:13.5px;line-height:1.8;color:var(--sub)}
+.mk p.x{color:var(--mute);font-size:12.5px}
+@media (max-width:1000px){.mk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.mk{grid-template-columns:1fr}}
+.hyp{list-style:none;padding:0;margin:20px 0 0;max-width:940px}
+.hyp li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--sub)}
+.hyp b{color:#fff;font-family:Montserrat;margin-right:10px}
+</style>
+<section class="band" id="vision"><div class="wrap">
+<span class="no">5  Market hypotheses</span>
+<h2 class="h">Building knowledge becomes a tradeable asset once a contract sets how far others may rely on it and where liability stops</h2>
+<div class="body"><p>Federated learning lets firms learn while keeping data confidential; contracts on liability for information let others rely on it with confidence. Together they create markets that go beyond efficiency. Everything below is a hypothesis and has not been tested.</p></div>
+<div class="stackfig" role="img" aria-label="Markets M1 to M5; beneath them three preconditions (federated learning / RAG, information status, liability contract); beneath those, data held by architects, main contractors, subcontractors and makers, and clients and operators">
+<div class="lab">Markets that could emerge (hypotheses)</div>
+<div class="row5"><div><b>M1</b>Trade in verified knowledge</div><div><b>M2</b>Pricing defect risk</div><div><b>M3</b>Feedback from users to makers</div><div><b>M4</b>Pre-checks for approvals and certification</div><div><b>M5</b>Markets for reused materials</div></div>
+<div class="arr">↑ Reliance and trade</div>
+<div class="fed"><b>Three preconditions for these markets</b><div class="in">
+<div><b>Federated learning / RAG</b>Data stays with each firm; only model updates and evidence are pooled</div>
+<div><b>Information status</b>Authoritative, verified or reference, recorded with who verified it and when</div>
+<div><b>Liability contract</b>How far others may rely and where liability stops, agreed before use</div>
+</div></div>
+<div class="arr">↑ Model updates   ↓ Predictions and evidence</div>
+<div class="row4"><div><b>Architects</b><small>In-house RAG</small></div><div><b>Main contractors</b><small>In-house RAG</small></div><div><b>Subcontractors & makers</b><small>Construction and product records</small></div><div><b>Clients & operators</b><small>Operation and FM records</small></div></div>
+<p class="note">Drawings, site records and operating records never leave the firm. Of the three, only the left one is a technical problem; the middle and right are matters of contract and governance.</p>
+</div>
+<div class="mk">
+<div><span>M1</span><b>Trade in verified knowledge</b><p>Subcontractors and manufacturers supply details, construction defects and performance records with a stated scope of verification and are paid each time they are used. Architects and main contractors pay.</p><p class="x">Precedent: Catena-X · Rejected if: suppliers do not join even when paid</p></div>
+<div><span>M2</span><b>Pricing defect risk</b><p>A federated model learns from defects across firms, assesses risk at design stage and sets insurance and warranty premiums accordingly. Insurers and clients pay.</p><p class="x">Precedent: Swift fraud detection · Rejected if: it does not beat a single-firm model by a meaningful margin</p></div>
+<div><span>M3</span><b>Feedback from users to makers</b><p>Faults and energy performance in operation feed back to design and construction, making outcome-based contracts possible. Building owners pay.</p><p class="x">Precedent: airline engine-life prediction · Rejected if: owners refuse outside use of operating data</p></div>
+<div><span>M4</span><b>Pre-checks for approvals and certification</b><p>A model learns from each firm's history of review comments without sharing them and pre-checks compliance ahead of BIM data review. Designers and approval bodies pay.</p><p class="x">Precedent: MELLODDY · Rejected if: approval bodies do not apply consistent criteria</p></div>
+<div><span>M5</span><b>Markets for reused materials</b><p>Combined with product passports, someone answers for the history of reused materials, making them tradeable. Designers and demolition firms pay.</p><p class="x">Precedent: EU product passport · Rejected if: nobody will warrant the performance of reused materials</p></div>
+</div>
+<ul class="hyp">
+<li><b>H1</b>The main barrier to collaboration between firms is not technology but undefined liability for relying on others' information. Rejected if: willingness to join does not change when firms are shown a contract that defines liability.</li>
+<li><b>H2</b>A federated construction model beats a single-firm model at predicting defects and checking compliance. Rejected if: the difference is within the margin of error.</li>
+<li><b>H3</b>Users will pay for knowledge that comes with a stated scope of verification. Rejected if: most respondents say free in-house RAG is enough.</li>
+</ul>
+</div></section>
+
+
+<style>
+.fine{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);padding-top:18px;font-size:13px;line-height:1.85;color:var(--mute);max-width:940px}
+.fine p{margin:0 0 10px}.fine b{color:var(--sub);font-weight:700;margin-right:6px}
+</style>
+<div class="wrap"><div class="fine" id="limits">
+<p><b>Notes</b>The hypotheses in this report are untested. H1 (the barrier is liability for reliance) and H2 (a federated model beats a single firm) are only suggested by precedents in other industries and the direction of regulation; H3 (verified knowledge commands a price) cannot yet be judged. Cases are limited to published material, which tends to favour successes. Figures from other industries come from synthetic data or specific tasks and do not transfer directly to construction. The discussion of contracts and liability summarises public sources and is not legal advice.</p>
+<p><b>Not verified</b>The original long-context paper; RAG cases at Japanese architecture practices; whether Japanese standard forms of contract contain clauses on reliance on BIM or AI; the content of the UK logbook providers' standard.</p>
+<p><b>Use of AI</b>Generative AI was used in researching and writing this report. Statements were checked against sources, but AI can still produce wrong summaries or mixed-up figures. Please check each source directly before relying on it.</p>
+</div></div>
+
+<style>
+.src{columns:2 380px;column-gap:48px;margin-top:20px;font-size:13.5px;line-height:1.8}
+.src h4{font-size:13px;color:var(--or);margin:0 0 6px;break-after:avoid}
+.src ul{list-style:none;margin:0 0 20px;padding:0;break-inside:avoid}
+.src li{padding:3px 0;color:var(--sub)}
+.src a{color:var(--sub);text-decoration:none;border-bottom:1px solid #444}.src a:hover{color:#fff;border-color:#fff}
+.colo{border-top:2px solid var(--or);margin-top:64px;padding:28px 0 56px}
+.colo .wrap{font-size:12.5px;line-height:1.9;color:var(--sub)}
+.colo svg{height:18px;width:auto;display:block;margin-bottom:16px}
+.colo dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 20px;margin:14px 0;max-width:900px}
+.colo dt{color:#fff}.colo dd{margin:0}
+@media(max-width:600px){.colo dl{grid-template-columns:1fr;gap:2px}.colo dd{margin-bottom:8px}}
+</style>
+<section class="band" id="src"><div class="wrap">
+<span class="no">Sources</span>
+<h2 class="h">Sources (checked 13 December 2026)</h2>
+<div class="src" id="srclist"></div>
+</div></section>
+
+<footer class="colo"><div class="wrap">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 974 170"><title>XENCE</title><path fill="#fff" fill-rule="evenodd" d="M1.24 168.72C1.24 168.53 1.23 163.48 1.23 157.5L1.24 146.62L2.07 145.85C2.71 145.26 3.23 145.04 4.27 144.91C18.43 143.18 30.71 137.3 40.39 127.64C47.38 120.66 52.56 112.19 55.44 103C57.56 96.22 58.35 89.52 57.97 81.38C57.64 74.21 56.2 68.35 52.87 60.66C48.59 50.76 40.3 40.98 31.25 35.14C30.22 34.47 29.07 33.72 28.7 33.46C28.33 33.21 27.97 33 27.910 33C27.85 33 27.1 32.6 26.24 32.12C21.22 29.28 13.65 26.74 7.62 25.88C3.57 25.3 2.63 25.04 1.9 24.28L1.23 23.58L1.23 12.53C1.23 6.46 1.29 1.38 1.38 1.24C1.53 1 2.68 1.06 6.12 1.51C7.09 1.64 9.51 1.86 11.5 2.01C13.49 2.15 15.8 2.37 16.62 2.5C17.45 2.62 20.09 2.85 22.5 2.99C24.91 3.14 27.77 3.37 28.88 3.5C29.98 3.63 33.29 3.85 36.25 4C39.21 4.14 42.86 4.37 44.38 4.5C49.85 4.98 72.17 5.57 85.12 5.57C98.05 5.58 120.71 4.98 126 4.5C127.44 4.37 131.1 4.14 134.12 4C137.15 3.85 140.53 3.63 141.62 3.5C142.72 3.38 145.59 3.15 148 3C150.41 2.85 153.05 2.62 153.88 2.5C154.7 2.37 157.06 2.15 159.12 2.01C161.19 1.86 163.16 1.69 163.5 1.62C165.01 1.34 168.55 1.03 168.88 1.16C169.2 1.28 169.25 2.86 169.25 12.4L169.25 23.49L168.56 24.26C167.93 24.97 167.63 25.07 164.75 25.53C157.85 26.64 153.97 27.74 148.37 30.15C136.66 35.2 126.44 44.35 120.23 55.38C118.57 58.31 116 63.77 116 64.34C116 64.49 115.79 65.18 115.52 65.87C113.67 70.77 112.26 79.07 112.26 85.12C112.25 90.04 113.15 96.37 114.56 101.38C116.16 107.07 119.26 113.87 122.22 118.12C122.69 118.81 123.32 119.71 123.6 120.12C125.55 122.92 130.66 128.48 133.5 130.88C136.41 133.34 140.21 135.96 143.38 137.68C147.01 139.66 151.02 141.38 154.5 142.45C157.8 143.46 162.58 144.46 166.23 144.91C167.19 145.03 167.79 145.27 168.35 145.77L169.12 146.46L169.25 157.29C169.32 163.25 169.28 168.34 169.16 168.6C168.96 169.03 168.74 169.06 166.16 168.9C164.63 168.8 162.7 168.63 161.88 168.5C161.05 168.38 158.57 168.15 156.38 168C154.18 167.85 151.7 167.62 150.88 167.5C150.05 167.37 147.29 167.15 144.75 167C142.21 166.85 139.22 166.63 138.12 166.5C137.03 166.37 133.48 166.15 130.25 166.01C127.02 165.86 122.86 165.63 121 165.5C107.89 164.53 61.95 164.53 49.38 165.49C47.59 165.63 43.48 165.86 40.25 166C37.02 166.15 33.42 166.37 32.25 166.5C31.08 166.63 28.1 166.86 25.62 167.01C23.15 167.16 20.45 167.38 19.62 167.5C18.8 167.62 16.32 167.85 14.12 168C11.93 168.15 9.45 168.38 8.62 168.5C7.8 168.63 5.8 168.81 4.19 168.9C1.76 169.04 1.25 169.01 1.24 168.72ZM757.25 168.76C754.32 168.41 750.19 167.74 748.64 167.35C741.87 165.66 740.07 165.11 735.88 163.44C733.96 162.69 728.24 159.99 727 159.26C719.03 154.57 714.9 151.43 709.1 145.63C705.15 141.67 700.18 135.39 697.88 131.45C696.13 128.47 694.9 126.19 693.9 124.12C693.24 122.75 692.6 121.43 692.48 121.19C692.35 120.95 692.09 120.33 691.9 119.82C691.71 119.3 691.31 118.26 691.01 117.5C690.35 115.83 689.33 112.82 688.84 111.12C687.98 108.11 687.05 104.28 686.89 103.12C686.8 102.44 686.62 101.54 686.5 101.12C685.45 97.68 684.93 83.26 685.62 76.5C686.32 69.52 687.89 61.93 689.52 57.62C689.79 56.93 690 56.26 690 56.12C690 55.87 690.82 53.66 691.38 52.38C691.57 51.96 692.3 50.29 693.01 48.65C693.72 47.02 694.64 45.11 695.06 44.41C695.47 43.7 695.91 42.9 696.02 42.63C696.14 42.35 696.52 41.67 696.86 41.12C697.21 40.58 697.72 39.73 698 39.25C698.99 37.56 699.91 36.22 702.4 32.88C704.99 29.38 706.58 27.58 710.21 24C712.98 21.27 716.84 17.98 719.26 16.28C721.78 14.51 724.05 13 724.19 13C724.27 13 724.51 12.84 724.73 12.66C725.08 12.35 725.77 11.96 729.75 9.83C730.75 9.29 734.12 7.79 737.25 6.48C740.21 5.25 746.63 3.42 751.12 2.53C756.99 1.37 760 1.12 768.12 1.14C774.53 1.16 776.66 1.25 780.38 1.71C782.85 2.02 785.1 2.34 785.38 2.42C785.65 2.51 786.89 2.78 788.12 3.02C790.22 3.43 792.24 3.93 795.41 4.84C797.6 5.47 801.67 7.01 804.62 8.33C806.99 9.38 812.21 12.15 812.77 12.65C812.99 12.84 813.23 13 813.31 13C813.58 13 818.11 16.12 821 18.29C824.21 20.7 830.75 26.4 830.75 26.78C830.75 26.92 830.21 27.61 829.55 28.33C828.4 29.56 824.47 33.78 817.52 41.25C815.79 43.1 813.8 45.24 813.09 46C812.38 46.75 811.49 47.74 811.1 48.19C810.21 49.21 809.76 49.21 808.7 48.19C806 45.59 800.91 41.52 798.12 39.72C795.09 37.77 793.93 37.09 791.81 36.03C785.87 33.05 780.79 31.53 774.13 30.74C769.06 30.13 765.61 30.13 760.86 30.74C753.59 31.67 748.1 33.46 741.5 37.05C734.57 40.83 727.57 47.38 723.14 54.25C722.47 55.28 721.74 56.41 721.52 56.75C721.29 57.09 720.57 58.5 719.91 59.88C719.24 61.25 718.54 62.67 718.35 63.04C718.16 63.4 718 63.85 717.99 64.04C717.99 64.22 717.77 64.83 717.5 65.38C717.23 65.92 717.01 66.49 717.01 66.62C717.01 66.76 716.79 67.61 716.52 68.5C715.47 72.06 715.25 73.01 714.73 76.5C713.22 86.58 714.76 98.77 718.62 107.38C720.91 112.49 722.92 115.86 725.97 119.75C732.57 128.14 741.5 134.34 751.5 137.48C757.52 139.37 760.81 139.86 767.5 139.86C773.14 139.87 776.28 139.54 780.75 138.45C782.86 137.94 786.17 136.93 787.12 136.5C787.4 136.38 788.41 135.94 789.38 135.53C791.64 134.56 794.1 133.24 796.3 131.83C796.89 131.45 797.56 131.02 797.78 130.88C798.95 130.14 803.36 126.9 803.75 126.49C803.82 126.42 804.55 125.81 805.38 125.13C806.2 124.45 807.68 123.13 808.66 122.2C809.64 121.26 810.65 120.5 810.9 120.5C811.15 120.5 813.25 122.36 815.62 124.69C832.12 140.91 831.76 140.53 831.43 141C830.96 141.68 825.9 146.46 823.38 148.63C819.76 151.72 811.04 158 810.34 158C810.25 158 809.99 158.16 809.77 158.35C809.36 158.72 803.27 161.83 801.6 162.53C798.25 163.93 795.94 164.78 793.62 165.46C792.66 165.75 791.1 166.21 790.15 166.49C789.19 166.77 788.23 167 788.01 167C787.79 167 786.97 167.16 786.2 167.37C785.43 167.57 783.24 167.98 781.34 168.27C778.31 168.75 776.68 168.83 768.38 168.89C763.15 168.92 758.14 168.87 757.25 168.76ZM196.17 166.33C195.82 165.99 196.03 165.45 196.94 164.27C197.45 163.6 198.38 162.3 199 161.39C199.62 160.47 200.52 159.18 201 158.5C201.48 157.83 202.72 156.07 203.75 154.59C204.78 153.12 206.22 151.06 206.95 150.02C207.68 148.98 208.78 147.39 209.38 146.5C209.99 145.61 210.89 144.31 211.38 143.62C211.87 142.94 212.77 141.64 213.4 140.75C214.02 139.86 215.19 138.17 216.01 137C216.83 135.83 218.05 134.09 218.71 133.12C219.38 132.16 220.28 130.87 220.72 130.25C221.15 129.63 222.13 128.22 222.88 127.12C223.64 126.03 224.94 124.17 225.77 123C227.12 121.08 227.87 120 230.04 116.88C230.42 116.33 231.4 114.92 232.23 113.75C233.05 112.58 234.35 110.72 235.11 109.62C235.87 108.53 236.9 107.06 237.38 106.38C237.87 105.69 238.77 104.39 239.38 103.5C239.99 102.61 240.89 101.31 241.38 100.62C241.87 99.94 242.77 98.64 243.4 97.75C244.02 96.86 245.2 95.17 246.02 94C246.84 92.83 248.01 91.14 248.62 90.25C249.23 89.36 250.13 88.06 250.61 87.38C252.69 84.45 253 83.95 253 83.5C253 83.05 252.72 82.6 250.62 79.62C250.13 78.94 249.23 77.64 248.6 76.75C247.98 75.86 246.81 74.17 245.99 73C245.17 71.83 243.91 70.03 243.2 69C241.37 66.36 240.71 65.42 239.01 63C238.18 61.83 236.96 60.09 236.3 59.12C235.63 58.16 234.73 56.87 234.3 56.25C232.36 53.49 230.44 50.75 229.4 49.25C228.77 48.36 227.87 47.06 227.38 46.38C226.89 45.69 225.88 44.23 225.12 43.12C224.36 42.02 223.06 40.17 222.23 39C221.39 37.83 220.44 36.48 220.12 36C219.79 35.52 218.89 34.23 218.12 33.12C217.35 32.02 216.45 30.73 216.12 30.25C215.79 29.77 214.85 28.42 214.02 27.25C213.2 26.08 212.02 24.39 211.4 23.5C210.78 22.61 209.68 21.02 208.95 19.98C208.22 18.94 206.78 16.88 205.75 15.41C204.72 13.93 203.48 12.17 203 11.5C202.52 10.82 201.62 9.53 201 8.61C200.38 7.7 199.44 6.39 198.92 5.71C198.39 5.02 198.02 4.3 198.1 4.11C198.21 3.8 200.75 3.75 215.35 3.75L232.46 3.75L233.19 4.69C233.6 5.2 234.47 6.41 235.14 7.38C235.8 8.34 236.74 9.69 237.22 10.38C237.7 11.06 238.71 12.53 239.46 13.62C240.21 14.72 241.42 16.5 242.16 17.56C242.9 18.63 244.1 20.37 244.84 21.44C245.58 22.5 246.79 24.27 247.54 25.38C248.85 27.3 250.36 29.47 252.22 32.12C253.22 33.54 254.99 36.11 256.62 38.5C257.23 39.39 258.35 41.02 259.12 42.12C259.88 43.23 261.04 44.91 261.7 45.88C262.36 46.84 263.29 48.19 263.78 48.88C264.8 50.33 266.91 53.38 268.91 56.31C270.39 58.48 271.22 59.5 271.51 59.5C271.6 59.5 272.34 58.53 273.15 57.34C273.96 56.15 275.22 54.33 275.95 53.28C276.67 52.23 277.77 50.64 278.38 49.75C278.99 48.86 280.11 47.23 280.88 46.12C281.64 45.02 282.77 43.39 283.38 42.5C283.99 41.61 284.89 40.31 285.38 39.62C285.87 38.94 286.77 37.64 287.38 36.75C287.99 35.86 289.11 34.23 289.88 33.12C290.64 32.02 291.77 30.39 292.38 29.5C292.99 28.61 294.11 26.98 294.88 25.88C295.64 24.77 296.77 23.14 297.38 22.25C297.99 21.36 298.8 20.18 299.19 19.62C299.58 19.07 300.74 17.4 301.76 15.91C303.7 13.07 305.13 11 307.26 7.94C307.95 6.94 308.79 5.71 309.13 5.2C309.47 4.69 309.96 4.15 310.23 4.01C310.55 3.84 316.33 3.75 327.49 3.75C342.23 3.75 344.28 3.8 344.41 4.13C344.5 4.35 344.14 5.05 343.56 5.82C343.01 6.54 342.07 7.84 341.47 8.72C340.87 9.59 340.05 10.77 339.65 11.34C339.25 11.91 338.38 13.16 337.71 14.12C337.05 15.09 335.83 16.83 335 18C334.18 19.17 333 20.86 332.39 21.75C331.77 22.64 330.87 23.94 330.38 24.62C329.9 25.31 328.88 26.77 328.12 27.88C326.89 29.66 325.33 31.88 323.2 34.88C322.81 35.42 321.99 36.61 321.38 37.5C320.77 38.39 319.87 39.69 319.39 40.38C318.03 42.29 316.72 44.16 311.87 51.12C311.2 52.09 309.78 54.11 308.72 55.62C307.65 57.14 306.43 58.88 306 59.5C305.57 60.12 304.35 61.86 303.28 63.38C301.42 66.02 300.35 67.56 297.83 71.19C297.18 72.12 296.26 73.44 295.78 74.12C295.3 74.81 294.59 75.83 294.2 76.38C293.82 76.92 293.19 77.83 292.8 78.38C292.41 78.92 291.44 80.3 290.66 81.44L289.22 83.5L290.66 85.56C292.15 87.7 292.5 88.2 294.98 91.75C295.81 92.92 296.98 94.61 297.6 95.5C298.22 96.39 299.36 98.03 300.13 99.12C300.91 100.22 301.8 101.52 302.13 102C302.45 102.48 303.39 103.83 304.23 105C305.06 106.17 306.36 108.03 307.12 109.12C307.88 110.22 308.9 111.69 309.38 112.38C309.87 113.06 310.77 114.36 311.38 115.25C311.99 116.14 313.16 117.83 313.98 119C314.8 120.17 315.98 121.86 316.6 122.75C317.23 123.64 318.13 124.94 318.62 125.62C319.1 126.31 320.04 127.66 320.7 128.62C321.91 130.39 322.45 131.17 325.5 135.5C327.14 137.83 327.78 138.75 330.04 142C330.67 142.89 331.65 144.3 332.23 145.12C332.8 145.95 333.78 147.36 334.4 148.25C335.02 149.14 336.19 150.83 337.01 152C337.83 153.17 339.05 154.91 339.71 155.88C340.38 156.84 341.28 158.13 341.71 158.75C342.15 159.37 343.08 160.72 343.79 161.75C344.5 162.78 345.4 164.02 345.79 164.49C346.18 164.97 346.5 165.62 346.5 165.93L346.5 166.5L329.39 166.5L312.28 166.5L311.67 165.94C311.33 165.63 310.31 164.27 309.39 162.93C305.69 157.49 305.06 156.57 304.22 155.38C303.73 154.69 302.61 153.06 301.71 151.75C300.21 149.55 299.01 147.81 296.78 144.62C296.3 143.94 295.18 142.31 294.28 141C292.77 138.79 291.82 137.4 288.71 132.88C288.04 131.91 286.88 130.22 286.12 129.12C285.35 128.03 284.23 126.39 283.62 125.5C283.01 124.61 281.89 122.97 281.12 121.88C280.36 120.78 279.23 119.14 278.62 118.25C278.01 117.36 277.2 116.17 276.81 115.62C275.34 113.56 272.36 109.17 271.98 108.54C271.76 108.16 271.33 107.85 270.98 107.81C270.47 107.76 270.15 108.1 268.94 109.94C267.48 112.17 266.28 113.93 263.36 118.15C262.46 119.45 261.09 121.44 260.32 122.57C257.45 126.75 256.49 128.15 255.72 129.25C255.29 129.87 254.2 131.44 253.3 132.75C252.39 134.06 251.26 135.69 250.78 136.38C250.3 137.06 249.29 138.53 248.54 139.62C247.79 140.72 246.59 142.47 245.88 143.5C245.16 144.53 243.85 146.43 242.97 147.72C242.09 149 240.78 150.92 240.05 151.97C239.33 153.02 238.23 154.61 237.62 155.5C237.01 156.39 235.89 158.03 235.12 159.12C233.46 161.51 231.53 164.32 230.97 165.16C230.05 166.55 230.96 166.48 212.98 166.49C203.82 166.5 196.26 166.43 196.17 166.33ZM370.17 166.33C370.07 166.24 370 129.69 370 85.11C370 11.43 370.04 4.04 370.4 3.9C371.01 3.67 486.83 3.73 487.2 3.96C487.46 4.13 487.53 6.93 487.52 18.27C487.51 31.26 487.47 32.4 487.08 32.69C486.74 32.93 477.7 33 443.84 33C417.2 33 400.97 33.09 400.88 33.24C400.59 33.71 400.74 69.31 401.03 69.67C401.26 69.94 407.86 70 439.13 70C474.94 70 476.95 70.02 477.03 70.44C477.08 70.68 477.07 77.17 477 84.88L476.88 98.88L438.88 99L400.88 99.12L400.75 117.7C400.68 127.920 400.71 136.5 400.8 136.77C400.98 137.24 401.67 137.25 444.38 137.25C473.82 137.25 487.94 137.33 488.27 137.51C488.74 137.76 488.75 138.18 488.75 151.83C488.75 162.44 488.68 165.97 488.45 166.2C488.22 166.43 474.73 166.5 429.24 166.5C396.84 166.5 370.26 166.43 370.17 166.33ZM521.55 166.2C521.32 165.97 521.25 147.58 521.25 84.98C521.25 11.42 521.29 4.04 521.65 3.9C521.86 3.82 526.45 3.75 531.83 3.75C539.14 3.76 541.76 3.84 542.17 4.07C542.47 4.24 543.54 5.39 544.54 6.62C545.54 7.86 546.42 8.93 546.51 9C546.59 9.07 548.62 11.53 551.02 14.46C553.41 17.4 556.56 21.24 558 22.99C559.44 24.75 562.37 28.31 564.49 30.91C566.62 33.5 569.21 36.64 570.24 37.89C571.28 39.13 574.09 42.56 576.5 45.5C578.91 48.44 581.72 51.87 582.76 53.11C585.89 56.88 592.82 65.33 601.98 76.54C604.38 79.47 606.41 81.93 606.5 82C606.59 82.07 608.62 84.53 611.02 87.46C613.41 90.4 616.56 94.24 618 95.99C619.44 97.75 622.07 100.97 623.85 103.15C627.34 107.46 628.16 108.33 628.52 108.11C628.66 108.02 628.75 87.94 628.75 56.2C628.75 18.03 628.82 4.34 629.03 4.09C629.42 3.62 658.23 3.58 658.7 4.05C659.1 4.45 659.14 165.27 658.74 166.02C658.49 166.48 658.13 166.5 649.63 166.5C640.8 166.5 640.78 166.5 640.14 165.94C639.8 165.63 638.13 163.67 636.44 161.6C634.76 159.52 631.41 155.43 629 152.51C626.59 149.59 623.44 145.76 622 144C617.14 138.06 611.65 131.39 609.76 129.11C608.72 127.87 605.91 124.44 603.5 121.5C601.09 118.56 598.28 115.13 597.24 113.89C595.31 111.56 589.65 104.68 585 99C580.35 93.32 574.69 86.44 572.76 84.11C571.72 82.87 568.91 79.44 566.5 76.5C564.09 73.56 560.77 69.52 559.11 67.52C557.46 65.51 555.34 62.92 554.4 61.75C552.55 59.44 552.04 58.95 551.71 59.15C551.6 59.22 551.5 83.27 551.5 112.59C551.5 153.72 551.43 165.97 551.2 166.2C550.77 166.63 521.98 166.63 521.55 166.2ZM855.89 166.11C855.54 165.75 855.5 158.05 855.5 85.12C855.5 12.2 855.54 4.5 855.89 4.14C856.25 3.79 861.89 3.75 914.25 3.75C946.13 3.75 972.39 3.82 972.6 3.9C972.96 4.04 973 5.53 973 18.25C973 29.85 972.94 32.49 972.66 32.72C972.42 32.92 960.61 33.02 929.35 33.06L886.38 33.12L886.31 51.24C886.27 63.7 886.33 69.43 886.51 69.61C886.69 69.79 898.55 69.91 924.7 70L962.62 70.12L962.69 84.28C962.74 95.95 962.69 98.48 962.41 98.72C962.17 98.92 951.83 99.02 924.23 99.06L886.38 99.12L886.38 118.12L886.38 137.12L929.35 137.19C960.61 137.23 972.42 137.33 972.66 137.53C972.94 137.76 973 140.36 973 151.76C973 159.43 972.93 165.89 972.85 166.1C972.71 166.46 967.34 166.5 914.49 166.5C861.91 166.5 856.25 166.46 855.89 166.11Z"/></svg>
+<dl>
+<dt>Report</dt><dd>RAG and Federated Learning in Construction: the market created by redrawing liability for information (XENCE Research Report No.02, preliminary edition)</dd>
+<dt>Publisher</dt><dd>XENCE Inc. (a Nagoya University spin-off)</dd>
+<dt>Published</dt><dd>18 December 2026</dd>
+<dt>Method</dt><dd>Desk research on public sources. Figures are given as each source counts them</dd>
+<dt>Conflict of interest</dt><dd>The author is a director of XENCE, and the report's conclusions bear on XENCE's business decisions</dd>
+<dt>Figures</dt><dd>All figures were drawn by XENCE from the sources cited</dd>
+</dl>
+<p>© 2026 XENCE Inc.</p>
+</div></footer>
+
+<script>
+{
+const S=[
+['RAG and federated RAG',[
+['A Systematic Review of Key RAG Systems (arXiv 2507.18910)','https://arxiv.org/pdf/2507.18910'],
+['Graph Retrieval-Augmented Generation: A Survey (Peng et al.)','https://arxiv.org/pdf/2408.08921'],
+['Agentic Retrieval-Augmented Generation: A Survey (Singh et al.)','https://arxiv.org/html/2501.09136v4'],
+['Stronger Baselines for RAG with Long-Context LMs (Laitenberger, Manning, Liu)','https://arxiv.org/abs/2506.03989v2'],
+['Long Context Beats RAG on Accuracy (HackerNoon, secondary source)','https://hackernoon.com/long-context-beats-rag-on-accuracyso-why-keep-retrieval'],
+['EnterpriseRAG-Bench (arXiv 2605.05253)','https://arxiv.org/pdf/2605.05253'],
+['SoK: Privacy Risks and Mitigations in RAG Systems (Bodea et al.)','https://arxiv.org/html/2601.03979v1'],
+['Federated RAG: A Systematic Mapping Study (Chakraborty et al.)','https://arxiv.org/html/2505.18906v2']]],
+['RAG in construction',[
+['Japan Federation of Construction Contractors: building ICT seminar, FY2025 (Japanese)','https://www.nikkenren.com/kenchiku/ict/seminar/pdf/2025/R07_02.pdf'],
+['Business+IT: Shimizu\'s generative AI development (Japanese)','https://www.sbbit.jp/article/sp/175922'],
+['EnterpriseZine: Shimizu\'s second attempt at RAG (Japanese)','https://enterprisezine.jp/article/detail/22430'],
+['Obayashi: streamlining regulatory research in early design (August 2026, Japanese)','https://www.obayashi.co.jp/news/detail/news20260819_1.html'],
+['MONOist: Takenaka\'s digital master builder (Japanese)','https://monoist.itmedia.co.jp/mn/articles/2310/10/news050_2.html'],
+['IT Leaders: Hazama Ando\'s construction-specific generative AI (Japanese)','https://it.impress.co.jp/articles/-/25816'],
+['MLIT i-Construction Award 2025: Dainichi Consultant (Japanese)','https://www.mlit.go.jp/tec/i-construction/pdf/2025award/28_dainichi.pdf'],
+['Kinki Regional Development Bureau: Osaka Prefecture\'s Tosei Ai (Japanese)','https://www.kkr.mlit.go.jp/plan/happyou/thesises/rjb68j0000023mo7-att/a1786339850628.pdf'],
+['Japan Society of Civil Engineers: generative AI survey (Japanese)','https://committees.jsce.or.jp/sekou12/system/files/3.%E7%94%9F%E6%88%90AI.pdf']]],
+['Federated learning and data spaces in other industries',[
+['MELLODDY (ChemRxiv)','https://chemrxiv.org/engage/chemrxiv/article-details/6345c0f91f323d61d7567624'],
+['MELLODDY (CORDIS)','https://cordis.europa.eu/project/id/831472/reporting'],
+['Swift: collaborative fraud defence using AI (September 2025)','https://www.swift.com/news-events/news/swift-led-experiments-reveal-blueprint-collaborative-fraud-defence-using-ai'],
+['Federated learning for collaborative RUL prognostics (Landau et al.)','https://arxiv.org/abs/2506.00499'],
+['Automotive Logistics: over 1,000 firms on Catena-X','https://www.automotivelogistics.media/supply-chain/more-thannbsp1000-oems-and-suppliers-now-exchanging-data-through-catena-x-network/2746686'],
+['BMW Group: Catena-X connects digital supply chains','https://www.bmwgroup.com/en/news/general/2025/catena-x-connects-digital-supply-chains.html']]],
+['Federated learning research in construction',[
+['PolyU: hierarchical federated learning for robotic quality inspection','https://research.polyu.edu.hk/en/publications/a-hierarchical-federated-learning-framework-for-collaborative-qua/'],
+['RISE: object detection for autonomous site machinery','https://www.es.mdu.se/pdf_publications/7054.pdf'],
+['Aston/HKU: worker fatigue monitoring','https://publications.aston.ac.uk/id/eprint/48053']]],
+['Liability and regulation',[
+['CMS: AI in Construction Projects','https://cms.law/en/media/international/files/events/webinars/ai-in-construction-projects-executive-summary'],
+['Pinsent Masons: How construction contracts can help capture AI benefits','https://www.pinsentmasons.com/out-law/analysis/how-construction-contracts-can-help-capture-ai-benefits'],
+['MLIT: Building BIM Promotion Council progress (March 2026, Japanese)','https://www.mlit.go.jp/tec/content/001987372.pdf'],
+['MLIT: basic plan for BIM data review (September 2026, Japanese)','https://www.mlit.go.jp/report/press/content/002023660.pdf'],
+['Build UK: Golden Thread','https://builduk.org/GoldenThread'],
+['European Commission: CPR 2024 revision','https://single-market-economy.ec.europa.eu/sectors/construction/construction-products-regulation-cpr/cpr-2024-revision_en'],
+['eceee 2026: A framework for digital building logbooks','https://reference-global.com/article/10.66506/essp.7-116-26?tab=article'],
+['BUILD UP: Vienna\'s electronic building register and EU logbooks','https://build-up.ec.europa.eu/de/node/69373'],
+['BUILD UP: legal study for the EPBD','https://build-up.ec.europa.eu/it/node/68732'],
+['Designing Buildings: Property Logbooks','https://www.designingbuildings.co.uk/wiki/Building_passport']]]
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('srclist').innerHTML=S.map(([h,l])=>'<h4>'+esc(h)+'</h4><ul>'+l.map(([t,u])=>'<li><a href="'+esc(u)+'">'+esc(t)+'</a></li>').join('')+'</ul>').join('');
+const pat=['VVVRV','VRVVR','VVRVV','RVVRV','V-V-R'],xs=[220,340,460,580,700],ys=[140,210,280,350,420],ns=['Bldg A','Bldg B','Bldg C','Bldg D','Bldg E'];
+let g='';
+xs.forEach((x,i)=>{g+='<line x1="'+x+'" x2="'+x+'" y1="118" y2="440" stroke="#333"/><text x="'+x+'" y="96" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">'+ns[i]+'</text><line x1="'+x+'" x2="'+x+'" y1="444" y2="478" stroke="#FF5528" stroke-width="3"/>'});
+pat.forEach((r,j)=>r.split('').forEach((c,i)=>{if(c==='V')g+='<circle cx="'+xs[i]+'" cy="'+ys[j]+'" r="12" fill="#fff"/>';else if(c==='R')g+='<circle cx="'+xs[i]+'" cy="'+ys[j]+'" r="11" fill="#000" stroke="#A9A69F" stroke-width="2"/>'}));
+document.getElementById('cols').innerHTML=g;
+}
+</script>
+<script>{for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}</script>
+<script type="module">import { SCENES } from '/lib/heatfield.js';(SCENES['fed'] || SCENES.heat)(document.getElementById('rfield'), { lang: 'en' });</script>
+</body>
+</html>
