@@ -17,6 +17,7 @@ Who XENCE works with: owners who want to build greenhouses, stays, houses or fix
 
 ## Research reports
 - [XENCE Research Report No.01: The Potential of Data Centre Waste Heat: Creating Local Value through Low-Temperature Reuse / データセンター排熱の利用可能性と、低温域の再利用による地域価値の創出](https://xencegroup.com/research/data-centre-waste-heat/) (2026-11-30): From heat that is thrown away to heat that is shared. Greenhouses and fish farms can turn a computing facility into a community asset.
+- [XENCE Research Report No.02: RAG and Federated Learning in Construction: redrawing liability for information opens a market beyond efficiency / 建設業のRAGと連合学習：情報責任の組み替えが、効率化の先にある市場を生む](https://xencegroup.com/research/rag-federated-learning/) (2026-12-21): Construction firms now use RAG to search their own documents with real results. What is missing is not technology but an agreement on where liability stops when one firm relies on another's information. Drawing on federated learning in other industries and on new regulation, we set out the markets that could follow.
 - [XENCE Research Report No.03: Agriturismo in Italy: The Tax Incentives and Opportunities behind Farm Diversification / イタリアのアグリツーリズモ：農業の六次産業化と多角化を支える税制優遇と機会提供](https://xencegroup.com/research/agriturismo-italy/) (2026-12-09): Staying a farmer while opening rooms and a table. Italy’s tax incentives and opportunities, read through their history, the farmer’s take-home income, and what Japan could build.
 
 ## Facts
