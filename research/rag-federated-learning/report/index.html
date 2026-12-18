@@ -53,7 +53,7 @@ h1{font-size:clamp(32px,4.4vw,54px);line-height:1.25;font-weight:900;margin:12px
 <p class="sub">情報責任の組み替えが、効率化の先にある市場を生む</p><div class="rhero"><canvas id="rfield" role="img" aria-label="連合学習の場。マスの大きさは、各社が参照できる知識の量を表す（概念図）。図面・施工・運営の記録（白）は各社の外に出ない。参照した情報の責任の切れ目が定まらないうちは、学習結果も境界で止まる。契約で定まると学習結果（オレンジ）だけが行き来し、各社が参照できる範囲が広がる。各社が持つ記録の量（白い棒）は違うが、記録の少ない会社の学習結果も他社にない知識として帯に加わる。"></canvas></div>
 <p class="lead">建設業のRAGは社内の情報を速く正確に探す段階に届いたが、情報を誰がつくり、誰が参照し、誤っていたとき誰が責任を負うかは変わっていない。連合学習と「参照してよい範囲・責任の切れ目」を定める契約がそろうと、検証済みの建築知識が企業をまたいで流通する市場が生まれる。本レポートはその仮説を示す。</p>
 <div class="meta"><span>速報版（2026年12月21日発行）</span><span>著者：小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）</span><span>調査範囲：公開資料（日本・英国・EU・米国）</span></div>
-<p class="rlinks"><a href="/research/rag-federated-learning/">← 紹介ページ</a><a class="dl" href="/assets/research/r02_ja_v1.pdf" download="XENCE_Research_No02_建設業のRAGと連合学習_速報版.pdf">PDFをダウンロード（16ページ・1.3 MB）</a><a href="/en/research/rag-federated-learning/report/">English</a></p>
+<p class="rlinks"><a href="/research/rag-federated-learning/">← 紹介ページ</a><a class="dl" href="/assets/research/r02_ja_v1.pdf" download="XENCE_Research_No02_建設業のRAGと連合学習_速報版.pdf">PDFをダウンロード（15ページ・1.2 MB）</a><a href="/en/research/rag-federated-learning/report/">English</a></p>
 <p class="draft">速報版です。仮説はすべて「示唆」の段階で、立証はしていません。市場規模の試算は次の版で行います。</p>
 
 <div class="pic">
@@ -102,7 +102,7 @@ h3{font-size:18px;line-height:1.6;margin:36px 0 10px;font-weight:700}
 .note{font-size:13px;color:var(--mute);line-height:1.8;max-width:940px}
 </style>
 <nav class="toc" aria-label="章"><div class="wrap">
-<a href="#summary">要旨</a><a href="#rag">最先端RAG</a><a href="#japan">建設業のRAG</a><a href="#fl">他産業の連合学習</a><a href="#resp">情報責任</a><a href="#vision">市場の仮説</a><a href="#gap">ギャップ</a><a href="#src">出典</a>
+<a href="#summary">要旨</a><a href="#rag">最先端RAG</a><a href="#japan">建設業のRAG</a><a href="#fl">他産業の連合学習</a><a href="#resp">情報責任</a><a href="#vision">市場の仮説</a><a href="#src">出典</a>
 </div></nav>
 
 <section class="band" id="summary"><div class="wrap">
@@ -277,21 +277,6 @@ td b{color:#fff}
 </ul>
 </div></section>
 
-<section class="band" id="gap"><div class="wrap">
-<span class="no">6　ギャップ</span>
-<h2 class="h">根にあるのは、情報責任条項と中立の運営主体の二つ</h2>
-<div class="scroll"><table class="stack">
-<thead><tr><th>ギャップ</th><th>種類</th><th>現状</th><th>影響度</th><th>不確実性</th><th>取り組みやすさ</th></tr></thead>
-<tbody>
-<tr><td><b>G1 情報責任条項がない</b></td><td>制度・契約</td><td>AI出力やBIMの依拠範囲を定めた標準条項は国内に見当たらない。海外でも検討段階</td><td>5</td><td>4</td><td>3</td></tr>
-<tr><td><b>G2 中立の運営主体がない</b></td><td>制度・経済</td><td>大手は自社RAGを競争力の源泉とみなし、競合主導の基盤には参加しにくい（著者の推測）</td><td>5</td><td>4</td><td>3</td></tr>
-<tr><td><b>G3 共通の語彙がない</b></td><td>データ</td><td>国交省が標準属性項目リストを拡充中。発注者ごとに書式が違う</td><td>4</td><td>2</td><td>3</td></tr>
-<tr><td><b>G4 建設データでの効果が未実証</b></td><td>知識・方法</td><td>研究は現場の安全・品質検査の画像が中心で、設計知識やFMでの実証はない</td><td>4</td><td>4</td><td>4</td></tr>
-<tr><td><b>G5 保険が対応していない</b></td><td>経済</td><td>職業賠償保険の多くはAI以前に作られた</td><td>3</td><td>4</td><td>2</td></tr>
-<tr><td><b>G6 参加の経済的理由が弱い</b></td><td>経済</td><td>協力会社にとって、知識を出す見返りが見えない</td><td>4</td><td>3</td><td>3</td></tr>
-</tbody></table></div>
-<p class="note">評価は著者の判断による5段階の目安で、数値による裏付けはまだない。G2がなければ参加者が集まらず、G1がなければ参加者は検証済みの知識を出さない。G4とG6は、この二つが動いて初めて実データで検証できる。</p>
-</div></section>
 
 <style>
 .fine{margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--line);padding-top:18px;font-size:13px;line-height:1.85;color:var(--mute);max-width:940px}

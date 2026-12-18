@@ -267,13 +267,13 @@
         "ja": {
           "href": "/assets/research/r02_ja_v1.pdf",
           "name": "XENCE_Research_No02_建設業のRAGと連合学習_速報版.pdf",
-          "pages": 16,
-          "size": "1.3 MB"
+          "pages": 15,
+          "size": "1.2 MB"
         },
         "en": {
           "href": "/assets/research/r02_en_v1.pdf",
           "name": "XENCE_Research_No02_RAG_and_Federated_Learning_in_Construction_preliminary.pdf",
-          "pages": 17,
+          "pages": 16,
           "size": "0.3 MB"
         }
       },
@@ -283,7 +283,7 @@
         "tagline": "建設業のRAGは社内検索として成果を上げた。欠けているのは技術ではなく、参照した情報の責任をどこで切るかの取り決めである。他産業の連合学習と制度の動きから、その先に生まれる市場を仮説として示す。",
         "caption": "連合学習の場。マスの大きさは、各社が参照できる知識の量を表す（概念図）。図面・施工・運営の記録（白）は各社の外に出ない。参照した情報の責任の切れ目が定まらないうちは、学習結果も境界で止まる。契約で定まると学習結果（オレンジ）だけが行き来し、各社が参照できる範囲が広がる。各社が持つ記録の量（白い棒）は違うが、記録の少ない会社の学習結果も他社にない知識として帯に加わる。",
         "purpose": "AIで建築の情報を企業をまたいで使うとき、何が欠けているのかを明らかにする。建設業のRAGの到達点、生データを出さずに競合どうしが学ぶ他産業の連合学習、情報に責任を結びつける制度の動きの3つから、検証済みの建築知識が企業間で流通するための条件と、そこに生まれる市場を仮説として示す。",
-        "method": "2026年12月13日までに公表された論文、企業の発表、業界団体の調査、日本・英国・EU・米国の制度資料を調べた。建設業のRAGの取り組み6件、他産業の連合学習・データ空間の取り組み4件（製薬・金融・航空・自動車）、情報責任に関わる制度の動き5件を整理し、生まれうる市場5つと、それを妨げるギャップ6つを示した。数値は各出典の数え方のまま記載した。",
+        "method": "2026年12月13日までに公表された論文、企業の発表、業界団体の調査、日本・英国・EU・米国の制度資料を調べた。建設業のRAGの取り組み6件、他産業の連合学習・データ空間の取り組み4件（製薬・金融・航空・自動車）、情報責任に関わる制度の動き5件を整理し、そこから生まれうる市場5つを、棄却条件つきの仮説として示した。数値は各出典の数え方のまま記載した。",
         "findings": [
           [
             "最先端RAGは単一の手法ではなくなった",
@@ -353,8 +353,7 @@
           "社内検索としては成果が出た。協力会社・発注者・運営者をまたぐ例は見つからない",
           "守秘の重い産業ほど、生データではなく学習結果を共有して競合と学んでいる",
           "建設業が越えてこなかった壁は、参照した情報の責任の切れ目",
-          "参照してよい範囲と責任の切れ目が契約で定まった建築知識は、取引できる資産になる",
-          "根にあるのは、情報責任条項と中立の運営主体の二つ"
+          "参照してよい範囲と責任の切れ目が契約で定まった建築知識は、取引できる資産になる"
         ],
         "author": "小澤巧太郎（株式会社XENCE 代表取締役CEO、一級建築士）",
         "cite": "出典：株式会社XENCE『XENCE Research Report No.02　建設業のRAGと連合学習（速報版）』（2026年12月）",
@@ -379,7 +378,7 @@
         "tagline": "Construction firms now use RAG to search their own documents with real results. What is missing is not technology but an agreement on where liability stops when one firm relies on another's information. Drawing on federated learning in other industries and on new regulation, we set out the markets that could follow.",
         "caption": "A field of federated learning. Square size shows how much knowledge each firm can draw on (a concept diagram, not data). Drawings, site records and operating records (white) never leave the firm. While nobody has defined who answers for information another firm relies on, even what is learned stops at the line. Once a contract defines it, only learning (orange) crosses, and each firm can draw on more. Firms hold very different amounts of records (white bars), yet a firm with few records still adds knowledge the others lack.",
         "purpose": "To identify what is missing when AI is used to share building information between firms. Looking at how far RAG has come in construction, at industries where competitors learn together without sharing raw data, and at regulation that ties responsibility to information, we set out as hypotheses the conditions for verified building knowledge to be traded between firms and the markets that could result.",
-        "method": "We reviewed papers, company announcements, industry surveys and policy documents from Japan, the UK, the EU and the US published up to 13 December 2026. We examined six RAG initiatives in Japanese construction, four cross-company federated learning or data-space initiatives (pharma, banking, aviation, automotive) and five regulatory developments on liability for information, then set out five possible markets and six gaps that stand in their way. Figures are given as each source counts them.",
+        "method": "We reviewed papers, company announcements, industry surveys and policy documents from Japan, the UK, the EU and the US published up to 13 December 2026. We examined six RAG initiatives in Japanese construction, four cross-company federated learning or data-space initiatives (pharma, banking, aviation, automotive) and five regulatory developments on liability for information, then set out five possible markets as hypotheses, each with the condition that would reject it. Figures are given as each source counts them.",
         "findings": [
           [
             "State-of-the-art RAG is no longer a single technique",
@@ -449,8 +448,7 @@
           "RAG works for internal search; no example spans subcontractors, clients and operators",
           "The more confidential the industry, the more it learns with competitors by sharing models, not raw data",
           "The wall construction has not crossed is liability for information it relies on",
-          "Building knowledge becomes a tradeable asset once a contract sets how far others may rely on it",
-          "Two gaps sit at the root: liability clauses for information and a neutral operator"
+          "Building knowledge becomes a tradeable asset once a contract sets how far others may rely on it"
         ],
         "author": "Kotaro Ozawa (CEO, XENCE Inc.; registered first-class architect, Japan)",
         "cite": "Source: XENCE Inc., XENCE Research Report No.02: RAG and Federated Learning in Construction (preliminary edition), December 2026",
