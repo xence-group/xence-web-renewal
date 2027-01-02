@@ -193,6 +193,7 @@ h2.sec{font-size:clamp(28px,3vw,44px);font-weight:900;margin:0 0 28px}
 var p=new URLSearchParams(location.search).get('type');
 var r=p&&document.querySelector('input[name="type"][value="'+p.replace(/[^a-z]/g,'')+'"]'); if(r) r.checked=true;
 var ro=new URLSearchParams(location.search).get('role'); var RL={architect:'Architect',construction:'Construction Manager',facility:'Facility Manager',intern:'Intern'}; if(ro&&RL[ro]){var m=document.getElementById('f-msg'); if(m&&!m.value) m.value='Role: '+RL[ro]+'\n\n';}
+var q=new URLSearchParams(location.search),jt=(q.get('joint')||'').slice(0,60),dm=(q.get('dims')||'').slice(0,300); if(jt){var mj=document.getElementById('f-msg'); if(mj&&!mj.value) mj.value='Joint: '+jt+(dm?'\nDimensions: '+dm:'')+'\n\nProject and location: \nWhat we need: ';}
 var f=document.querySelector('form');
 f.addEventListener('submit',function(ev){
  ev.preventDefault();var b=f.querySelector('button');b.disabled=true;b.firstChild.nodeValue='Sending… ';
