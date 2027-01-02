@@ -57,3 +57,9 @@ Live at xencegroup.com (Cloudflare Pages). Pages only on the old STUDIO site are
 - The pages are generated outside this repo. The generator and texts are in the shared drive, folder `継手・仕口辞典データセット / 04_英語ウェブページ（公開前）`. Edit there, rebuild, and copy the result here.
 - `src/joinery/sitemap_add.xml` and `llms_add.txt` are merged into `sitemap.xml` and `llms.txt` by `src/seo/build.py`.
 - Each joint page exports STEP and Rhino 3dm in the browser (`lib/joinery/cad.js`, `vendor/rhino3dm/`, MIT). Downloads are counted in Google Analytics as `joint_download`. The contact form reads `?joint=` and `?dims=`.
+
+## Joints for wood of any shape (2027-01-02)
+
+- `/technology/irregular-timber/` and `/en/technology/irregular-timber/` are static pages. The moving metal joint is `lib/anywood/`, the twelve Japanese joints use `lib/joinery/`.
+- Entry points: Joints in the mobile menu and the desktop header (`lib/mnav.js`, `app.js`, `en/app.js`), a card at the end of the Technology section, the footers, and `/en/joinery/`.
+- Write only what is already public. No strength values or unpublished joints.
