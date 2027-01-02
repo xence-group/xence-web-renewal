@@ -96,7 +96,7 @@ App.prototype.render = function () { const V = this.renderVals(); return html`<h
 <header class="site-head" style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(0,0,0,0.62); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 18px 4vw">
 <a href="/" class="site-logo" aria-label="XENCE" style="display: flex; align-items: center"><img src="/assets/logo_xence_wh_2026.svg" alt="XENCE" width="126" height="22" style="height: 22px; width: auto; display: block" /></a>
 <nav aria-label="Main" class="en" style="display: flex; gap: 26px; flex-wrap: wrap; align-items: center; font-size: 14px; font-weight: 600">
-<a href="#model">Model</a><a href="#technology">Technology</a><a class="xn-jt" href="/technology/irregular-timber/">Joints</a><a href="#configurator">Configurator</a><a href="#projects">Projects</a><a href="#impact">Impact</a><a href="#growth">Investors</a><a href="/research/">Research</a>
+<a href="#model">Model</a><a href="#technology">Technology</a><a class="xn-jt" href="/en/joinery/">Joinery</a><a href="#configurator">Configurator</a><a href="#projects">Projects</a><a href="#impact">Impact</a><a href="#growth">Investors</a><a href="/research/">Research</a>
 <a href="/contact/" style="background: #fff; color: #000; padding: 12px 22px; border-radius: 999px; font-weight: 700">CONTACT <span class="live" style="color: ${V.accent}">●</span></a>
 <span class="lang" style="color: #8a877f"><a href="/" style="color: #fff">JA</a> / <a href="/en/" style="color: #8a877f">EN</a></span>
 </nav>
@@ -212,9 +212,9 @@ ${t.isImage ? html`<img src="${t.media}" alt="${t.alt}" style="width: 100%; heig
 `)}
 </div>
 </div>
-<a class="reveal jt-card" href="/technology/irregular-timber/" style="display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: center; margin-top: 96px; padding-top: 48px; border-top: 1px solid #2a2a28; color: #fff; text-decoration: none">
-<img src="/assets/projects/wn_node_2026.webp" alt="" width="1041" height="693" loading="lazy" style="flex: 999 1 420px; min-width: 0; width: 100%; max-width: 720px; height: auto; display: block" />
-<span style="flex: 1 1 320px"><span style="display: block; word-break: auto-phrase; font-size: clamp(26px, 2.6vw, 38px); line-height: 1.35; font-weight: 900">伝統の継手から、<br />どんな形の木も、<wbr />組める接合へ。</span><span style="display: block; margin-top: 16px; font-size: 16px; line-height: 1.9; color: #D8D6D1">日本の継手・仕口12種と、木の形に合わせて変わる金属ジョイントを、3Dで動かして見られます。</span><span style="display: inline-block; margin-top: 24px; background: #fff; color: #000; font-weight: 700; font-size: 15px; padding: 14px 24px">継手と接合を見る</span></span>
+<a class="reveal jt-card" href="/en/joinery/" style="display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: center; margin-top: 96px; padding-top: 48px; border-top: 1px solid #2a2a28; color: #fff; text-decoration: none">
+<img src="/assets/joinery/kanawa-tsugi_open_v1.webp" alt="" width="1200" height="800" loading="lazy" style="flex: 999 1 420px; min-width: 0; width: 100%; max-width: 720px; height: auto; display: block" />
+<span style="flex: 1 1 320px"><span style="display: block; word-break: auto-phrase; font-size: clamp(26px, 2.6vw, 38px); line-height: 1.35; font-weight: 900">日本の継手・仕口を、<wbr />3Dで動かす。</span><span style="display: block; margin-top: 16px; font-size: 16px; line-height: 1.9; color: #D8D6D1">金輪継ぎや蟻掛けなど12種を、外して、寸法を変えて見られます。STEPとRhinoのデータも受け取れます（英語）。</span><span style="display: inline-block; margin-top: 24px; background: #fff; color: #000; font-weight: 700; font-size: 15px; padding: 14px 24px">継手・仕口を見る</span></span>
 </a>
 
 </section>
@@ -366,7 +366,7 @@ ${this.state.pi >= 0 && (this.state.people || [])[this.state.pi] ? this.profile(
 <footer style="border-top: 1px solid #222; padding: 64px 4vw; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 32px; font-size: 13px; color: #A9A69F; line-height: 1.9">
 <div><p class="en" style="margin: 0 0 14px"><img src="/assets/logo_xence_wh_2026.svg" alt="XENCE" width="103" height="18" style="height: 18px; width: auto; display: block" /></p>株式会社XENCE ／ XENCE一級建築士事務所<br />愛知県知事登録（い－4）第14198号</div>
 <div>Nagoya — 愛知県名古屋市中区栄1-29-29 SIMON 10 SAKAE 401</div>
-<div><a href="/company/" style="color: #A9A69F">会社概要</a><br /><a href="/projects/" style="color: #A9A69F">プロジェクト</a><br /><a href="/news/" style="color: #A9A69F">News</a><br /><a href="/research/" style="color: #A9A69F">Research</a><br /><a href="/technology/irregular-timber/" style="color: #A9A69F">継手・接合</a><br /><a href="/contact/" style="color: #A9A69F">お問い合わせ</a></div><div class="en"><a href="https://www.instagram.com/xence_architecture_studio/" target="_blank" rel="noopener" style="color: #A9A69F">Instagram ↗</a><br /><a href="https://www.instagram.com/xence.engineering/" target="_blank" rel="noopener" style="color: #A9A69F">Instagram — XENCE Engineering ↗</a><br /><a href="mailto:info@xencegroup.com" style="color: #A9A69F">info@xencegroup.com</a><br />© XENCE Inc.</div>
+<div><a href="/company/" style="color: #A9A69F">会社概要</a><br /><a href="/projects/" style="color: #A9A69F">プロジェクト</a><br /><a href="/news/" style="color: #A9A69F">News</a><br /><a href="/research/" style="color: #A9A69F">Research</a><br /><a href="/en/joinery/" style="color: #A9A69F">継手・仕口（英語）</a><br /><a href="/contact/" style="color: #A9A69F">お問い合わせ</a></div><div class="en"><a href="https://www.instagram.com/xence_architecture_studio/" target="_blank" rel="noopener" style="color: #A9A69F">Instagram ↗</a><br /><a href="https://www.instagram.com/xence.engineering/" target="_blank" rel="noopener" style="color: #A9A69F">Instagram — XENCE Engineering ↗</a><br /><a href="mailto:info@xencegroup.com" style="color: #A9A69F">info@xencegroup.com</a><br />© XENCE Inc.</div>
 </footer>
 </div>`; };
 { const pre = document.getElementById('prerender'); if (pre) pre.remove(); }
