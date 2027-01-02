@@ -1,4 +1,5 @@
 ## Japanese joinery (tsugite and shiguchi)
+- [Joints for wood of any shape](https://xencegroup.com/en/technology/irregular-timber/): an interactive 3D page that links twelve Japanese joints, a 3D-printed steel joint made to fit irregular timber (WoodNode) and a wood-only frame put together by hand (Matsuri). Japanese version: https://xencegroup.com/technology/irregular-timber/
 - [Interactive 3D guide](https://xencegroup.com/en/joinery/): traditional Japanese timber joints with dimensions, Western equivalents and published test values
 - [Kanawa-tsugi (金輪継ぎ)](https://xencegroup.com/en/joinery/kanawa-tsugi/): Kanawa-tsugi is a keyed scarf joint that splices two timbers end to end. Both halves are cut to the same shape, slid together along the grain, and locked by a hardwood key driven through the middle.
 - [Okkake-daisen-tsugi (追掛け大栓継ぎ)](https://xencegroup.com/en/joinery/okkake-daisen-tsugi/): Okkake-daisen-tsugi is a hooked scarf joint pinned with two hardwood pins. The upper timber drops onto the lower one from above, and the pins are driven in from the side.
