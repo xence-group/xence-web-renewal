@@ -1,0 +1,14 @@
+## Japanese joinery (tsugite and shiguchi)
+- [Interactive 3D guide](https://xencegroup.com/en/joinery/): traditional Japanese timber joints with dimensions, Western equivalents and published test values
+- [Kanawa-tsugi (金輪継ぎ)](https://xencegroup.com/en/joinery/kanawa-tsugi/): Kanawa-tsugi is a keyed scarf joint that splices two timbers end to end. Both halves are cut to the same shape, slid together along the grain, and locked by a hardwood key driven through the middle.
+- [Okkake-daisen-tsugi (追掛け大栓継ぎ)](https://xencegroup.com/en/joinery/okkake-daisen-tsugi/): Okkake-daisen-tsugi is a hooked scarf joint pinned with two hardwood pins. The upper timber drops onto the lower one from above, and the pins are driven in from the side.
+- [Koshikake-kama-tsugi (腰掛け鎌継ぎ)](https://xencegroup.com/en/joinery/koshikake-kama-tsugi/): Koshikake-kama-tsugi combines a half lap with a gooseneck tenon. The lap carries the weight and the gooseneck head holds the two timbers together in tension.
+- [Kama-tsugi (鎌継ぎ)](https://xencegroup.com/en/joinery/kama-tsugi/): Kama-tsugi is an end-to-end splice in which a gooseneck-shaped tenon drops into a matching socket and cannot be pulled out along the grain.
+- [Ari-tsugi (蟻継ぎ)](https://xencegroup.com/en/joinery/ari-tsugi/): Ari-tsugi joins two timbers end to end with a single dovetail that drops into a matching socket.
+- [Sao-shachi-tsugi (竿車知継ぎ)](https://xencegroup.com/en/joinery/sao-shachi-tsugi/): Sao-shachi-tsugi joins two timbers with a long, narrow tenon (sao, “rod”) that is pulled tight by small hardwood keys (shachi) driven into slots on both sides of it.
+- [Ōire-ari-kake (大入れ蟻掛け)](https://xencegroup.com/en/joinery/oire-ari-kake/): Ōire-ari-kake hangs the end of one beam on the side of another. A shallow housing carries the weight and a dovetail stops the beam from pulling away.
+- [Watari-ago (渡りあご)](https://xencegroup.com/en/joinery/watari-ago/): Watari-ago is a crossing joint in which the upper beam sits over the lower one on shallow notches, with both beams running past each other.
+- [Nagahozo-komisen-uchi (長ほぞ込み栓打ち)](https://xencegroup.com/en/joinery/nagahozo-komisen/): Nagahozo-komisen-uchi is a long tenon locked by a hardwood pin (komisen) driven through it from the side.
+- [Nagahozo-hanasen-uchi (長ほぞ鼻栓打ち)](https://xencegroup.com/en/joinery/nagahozo-hanasen/): Nagahozo-hanasen-uchi passes a tenon right through a post and locks it with a key (hanasen) driven across the tenon on the far side.
+- [Nagahozo-wari-kusabi (長ほぞ割り楔締め)](https://xencegroup.com/en/joinery/nagahozo-wari-kusabi/): Nagahozo-wari-kusabi is a long tenon with saw cuts in its end. Wedges driven into the cuts spread the tenon so it cannot pull out.
+- [Tōshi-nuki (通し貫)](https://xencegroup.com/en/joinery/nuki/): Nuki are thin horizontal members that pass right through the posts of a frame and are fixed with wedges. They tie a traditional Japanese building together without diagonal braces.

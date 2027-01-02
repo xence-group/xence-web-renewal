@@ -291,6 +291,7 @@ def write_txt():
             x.append(f'<url><loc>{E(SITE + loc)}</loc><lastmod>{TODAY}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority>'
                      f'<xhtml:link rel="alternate" hreflang="ja" href="{E(SITE + ja)}"/><xhtml:link rel="alternate" hreflang="en" href="{E(SITE + en)}"/>'
                      f'<xhtml:link rel="alternate" hreflang="x-default" href="{E(SITE + ja)}"/></url>')
+    x.append((ROOT / 'src/joinery/sitemap_add.xml').read_text().strip())  # Japanese joinery pages (hand-built, see README)
     x.append('</urlset>')
     (ROOT / 'sitemap.xml').write_text('\n'.join(x) + '\n')
 
@@ -330,6 +331,7 @@ Who XENCE works with: owners who want to build greenhouses, stays, houses or fix
 ## Optional
 - [Instagram](https://www.instagram.com/xence_architecture_studio/)
 """
+    llms = llms.replace('\n## Facts\n', '\n' + (ROOT / 'src/joinery/llms_add.txt').read_text().strip() + '\n\n## Facts\n', 1)
     (ROOT / 'llms.txt').write_text(llms)
 
     full = [f'# XENCE — full profile\n\nLast updated: {TODAY}. Source: https://xencegroup.com/ (Japanese) and https://xencegroup.com/en/ (English).\n',

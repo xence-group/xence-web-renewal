@@ -50,3 +50,9 @@ Live at xencegroup.com (Cloudflare Pages). Pages only on the old STUDIO site are
 - Their content (problem / approach / outcome, partners, links, photos) was recovered from the Wayback Machine snapshot of 2026-06-05 and lives in `src/projects_detail.json` (key = project id in `app.js`). `src/pages.py` renders it into the project page: lead, meta (+ partners), three-column problem / approach / outcome, image grid with captions (`"w"` = full width), videos, news & links.
 - Photos are in `assets/projects/*_2026.webp` at about 1040 px wide (captured from the old site, not the originals). Replace them with originals from Drive under new file names when available.
 - The three greenhouse videos still load from STUDIO's asset bucket (`storage.googleapis.com/studio-design-asset-files/...`). Re-host them before the STUDIO project is deleted.
+
+## Japanese joinery (2027-01-02)
+
+- `/en/joinery/` and one page per joint (`/en/joinery/<slug>/`) are static pages in English only. 3D code is in `lib/joinery/` (three.js from `vendor/`), pictures in `assets/joinery/` (new file name for every change).
+- The pages are generated outside this repo. The generator and texts are in the shared drive, folder `継手・仕口辞典データセット / 04_英語ウェブページ（公開前）`. Edit there, rebuild, and copy the result here.
+- `src/joinery/sitemap_add.xml` and `llms_add.txt` are merged into `sitemap.xml` and `llms.txt` by `src/seo/build.py`.
