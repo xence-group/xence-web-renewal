@@ -237,6 +237,7 @@ def contact(L):
 var p=new URLSearchParams(location.search).get('type');
 var r=p&&document.querySelector('input[name="type"][value="'+p.replace(/[^a-z]/g,'')+'"]'); if(r) r.checked=true;
 var ro=new URLSearchParams(location.search).get('role'); var RL={{architect:'{rl[0]}',construction:'{rl[1]}',facility:'{rl[2]}',intern:'{rl[3]}'}}; if(ro&&RL[ro]){{var m=document.getElementById('f-msg'); if(m&&!m.value) m.value='{rl[4]}'+RL[ro]+'\\n\\n';}}
+var q=new URLSearchParams(location.search),jt=(q.get('joint')||'').slice(0,60),dm=(q.get('dims')||'').slice(0,300); if(jt){{var mj=document.getElementById('f-msg'); if(mj&&!mj.value) mj.value='Joint: '+jt+(dm?'\\nDimensions: '+dm:'')+'\\n\\nProject and location: \\nWhat we need: ';}}
 var f=document.querySelector('form');
 f.addEventListener('submit',function(ev){{
  ev.preventDefault();var b=f.querySelector('button');b.disabled=true;b.firstChild.nodeValue='{t['sending']} ';
